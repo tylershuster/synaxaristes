@@ -182,7 +182,7 @@ Delehaye's entry 4, Ourbanos and those with him, is in Nikodemos on 5 September.
 | Commemoration | Delehaye |
 |---|---|
 | 01 Aimilianos | columns 827-828, entry 1 |
-| 02 Paul, Valentina and Thea | not in the entries of this day |
+| 02 Paul, Valentina and Thea | under 15 July, columns 821-822, entry 3 |
 | 03 Hyacinth of Amastris | columns 827-828, entry 2 |
 | 04 Markellos | columns 829-830, entry 4 |
 | 05 Dasios and Maron | columns 829-830, entry 4 |
