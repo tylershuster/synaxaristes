@@ -1,6 +1,6 @@
 # Synaxaristes of Nikodemos the Hagiorite
 
-A transcription and English translation of the *Synaxaristes of the Twelve Months of the Year*, from the first edition (Venice, 1819). 1, 2, 3, 4 and 5 September and 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August have been done. They are machine drafts that no person has read against the Greek.
+A transcription and English translation of the *Synaxaristes of the Twelve Months of the Year*, from the first edition (Venice, 1819). 1, 2, 3, 4 and 5 September and 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August have been done. They are machine drafts that no person has read against the Greek.
 
 Published with GitHub Pages at https://tylershuster.github.io/synaxaristes/.
 

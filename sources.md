@@ -35,6 +35,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **3 September** is printed pages 10-12, compared in the same way.
 - **4 September** is printed pages 12-18, compared in the same way.
 - **5 September** is printed pages 18-19, compared in the same way.
+- **13 August** is printed pages 313-316 of volume 2, compared in the same way.
 - **14 August** is printed pages 316-318 of volume 2, compared in the same way.
 - **15 August** is printed pages 318-322 of volume 2, compared in the same way.
 - **16 August** is printed pages 323-327 of volume 2, compared in the same way.
@@ -64,7 +65,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 14 August columns 889-894, 15 August columns 891-904, 16 August columns 893-904, 17 August columns 903-908, 18 August columns 907-908, 19 August columns 907-910, 20 August columns 909-912, 21 August columns 909-914, 22 August columns 913-916, 23 August columns 917-920, 24 August columns 919-922, 25 August columns 921-924 (Bartholomew and Menas in the lower text of 24 August, columns 919-922), 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 13 August columns 887-890, 14 August columns 889-894, 15 August columns 891-904, 16 August columns 893-904, 17 August columns 903-908, 18 August columns 907-908, 19 August columns 907-910, 20 August columns 909-912, 21 August columns 909-914, 22 August columns 913-916, 23 August columns 917-920, 24 August columns 919-922, 25 August columns 921-924 (Bartholomew and Menas in the lower text of 24 August, columns 919-922), 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
 
 1 September:
 
@@ -135,6 +136,18 @@ Delehaye's entry 6 begins with Okeanos, whom Nikodemos does not name on this day
 | 04 Peter in Athyras | columns 19-20, entry 6 |
 
 Delehaye's entry 2, Kyrillos of Gortyna, is not in Nikodemos on this day. Entry 4, Thouthael and Bebaia, is in Nikodemos on 4 September. Entry 5, Herais, is the Rhais whom his note puts on 23 September.
+
+13 August:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Maximos the Confessor | columns 887-890, entry 1 |
+| 02 Eudokia the empress | column 890, entry 4, the name only |
+| 03 Seridos | not in it |
+| 04 Dorotheos | not in it |
+| 05 Dositheos | not in it |
+| 06 Irene the empress | columns 887-890, apparatus, from one manuscript |
+| 07 Koronatos | not in it |
 
 14 August:
 
@@ -321,7 +334,7 @@ The list of misprints on page 367 corrects two words of 4 September: ἀνθρώ
 
 For 5 September every saint of the day is in the index under the 5th, with Abdaios spelled Αὐδαῖος, and no other saint was seen there. The list of misprints has nothing for pages 21-23.
 
-The index was read through for 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August. Every commemoration of the eighteen days is in it, except Photeine on 20 August and the Synaxis of the Theotokos at Pyrsos on 22 August and at Harmatiou on 17 August, and it has no other saint under any of them. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
+The index was read through for 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August. Every commemoration of the nineteen days is in it, except Photeine on 20 August and the Synaxis of the Theotokos at Pyrsos on 22 August and at Harmatiou on 17 August, and it has no other saint under any of them but two: it prints 13 (ιγʹ) for the martyr Markos, who is on 11 August (ιαʹ), and for the venerable Isaakios, who is on 3 August (γʹ). It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
 
 ## Works Nikodemos names on 1 September
 
@@ -389,6 +402,21 @@ None of these was opened.
 - Chrysostom, Augustine, Ambrose, Theophylaktos and Theodoretos, that Zacharias was high priest
 - Gregory the Theologian, discourse to Heron the philosopher (Oration 25); discourses on the priesthood by him and by Chrysostom
 - Menaia, printed
+
+## Works Nikodemos names on 13 August
+
+None of these was opened.
+
+- The New Paradise, Life of Maximos the Confessor
+- The Greek Life of Maximos the Confessor at the monastery of the Iberians
+- Sokrates, *Ecclesiastical History*, book 7
+- Meletios of Athens, *Ecclesiastical History*, volume 2, page 410
+- Dositheos of Jerusalem, *Dodekabiblos*, pages 310 and 393
+- Evagrios, *Ecclesiastical History*, book 1
+- Kyrillos of Skythopolis, Life of Euthymios
+- Dorotheos of Gaza, *Catecheses*
+- The book of Barsanouphios
+- Theodore the Stoudite, *Catecheses*, with the discourses of Dorotheos
 
 ## Works Nikodemos names on 14 August
 
