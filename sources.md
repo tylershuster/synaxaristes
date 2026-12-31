@@ -35,6 +35,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **3 September** is printed pages 10-12, compared in the same way.
 - **4 September** is printed pages 12-18, compared in the same way.
 - **5 September** is printed pages 18-19, compared in the same way.
+- **26 August** is printed pages 342-344 of volume 2, compared in the same way. The second half of the footnote on Tithoes is badly read there and was compared only in part.
 - **27 August** is printed pages 344-346 of volume 2, compared in the same way.
 - **28 August** is printed pages 346-347 of volume 2, compared in the same way.
 - **29 August** is printed pages 347-349 of volume 2, compared in the same way.
@@ -51,7 +52,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
 
 1 September:
 
@@ -123,6 +124,15 @@ Delehaye's entry 6 begins with Okeanos, whom Nikodemos does not name on this day
 
 Delehaye's entry 2, Kyrillos of Gortyna, is not in Nikodemos on this day. Entry 4, Thouthael and Bebaia, is in Nikodemos on 4 September. Entry 5, Herais, is the Rhais whom his note puts on 23 September.
 
+26 August:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Adrian and Natalia | columns 923-926, entry 1 |
+| 02 The twenty-three martyrs, 03 Attikos and Sisinios, 04 Ibistion | column 925, lower text; Attikos and Sisinios also in the heading of entry 1 |
+| 05 Adrian, son of Probus | columns 925-926, entry 2 |
+| 06 Ioasaph, 07 Tithoes | column 925, lower text |
+
 27 August:
 
 | Commemoration | Delehaye |
@@ -181,7 +191,7 @@ The list of misprints on page 367 corrects two words of 4 September: ἀνθρώ
 
 For 5 September every saint of the day is in the index under the 5th, with Abdaios spelled Αὐδαῖος, and no other saint was seen there. The list of misprints has nothing for pages 21-23.
 
-The index was read through for 27, 28, 29, 30 and 31 August. Every commemoration of the five days is in it, and it has no other saint under any of them. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
+The index was read through for 26, 27, 28, 29, 30 and 31 August. Every commemoration of the six days is in it, and it has no other saint under any of them. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
 
 ## Works Nikodemos names on 1 September
 
@@ -249,6 +259,15 @@ None of these was opened.
 - Chrysostom, Augustine, Ambrose, Theophylaktos and Theodoretos, that Zacharias was high priest
 - Gregory the Theologian, discourse to Heron the philosopher (Oration 25); discourses on the priesthood by him and by Chrysostom
 - Menaia, printed
+
+## Works Nikodemos names on 26 August
+
+None of these was opened.
+
+- A Greek Martyrdom of Adrian and Natalia, in a manuscript of the Great Lavra
+- John of Damascus, Life of Barlaam and Ioasaph; its translation by Agapios of Crete in the Paradise
+- Paul Evergetinos, Synagoge, page 692
+- Paradise of the Fathers, for Tithoes
 
 ## Works Nikodemos names on 27 August
 
