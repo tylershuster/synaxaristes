@@ -33,6 +33,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **1 September** is printed pages 1-6 of volume 1, images n36-n41 of the archive.org copy. The text is in two columns with the footnotes at the foot of each.
 - **2 September** is printed pages 6-9. It was compared through the machine-read text of the archive.org copy, not the page images, so a form in `differences-from-1868.tsv` has its accents by rule and not from the page.
 - **3 September** is printed pages 10-12, compared in the same way.
+- **4 September** is printed pages 12-18, compared in the same way.
 
 ## Zakynthos 1868
 
@@ -44,7 +45,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, and 3 September columns 9-12.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, and 4 September columns 11-18.
 
 1 September:
 
@@ -88,11 +89,32 @@ Delehaye's entry 3, the 6,628 martyrs, is not in Nikodemos on this day.
 
 Delehaye's entry 5, Stephen, hegumen of Triglia, is not in Nikodemos on this day.
 
+4 September:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Babylas and the three children | columns 11-12, entry 1; more in the lower text of columns 15-16 |
+| 02 Babylas the teacher | columns 11-12, entry 2 |
+| 03 Moses | columns 13-14, entry 3 |
+| 04 Hermione | columns 13-16, entry 4 |
+| 05 Theotimos and Theodoulos | columns 15-16, lower text, name only |
+| 06 Petronios, 07 Charitine | columns 15-16, entry 5, names only |
+| 08 Sarbelos | columns 17-18, lower text, name only, under 5 September |
+| 09 Kentyrion and those with him | columns 15-16, entry 6 |
+| 10 Thathouel and Bebaia | columns 17-18, lower text, under 5 September |
+| 11 The 3,628 martyrs | columns 15-16, lower text, name only |
+
+Delehaye's entry 6 begins with Okeanos, whom Nikodemos does not name on this day. The index in volume 3 puts him on 12 September.
+
 ## The index of saints in volume 3
 
 Pages 316-352 were read for 2 September. Every saint of the day is there under the 2nd except Parthagape, who is not in the index. The index also puts under the 2nd Hesychios the Confessor, who is not in the text of that day, and Angelis, whom the text has on the 1st.
 
 For 3 September the index has nine entries, and all nine are the commemorations of the day. Anastasios of Jerusalem, whose name stands in the margin beside the notice of Theoktistos, is not in it.
+
+For 4 September every saint of the day is in the index except Eutychis, who was not seen there. The index also puts under the 4th two martyrs who are not in the text of that day, Hesperos and Kyriakos.
+
+The list of misprints on page 367 corrects two words of 4 September: ἀνθρώπον on page 18 and ἐνταφέασαν on page 20. The other misprints of the day are not in it.
 
 ## Works Nikodemos names on 1 September
 
@@ -131,6 +153,22 @@ None of these was opened.
 - Symeon Metaphrastes, Life of Anthimos, in manuscripts at the Great Lavra, Iviron and elsewhere
 - Meletios of Athens, Ecclesiastical History, volume 2
 - New Martyrology
+
+## Works Nikodemos names on 4 September
+
+None of these was opened.
+
+- Eusebius, Church History 6.29
+- Chrysostom, Eton edition, volume 5, second discourse on Babylas; discourse on the martyr Barlaam
+- Theodoretos of Kyrrhos, Church History 3
+- Symeon Metaphrastes, Life of Babylas, in a manuscript at the Great Lavra
+- "The unnamed interpreter", probably in a chain of comments on Exodus
+- Josephus, probably Jewish Antiquities 2.9
+- Adoleschia, volume 1, by Eugenios Voulgaris according to the Athens printing
+- George Kodinos on the rod of Moses
+- Dodekabiblos, page 1152, by Dositheos of Jerusalem
+- Typikon, printed, chapters 47 and 73
+- Menaion and Synaxaristes, printed; Synaxaristes in manuscript
 
 ## English Bibles
 
