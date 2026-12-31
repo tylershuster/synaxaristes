@@ -134,7 +134,7 @@ The two doubtful sentences:
 
 ## Decisions wanted
 
-1. Base text: keep Venice 1819?
+1. Base text: decided 2026-12-30, Venice 1819 is kept.
 2. Known words: use the New Testament list, that list with the common vernacular words added, or annotate every word?
 3. Identifiers: accept `opening` and `closing`?
 4. Shortened words: write out, or print as they stand?
