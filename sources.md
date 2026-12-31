@@ -7,12 +7,19 @@ No page image is committed. The scans held are in `scans/`, which git ignores.
 Three volumes, printed by Panos Theodosiou of Ioannina.
 
 - **Anemi, University of Crete**, https://anemi.lib.uoc.gr/metadata/6/b/f/metadata-39-0000368.tkl, record 000087906. Opened 2026-12-30.
-  - Volume 1, September to December: κηʹ + 452 pages, 482 scan pages (`87906_01.pdf`, 40,029,549 bytes).
-  - Volume 2, January to April: 2 unnumbered leaves + 332 pages, 334 scan pages (`87906_02.pdf`, 28,022,197 bytes).
-  - Volume 3, May to August: 367 + 1 pages, 369 scan pages (`87906_03.pdf`, 27,837,502 bytes).
-  - The record says 600 dots to the inch, black and white, scanned in 2006. The viewer delivered page 1 as 2349 by 3307 pixels, which is 300 dots to the inch.
-  - The scan page counts fit the printed page counts to within two pages a volume. Damaged or missing pages were looked for only on the pages opened: 30-37, 467, 469, 471, 472, 479 and 481 of volume 1.
-  - The library asks for a reCAPTCHA before it gives a whole volume, so no whole volume has been downloaded. The pages held came one at a time from its page viewer.
+  - Volume 1, September to December: κηʹ + 452 pages, 482 scan pages (`87906_01.pdf`, 40,029,549 bytes). Held as `scans/downloaded.pdf`.
+  - Volume 2, January to April: 2 unnumbered leaves + 332 pages, 334 scan pages (`87906_02.pdf`, 28,022,197 bytes). Held as `scans/downloaded-3.pdf`.
+  - Volume 3, May to August: 367 + 1 pages, 369 scan pages (`87906_03.pdf`, 27,837,502 bytes). Held as `scans/downloaded-2.pdf`.
+  - The record says 600 dots to the inch, black and white, scanned in 2006. The viewer delivered page 1 as 2349 by 3307 pixels, which is 300 dots to the inch, and the whole volumes are the same.
+  - No page is missing. The page number at the head of all 1,185 scan pages was looked at, and the numbers run without a gap or a repeat. In volume 3, page 223 is misprinted 123.
+  - In volume 1 the scan page is the printed page plus 30, and the front matter is scan pages 3-30. In volumes 2 and 3 it is the printed page plus 2.
+  - No page is torn or covered. Every page was looked at in small size, and all were searched by program for solid spots about 2 mm wide or more. Smaller spots, and spots at the start of a line, may have been passed over.
+  - Pages with spots of ink or stains on or beside the text, most of them touching one word:
+    - Volume 1: 2, 4, 17, 39, 55, 69, 98, 100, 121, 122, 125-128, 131, 136, 222, 231, 270, 307, 308, 347, 428, 433.
+    - Volume 2: 9, 31, 36, 43, 86, 153, 169-171, 175, 203, 215, 216, 219-222, 227, 229, 265, 282, 317, 318.
+    - Volume 3: 93-95, 125, 161, 218, 219, 235-237, 263, 295, 302, 317-319, 321, 326, 329, 330, 335, 342, 350, 353-355.
+  - Volume 3 ends with an index of all the saints with their days (pages 316-352), a list of subscribers (353-366) and a list of misprints in volumes 1 and 2 (367).
+  - The library asks for a reCAPTCHA before it gives a whole volume. The three volumes were downloaded by hand on 2026-12-30, and their sizes are those the record gives. The single pages used for the pilot came earlier from its page viewer; page 1 is the same image in both.
   - On 2026-12-30 the library's name did not resolve through the ordinary name servers. Its address, 147.52.200.135, answered with a valid certificate.
 - No copy was found on archive.org.
 - **Not settled:** Google Books refused the search because its quota was used up. HathiTrust's catalogue refused automated requests, and its interface had no record for the one catalogue number tried.
@@ -76,6 +83,9 @@ Brenton's Septuagint and the King James Version were read at https://ebible.org.
 ## Checksums of the scans held (SHA-256)
 
 ```
+40625e78806ce34573ea0a2688c924494ccf16bd0ef1f786edeecaefae8c0131  scans/downloaded.pdf
+17f0bd1ea52bde83679fe984e1ea260b9fc5ec2cb2eac1059dbbc2902014c42a  scans/downloaded-3.pdf
+7e833e9924b0954eab820c4d981ae2dc6a285993361efb7d698cee45d3b10b70  scans/downloaded-2.pdf
 c6c59b9c0c95f10b43af554b0639b11d09debb0f8a61a66718daf63f407939c1  scans/anemi-87906-volume-1/p030.pdf
 f9fefb351f90c22f857ef3f5d872e95306e324bd1dc8667912a41313725acc23  scans/anemi-87906-volume-1/p031.pdf
 67d8d466a284d9d4d1e252bf2d494a75c5fb9caea8d90d8f5d3e43df6290b6c7  scans/anemi-87906-volume-1/p032.pdf

@@ -1,20 +1,19 @@
 # Pilot report: 1 September
 
-Written 2026-12-30. The day has gone through every stage of the pipeline as a machine draft. No person has read any of it against the Greek. 2 September has not been begun.
+Written 2026-12-30. The day has gone through every stage of the pipeline as a machine draft. No person has read any of it against the Greek. 2 September has not been begun. The report was brought up to date the same day, when the three whole volumes were held.
 
 The page is `nikodemos-the-hagiorite/synaxaristes/september/day-01.html`.
 
 ## What was not done
 
-- The best copy of volume 1 was not downloaded whole. The Anemi library asks for a reCAPTCHA first, and a person has to answer it. The pilot used single pages from the library's viewer.
 - The word check was made by the language model that made the transcription, against enlarged images. It was not made by a person.
-- The day could not be checked against the edition's own index. The index in volume 1 (pages 441-452) lists subjects in alphabetical order and has no list of saints by day. The front matter was not searched for one.
 - No work that Nikodemos cites was opened, so his citations are recorded but not verified.
 - Google Books and HathiTrust remain unsearched, for the reasons in `sources.md`.
 
 ## Scan
 
-- Used: Venice 1819, volume 1, in the Anemi library of the University of Crete. All three volumes are there, 1,185 scan pages in all.
+- Used: Venice 1819, volume 1, in the Anemi library of the University of Crete. All three volumes are held, 1,185 scan pages in all.
+- No page is missing or torn. Some pages have spots that touch a word or two; `sources.md` lists them. Pages 2 and 4 are in 1 September. The spots there hide one letter, the ψ of ὕψος on page 4.
 - Second printing: Athens 1868, at Anemi and on archive.org.
 - Not found: any other scan of the 1819 edition.
 - Addresses, page counts and checksums are in `sources.md`.
@@ -91,7 +90,7 @@ The commonest words the list misses are vernacular or belong to the subject: ν�
 | Ligatures and abbreviations are written out in full | Ligatures gave no trouble. Nine words printed in short with a colon, such as `σελ:`, need a case ending that the page does not give. They are written out, and the sentences have notes. Printing them as they stand would be safer. |
 | Path `nikodemos-the-hagiorite/synaxaristes/september/day-01.html` | Works. |
 | Identifiers with `commemoration-NN-sentence-SSS` | They have no place for matter outside a commemoration, which is 38 of the 155 sentences. `opening` and `closing` were added. |
-| Give up on 1819 if there is no complete scan, or if more than 5 words in 100 are wrong | Neither holds on the evidence so far. The scan is complete by its page counts, but its pages have not been looked through. |
+| Give up on 1819 if there is no complete scan, or if more than 5 words in 100 are wrong | Neither holds. The scan is complete, and the two pages checked are far below the limit. |
 
 ## The Unknowns
 
@@ -118,6 +117,8 @@ The two doubtful sentences:
 
 ## Completeness
 
+- The edition's index of saints (volume 3, pages 316-352) was read through for 1 September. It has 13 entries for the day, and all 13 are in the draft: Ammoun, the great fire, Hermogenes, Euanthia, Euodos, Heliodoros, the wonder of the icon of the Theotokos, Joshua, Kalliste, Martha, Meletios, the forty virgins and Symeon.
+- The index puts Angelis on 2 September, but the text has him on the 1st. The Indiction and Blassos are not in it.
 - The Athens printing of 1868 has the same saints in the same order. Its wording is reworked throughout, mostly from the vernacular to learned Greek. `differences-from-1868.tsv` records 26 differences seen when the pages were compared by eye; it is not a full collation.
 - Two dates differ: the forty virgins (305 in 1819, 303 in 1868) and Angelis (1680 in 1819, 1780 in 1868).
 
@@ -127,7 +128,7 @@ The two doubtful sentences:
 2. The checker's list of parsed and attested forms is ancient Greek. It gave 120 warnings, for 96 forms. On a read through the list, all are vernacular, late or rare words, or forms already compared with the page. So many warnings would hide a real misreading. It needs a list of vernacular words.
 3. The accent rules do not know the vernacular enclitics (του, της, των, τους, μας, σας). This gave most of the other 14 warnings.
 4. `checked` is defined by comparison with Migne's Latin. It has no meaning here until something replaces that.
-5. No rule covers the names in the margin, the marks `✠` and `*`, or the numbering of footnotes. `CONVENTIONS.md` says what was done.
+5. No rule covers the names in the margin or the numbering of footnotes. `CONVENTIONS.md` says what was done. The marks `✠` and `*` are explained in the preface; `phase-0-findings.md` gives their meaning.
 6. Joshua and Jesus have one Greek name. The rule for biblical names settles the English, but a table with one row to a lemma cannot hold two people well.
 7. The scan cannot be shown beside the text as in the other repository, because the 1819 scan has no image service that a page can link to.
 

@@ -4,11 +4,11 @@ The rules of this repository. The model is `CONVENTIONS.md` of `Writings-of-the-
 
 ## Text
 
-- The base text is the edition of Venice, 1819, as printed: its spelling, accents, breathings and punctuation. A misprint is kept, and a `textual` note names it.
+- The base text is the edition of Venice, 1819, as printed: its spelling, accents, breathings and punctuation. A misprint is kept, and a `textual` note names it. The edition's own list of misprints (volume 3, page 367) is checked for each day.
 - PROPOSED: a ligature or an abbreviation is written out in full letters. This is stated here and is not marked in the text, except that a word printed in short with a colon, such as `σελ:`, also has a `textual` note, because its case ending is supplied.
 - The breathing and accent of a capital, which the edition sets after the letter, are written on the letter. An enclitic or article set tight against the next word is written apart. A word divided at the end of a line is joined.
 - Numbers in Greek letters are kept as numbers and end in the sign `ʹ`.
-- The marks `✠` and `*`, and the mark `„` before a quotation, are kept. The mark `„` that only opens a line of verse is not.
+- The marks `✠` and `*`, and the mark `„` before a quotation, are kept. `phase-0-findings.md` gives the meaning of the first two. The mark `„` that only opens a line of verse is not.
 - Where the page is unclear and the Athens printing of 1868 has the word, its form is taken and a `textual` note says so. Where the page is clear, its own form is kept. Differences go in `differences-from-1868.tsv` and never into the text.
 - Greek is Unicode NFC, polytonic.
 

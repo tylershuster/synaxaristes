@@ -1,6 +1,6 @@
 # Phase 0 findings
 
-From pages 1-6 of volume 1 of the Venice edition of 1819, in the scan of the Anemi library.
+From pages 1-6 of volume 1 of the Venice edition of 1819, in the scan of the Anemi library. The meaning of the marks and the two lists at the end were added when the whole volumes were held.
 
 ## Layout
 
@@ -9,7 +9,17 @@ From pages 1-6 of volume 1 of the Venice edition of 1819, in the scan of the Ane
 - A page has a running head (`ΕΙΣ ΤΗΝ Αʹ. ΤΟΥ ΣΕΠΤΕΜΒΡΙΟΥ.`), a page number and a catchword. Page 1 has the signature `Τόμ. Αʹ. 1`.
 - A commemoration has a heading, then verses, then, for most, a notice. The verses are indented and each line opens with `„`.
 - The names of the saints stand in the outer margin beside the headings and verses. Heliodoros and Blassos, who are only named in a notice, stand beside it. Four names have an asterisk: these two, Meletios and Angelis.
-- `✠` and `*` stand before some headings, verses and notices. What they mean was not established; the preface may say.
+- `✠` and `*` stand before some headings, verses and notices. Nikodemos explains them in his preface, volume 1, pages ιζʹ-ιηʹ. He worked from the printed Menaia, an earlier printed Synaxaristes and a manuscript Synaxaristes.
+
+| Mark | On a saint | On a notice | On verses |
+|---|---|---|---|
+| `*` | in neither the Menaia nor the printed Synaxaristes | in neither of them | not in the Menaia, supplied from the manuscript |
+| `✠` | | in both, but incomplete, and filled out from the manuscript | composed by Nikodemos |
+
+## Lists in the edition
+
+- Volume 3, pages 316-352: all the saints in alphabetical order, each with month and day. A day can be checked against it.
+- Volume 3, page 367: the chief misprints, 19 in volume 1 and 2 in volume 2. The first is on page 18, so none is on 1 September.
 
 ## Typeface
 
