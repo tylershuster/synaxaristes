@@ -38,7 +38,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **6 September** is printed pages 20-23, compared in the same way.
 - **7 August** is printed pages 302-304 of volume 2, compared in the same way.
 - **8 August** is printed pages 304-306 of volume 2, compared in the same way.
-- **9 August** is printed pages 305-308 of volume 2, compared in the same way.
+- **9 August** is printed pages 306-308 of volume 2, compared in the same way.
 - **10 August** is printed pages 308-309 of volume 2, compared in the same way.
 - **11 August** is printed pages 309-312 of volume 2, compared in the same way. It has Neophytos and his companions, Passarion and Nephon under 12 August, between the verses and the notice of Photios and Aniketos.
 - **12 August** is printed pages 312-313 of volume 2, compared in the same way.
