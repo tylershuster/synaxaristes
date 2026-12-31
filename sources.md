@@ -222,7 +222,7 @@ Delehaye's entry 4, Ourbanos and those with him, is in Nikodemos on 5 September.
 
 | Commemoration | Delehaye |
 |---|---|
-| 01 Theodoros the General | 8 June, columns 735-737, entry 1 |
+| 01 Theodoros the General | 8 June, columns 735-738, entry 1 |
 | 02 Nikandros and Marcian | 8 June, columns 738-739, entry 3 |
 | 03 Kalliope | apparatus, codex Mv, by name only |
 | 04-08 Melaneia, Athre, Nikandros, Mark, Naukratios | apparatus, codex Me, by name only |
