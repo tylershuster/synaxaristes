@@ -1291,7 +1291,7 @@ The list of misprints on page 367 corrects two words of 4 September: ἀνθρώ
 
 For 5 September every saint of the day is in the index under the 5th, with Abdaios spelled Αὐδαῖος, and no other saint was seen there. The list of misprints has nothing for pages 21-23.
 
-For 6 September every saint of the day is in the index under the 6th, and no other saint was seen there. The dedication of the church of the Theotokos is not in it, neither under Ἐγκαίνια nor under Θεοτόκος. The list of misprints has nothing for pages 23-27.
+For 6 September every saint of the day is in the index under the 6th, and no other saint was seen there. The dedication of the church of the Theotokos is not in it, neither under Ἐγκαίνια nor under Θεοτόκος. The list of misprints has nothing for the day; its word for page 27 is on 7 September.
 
 The index was read through for 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August. Every commemoration of the thirty-one days is in it, except Hyperechios on 7 August, Anastasios the Bulgarian and Cassian on 8 August, Photeine on 20 August and the Synaxis of the Theotokos at Pyrsos on 22 August and at Harmatiou on 17 August, and it has no other saint under any of them but two: it prints 13 (ιγʹ) for the martyr Markos, who is on 11 August (ιαʹ), and for the venerable Isaakios, who is on 3 August (γʹ). It also has Nikodemos, Abelboul and Gamaliel under 2 August, who have no commemoration of their own there and are only in the footnote on the finding of the relic of Stephen. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
 
