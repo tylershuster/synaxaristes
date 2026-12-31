@@ -32,6 +32,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **archive.org**, a later reprint: https://archive.org/details/synaxariststndde01nikouoft (556 images) and https://archive.org/details/synaxariststndde02nikouoft (444 images), 300 dots to the inch.
 - **1 September** is printed pages 1-6 of volume 1, images n36-n41 of the archive.org copy. The text is in two columns with the footnotes at the foot of each.
 - **2 September** is printed pages 6-9. It was compared through the machine-read text of the archive.org copy, not the page images, so a form in `differences-from-1868.tsv` has its accents by rule and not from the page.
+- **3 September** is printed pages 10-12, compared in the same way.
 
 ## Zakynthos 1868
 
@@ -43,7 +44,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6 and 2 September columns 5-8.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, and 3 September columns 9-12.
 
 1 September:
 
@@ -73,9 +74,25 @@ Delehaye's entry 5, the recovery of sight of Paul, is not in Nikodemos.
 
 Delehaye's entry 3, the 6,628 martyrs, is not in Nikodemos on this day.
 
+3 September:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Anthimos | columns 9-10, entry 1; more in the lower text |
+| 02 Theoktistos | columns 9-10, entry 2, heading only |
+| 03 Zenon, 05 Chariton, 06 Archontion | columns 11-12, lower text |
+| 04 Basilissa | columns 9-10, entry 3 |
+| 07 Constantine the New | columns 11-12, entry 6 |
+| 08 Aristion | columns 11-12, entry 4 |
+| 09 Polydoros | not there; he died in 1794 |
+
+Delehaye's entry 5, Stephen, hegumen of Triglia, is not in Nikodemos on this day.
+
 ## The index of saints in volume 3
 
 Pages 316-352 were read for 2 September. Every saint of the day is there under the 2nd except Parthagape, who is not in the index. The index also puts under the 2nd Hesychios the Confessor, who is not in the text of that day, and Angelis, whom the text has on the 1st.
+
+For 3 September the index has nine entries, and all nine are the commemorations of the day. Anastasios of Jerusalem, whose name stands in the margin beside the notice of Theoktistos, is not in it.
 
 ## Works Nikodemos names on 1 September
 
@@ -106,6 +123,14 @@ None of these was opened except Numbers.
 - Menaion and Synaxaristes, printed
 - Pedalion; Exomologetarion; John the Faster, Kanonikon
 - Numbers 4:16 and 25:11-13
+
+## Works Nikodemos names on 3 September
+
+None of these was opened.
+
+- Symeon Metaphrastes, Life of Anthimos, in manuscripts at the Great Lavra, Iviron and elsewhere
+- Meletios of Athens, Ecclesiastical History, volume 2
+- New Martyrology
 
 ## English Bibles
 
