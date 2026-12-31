@@ -1,0 +1,93 @@
+/* The project's one stylesheet, adapted from Writings-of-the-Greek-Fathers. Print design is a later job. */
+
+:root {
+  color-scheme: light dark;
+  --paper: #fbfaf6;
+  --paper-raised: #f3f0e7;
+  --ink: #1f1d1a;
+  --ink-muted: #5f5a52;
+  --rule: #e3ded3;
+  --rubric: #8b2a1d;
+  --highlight: #f6eed3;
+  --highlight-edge: #b8860b;
+  --doubtful: #c0392b;
+  --probable: #d9b44a;
+  --serif: "Gentium Plus", "Gentium Book Plus", "Noto Serif", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --greek: "Gentium Plus", "Gentium Book Plus", "GFS Didot", "Noto Serif", "Palatino Linotype", Palatino, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  --monospace: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1c1a17;
+    --paper-raised: #25221e;
+    --ink: #ece6da;
+    --ink-muted: #a39c8f;
+    --rule: #3a362f;
+    --rubric: #e0806b;
+    --highlight: #2e2a20;
+    --highlight-edge: #d9a536;
+  }
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.6 var(--serif); }
+a { color: var(--rubric); text-underline-offset: 0.15em; }
+a:focus-visible, [tabindex]:focus-visible, summary:focus-visible { outline: 2px solid var(--highlight-edge); outline-offset: 2px; }
+h1, h2, h3 { font-weight: normal; line-height: 1.25; }
+h1 { font-size: 2rem; margin: 0.2em 0 0.4em; }
+code { font: 0.88em var(--monospace); }
+.metadata, .controls { font: 0.9rem/1.5 var(--sans); color: var(--ink-muted); }
+[lang="grc"] { font-family: var(--greek); }
+
+/* A day: Greek and English side by side. A window narrower than the two columns scrolls sideways. */
+body { min-width: 44rem; }
+body > header { padding: 1.25rem 2rem 1rem; border-bottom: 1px solid var(--rule); }
+body > header h1 { font-size: 1.6rem; }
+body > header .metadata { max-width: 60rem; margin: 0.25rem 0; }
+article > h2 { margin: 0; padding: 1.5rem 2rem 0.5rem 1.75rem; font-size: 1.35rem; color: var(--rubric); border-bottom: 1px solid var(--rule); }
+
+/* One sentence: Greek left, English right, reasoning and notes beneath. */
+section.sentence { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.5rem; padding: 0.75rem 2rem 0.6rem 1.6rem; border-bottom: 1px solid var(--rule); border-left: 3px solid transparent; }
+section.sentence::before { content: attr(data-part) " \00b7  Venice 1819, " attr(data-venice-1819) " \00b7  " attr(id); grid-column: 1 / -1; font: 0.7rem var(--monospace); color: var(--ink-muted); margin-bottom: 0.2rem; }
+section.sentence > p { margin: 0.2em 0 0.5em; }
+section.sentence > p[lang="grc"] { grid-column: 1; font-size: 1.15em; line-height: 1.65; }
+section.sentence > p[lang="en"] { grid-column: 2; }
+section.sentence > details { grid-column: 1 / -1; }
+/* A saint's name printed in the outer margin beside the verses. */
+section.sentence > p.margin { grid-column: 1 / -1; font-size: 0.95em; color: var(--rubric); }
+/* A footnote stands after the sentence that calls it. */
+section.sentence[data-footnote-of] { margin-left: 2rem; }
+
+/* The pair under the pointer, the pair holding keyboard focus, and the pair a link points at. */
+section.sentence:hover, section.sentence:focus-within, section.sentence:target { background: var(--highlight); border-left-color: var(--highlight-edge); }
+
+/* Translation state. */
+p[lang="en"][data-confidence="doubtful"] { border-right: 3px solid var(--doubtful); padding-right: 0.6em; }
+p[lang="en"][data-confidence="probable"] { border-right: 3px solid var(--probable); padding-right: 0.6em; }
+p[lang="en"]::after { content: " " attr(data-status) " \00b7  " attr(data-confidence); font: 0.68rem var(--sans); color: var(--ink-muted); white-space: nowrap; margin-left: 0.4em; }
+body:has(#hide-english:checked) section.sentence > p[lang="en"] { visibility: hidden; }
+body:has(#hide-english:checked) section.sentence:focus-within > p[lang="en"] { visibility: visible; }
+
+/* Word annotation: lemma, parse and gloss appear under the word. */
+.word[data-gloss] { border-bottom: 1px dotted var(--ink-muted); cursor: help; position: relative; }
+.word[data-gloss]:hover::after, .word[data-gloss]:focus::after {
+  content: attr(data-lemma) "  \00b7  " attr(data-parse) "  \00b7  " attr(data-gloss);
+  position: absolute; left: 0; top: 1.6em; z-index: 4; width: max-content; max-width: 24em;
+  background: #222; color: #fff; padding: 0.3em 0.65em; border-radius: 4px; font: 0.8rem/1.4 var(--sans);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.25); }
+.supplied { font-style: italic; }
+
+details > summary { cursor: pointer; font: 0.8rem var(--sans); color: var(--ink-muted); width: max-content; }
+details[open] > summary { color: var(--ink); }
+details p { margin: 0.3em 0 0.5em 1.2em; font-size: 0.92em; max-width: 60em; }
+aside.note { font-size: 0.9em; margin: 0.3em 0 0.3em 1.2em; max-width: 60em; }
+aside.note::before { content: attr(data-type) ": "; font-variant: small-caps; font-weight: bold; color: var(--rubric); }
+
+/* Wording taken from the project's English Bible, as distinct from the project's own translation. */
+q.scripture { font-variant: small-caps; }
+
+@media print {
+  body { min-width: 0; }
+}

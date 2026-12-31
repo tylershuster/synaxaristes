@@ -1,0 +1,31 @@
+# Synaxaristes of Nikodemos the Hagiorite
+
+A transcription and English translation of the *Synaxaristes of the Twelve Months of the Year*, from the first edition (Venice, 1819). Only 1 September has been done, as a pilot. It is a machine draft that no person has read against the Greek.
+
+| Path | Contents |
+|---|---|
+| `PLAN.md` | The task |
+| `CONVENTIONS.md` | The rules |
+| `pilot-report.md` | What the pilot found, and the decisions it asks for |
+| `nikodemos-the-hagiorite/synaxaristes/` | The text and translation, one file to a day |
+| `machine-drafts/` | The data a day was built from, its transcription and its blind check |
+| `sources.md`, `pages.tsv` | The printings and scans, and the printed page on each scan page |
+| `phase-0-findings.md` | Layout, typeface, and the test of the reading model |
+| `differences-from-1868.tsv` | Where the Athens printing of 1868 differs |
+| `names.tsv`, `glossary.tsv` | Names and terms with their English |
+| `known-lemmas.tsv`, `known-word-forms.tsv` | The known-words lists of the other repository, copied for the count |
+| `status.tsv` | The stage of each day |
+| `tools/build_day.py` | Builds a day from its draft |
+| `tools/check_days.py` | Checks every day against the conventions |
+
+Build and check, from the repository root:
+
+```bash
+python3 tools/build_day.py machine-drafts/nikodemos-synaxaristes-september-day-01.json
+```
+
+```bash
+python3 tools/check_days.py
+```
+
+The checker also looks up each word form when `references/` holds the downloads that the other repository's README describes. Git ignores `references` and `scans/`.

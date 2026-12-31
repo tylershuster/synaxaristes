@@ -1,0 +1,107 @@
+# Sources
+
+No page image is committed. The scans held are in `scans/`, which git ignores.
+
+## Venice 1819, the base text
+
+Three volumes, printed by Panos Theodosiou of Ioannina.
+
+- **Anemi, University of Crete**, https://anemi.lib.uoc.gr/metadata/6/b/f/metadata-39-0000368.tkl, record 000087906. Opened 2026-12-30.
+  - Volume 1, September to December: κηʹ + 452 pages, 482 scan pages (`87906_01.pdf`, 40,029,549 bytes).
+  - Volume 2, January to April: 2 unnumbered leaves + 332 pages, 334 scan pages (`87906_02.pdf`, 28,022,197 bytes).
+  - Volume 3, May to August: 367 + 1 pages, 369 scan pages (`87906_03.pdf`, 27,837,502 bytes).
+  - The record says 600 dots to the inch, black and white, scanned in 2006. The viewer delivered page 1 as 2349 by 3307 pixels, which is 300 dots to the inch.
+  - The scan page counts fit the printed page counts to within two pages a volume. Damaged or missing pages were looked for only on the pages opened: 30-37, 467, 469, 471, 472, 479 and 481 of volume 1.
+  - The library asks for a reCAPTCHA before it gives a whole volume, so no whole volume has been downloaded. The pages held came one at a time from its page viewer.
+  - On 2026-12-30 the library's name did not resolve through the ordinary name servers. Its address, 147.52.200.135, answered with a valid certificate.
+- No copy was found on archive.org.
+- **Not settled:** Google Books refused the search because its quota was used up. HathiTrust's catalogue refused automated requests, and its interface had no record for the one catalogue number tried.
+
+## Athens 1868, the second printing
+
+Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 1 pages.
+
+- **Anemi**, https://anemi.lib.uoc.gr/metadata/b/c/6/metadata-264-0000019.tkl, record 000070676: 534 and 432 scan pages.
+- **archive.org**, a later reprint: https://archive.org/details/synaxariststndde01nikouoft (556 images) and https://archive.org/details/synaxariststndde02nikouoft (444 images), 300 dots to the inch.
+- **1 September** is printed pages 1-6 of volume 1, images n36-n41 of the archive.org copy. The text is in two columns with the footnotes at the foot of each.
+
+## Zakynthos 1868
+
+Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360 pages. The archive.org copies are catalogued there as the Athens printing. Not used for the pilot.
+
+- https://archive.org/details/synaxaristestond02nico, September to December, 470 images. Printed page 1 is n32.
+- https://archive.org/details/synaxaristestond03nico, January to April, 332 images.
+- https://archive.org/details/synaxaristestond01nico, May to August, 364 images.
+
+## Synaxarion of Constantinople
+
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6.
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Indiction | columns 1-2, entry 1 |
+| 02 Symeon, 03 Martha | columns 2-3, entry 2 |
+| 04 Euanthia | columns 5-6, lower text, name only |
+| 05 Joshua | columns 4-6, entry 6 |
+| 06 Forty virgins and Ammoun | columns 3-4, entry 3 |
+| 07 Euodos, Kalliste and Hermogenes | column 4, entry 4; the notice in columns 5-6, lower text |
+| 08 Great fire | column 6, entry 7 |
+| 09 Theotokos of the Miasenoi | column 6, entry 8 |
+| 10 Meletios, 11 Angelis | not there |
+
+Delehaye's entry 5, the recovery of sight of Paul, is not in Nikodemos.
+
+## Works Nikodemos names on 1 September
+
+None of these was opened, so no citation of his has been verified.
+
+- Psellos, through Sebastos of Trebizond
+- Symeon the Logothete, Chronicle
+- "The lord Matthew", probably Matthew Blastares
+- Alexander, Ioudaika, page 12, probably Alexander Mavrokordatos
+- Meletios of Athens, Ecclesiastical History, volumes 1 and 2
+- Hekatontaeteris, by Eugenios Voulgaris according to the Athens printing
+- Chrysostom, Eton edition, volume 5, two discourses on the Indiction
+- Theodoretos of Kyrrhos on Symeon, probably Religious History 26
+- Ephraim in simple Greek, and two manuscript Lives of Symeon at the Great Lavra
+- Agapios of Crete, Life of Symeon of the Wonderful Mountain
+- Dodekabiblos, page 1152, by Dositheos of Jerusalem
+- Neos Paradeisos; Neon Martyrologion
+- Nicholas of Methone, Life of Meletios; John of Bulgaria, verses
+
+## English Bibles
+
+Brenton's Septuagint and the King James Version were read at https://ebible.org.
+
+## Checksums of the scans held (SHA-256)
+
+```
+c6c59b9c0c95f10b43af554b0639b11d09debb0f8a61a66718daf63f407939c1  scans/anemi-87906-volume-1/p030.pdf
+f9fefb351f90c22f857ef3f5d872e95306e324bd1dc8667912a41313725acc23  scans/anemi-87906-volume-1/p031.pdf
+67d8d466a284d9d4d1e252bf2d494a75c5fb9caea8d90d8f5d3e43df6290b6c7  scans/anemi-87906-volume-1/p032.pdf
+1414ee6f75fd413f91fb4abba5ddecb51e7121ce0807432e12c40179570a5090  scans/anemi-87906-volume-1/p033.pdf
+31ffb1b406bc648243b93f652b1547d8609f6778cca1a3a5eef207b26bf8e92e  scans/anemi-87906-volume-1/p034.pdf
+bce4db7b0c399258fe7d56899d5558b06c23198f2fc6c3fbdc85aea6883e7722  scans/anemi-87906-volume-1/p035.pdf
+2424353653af5bed448eabbf9154a0bb2680c0b3ae75fe2324f2ecf2ef897aaa  scans/anemi-87906-volume-1/p036.pdf
+4dc3745448fa9c9205797130b9ea87a2d7e3564c5d0592210d91b592d0908ca8  scans/anemi-87906-volume-1/p037.pdf
+bd215165870911afd24d526de1509c5c172dd300f7818702dd2b06f407882078  scans/anemi-87906-volume-1/p467.pdf
+e6bda1debbf9687de8aaefc2dfc5a8431bff31219d02b7c233301950719649c8  scans/anemi-87906-volume-1/p469.pdf
+d17457c028f66e76b09618d6cb5bda0355f09c4f60457ba26135fc216ee97f49  scans/anemi-87906-volume-1/p471.pdf
+cf6feb3ce14d04d86c32f0d5bc5edc2a7ffaf1760781745e04c4050259eb8aa5  scans/anemi-87906-volume-1/p472.pdf
+d8fef66154a7c2ae92617f7ee8e393aad541c8eb0ec8cbd97661d2b22c44efae  scans/anemi-87906-volume-1/p479.pdf
+0549ad27ddee3437d9094197c5e1effc9ba9601bc4f70590aa9c2ca8e6be5809  scans/anemi-87906-volume-1/p481.pdf
+c4a5f033d29f4720c51b063ca01d3fda3497389e6f5de4212e0526df18ee75de  scans/synaxaristestond02nico/n32.jpg
+7d92683e578620d081577a8189aaf088eb4d9740eae5996cae848269f575fe58  scans/synaxaristestond02nico/n33.jpg
+4f6fd99cc58ab591ed2abdd696f364fd09028df7d19157c37068237f1b48d7bd  scans/synaxaristestond02nico/n34.jpg
+b72c311b265282e5daad27a80f02210cb913737262296121590aca62616b3b71  scans/synaxaristestond02nico/n35.jpg
+c4afcdf1fd9209489b767676ac115d9b7a9b9320965fcd4e4df2ad24abcd1e29  scans/synaxaristestond02nico/n36.jpg
+fefc6aae48243207fa6b746e2f59c458d5c66eeb1dccda907a0baa7408878f32  scans/synaxaristestond02nico/n37.jpg
+5ca465b7a830d0dc8fe733e19284398ff670efec8846840fcab2f6613e6c65c0  scans/synaxaristestond02nico/n38.jpg
+2d459f67f300d3999ac3230f1773b4a8fa9b4024e3fa4870f3dd080816487c53  scans/synaxariststndde01nikouoft/n36.jpg
+75afa717adb625169e307e3ee5934219eb4c6e388b04cb6fcc067829749a780d  scans/synaxariststndde01nikouoft/n37.jpg
+0bffc437a83282320ace924953a5b58ce458c2e0ebd953c510a43c082bb77c7d  scans/synaxariststndde01nikouoft/n38.jpg
+fe1935b89afc0a5d53f1343bf4f99ae834626008cc74e8a9c9ba795b5eb7e3fe  scans/synaxariststndde01nikouoft/n39.jpg
+5497bee756373e274a65f869f8f64325218f4a4f390dbc0fb514f04857e04508  scans/synaxariststndde01nikouoft/n40.jpg
+768ea41c58dbb277215567052ed46a4c5044c63819788d30bc7fbeea1ddbd626  scans/synaxariststndde01nikouoft/n41.jpg
+0a5e7a9933e92662ac61d00575744b68f4769c1686e1a2d06a7d705bc2a6f251  scans/synaxariststndde01nikouoft/n42.jpg
+```
