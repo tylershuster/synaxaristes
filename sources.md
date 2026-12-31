@@ -31,6 +31,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **Anemi**, https://anemi.lib.uoc.gr/metadata/b/c/6/metadata-264-0000019.tkl, record 000070676: 534 and 432 scan pages.
 - **archive.org**, a later reprint: https://archive.org/details/synaxariststndde01nikouoft (556 images) and https://archive.org/details/synaxariststndde02nikouoft (444 images), 300 dots to the inch.
 - **1 September** is printed pages 1-6 of volume 1, images n36-n41 of the archive.org copy. The text is in two columns with the footnotes at the foot of each.
+- **2 September** is printed pages 6-9. It was compared through the machine-read text of the archive.org copy, not the page images, so a form in `differences-from-1868.tsv` has its accents by rule and not from the page.
 
 ## Zakynthos 1868
 
@@ -42,7 +43,9 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6 and 2 September columns 5-8.
+
+1 September:
 
 | Commemoration | Delehaye |
 |---|---|
@@ -57,6 +60,22 @@ Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://a
 | 10 Meletios, 11 Angelis | not there |
 
 Delehaye's entry 5, the recovery of sight of Paul, is not in Nikodemos.
+
+2 September:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Mamas | columns 5-8, entry 1 |
+| 02 John the Faster | columns 7-8, entry 2 |
+| 03 Diomedes to 12 Parthagape | columns 7-8, lower text |
+| 13 Eleazar and Phinehas | column 8, entry 5 |
+| 14 Aeithalas and Amon | column 8, entry 4 |
+
+Delehaye's entry 3, the 6,628 martyrs, is not in Nikodemos on this day.
+
+## The index of saints in volume 3
+
+Pages 316-352 were read for 2 September. Every saint of the day is there under the 2nd except Parthagape, who is not in the index. The index also puts under the 2nd Hesychios the Confessor, who is not in the text of that day, and Angelis, whom the text has on the 1st.
 
 ## Works Nikodemos names on 1 September
 
@@ -75,6 +94,18 @@ None of these was opened, so no citation of his has been verified.
 - Dodekabiblos, page 1152, by Dositheos of Jerusalem
 - Neos Paradeisos; Neon Martyrologion
 - Nicholas of Methone, Life of Meletios; John of Bulgaria, verses
+
+## Works Nikodemos names on 2 September
+
+None of these was opened except Numbers.
+
+- Horologion, printed
+- Ephraim in simple Greek
+- Symeon Metaphrastes, Life of Mamas, in manuscripts at the Great Lavra, Iviron and elsewhere
+- Gregory of Nazianzus, Oration 44, On New Sunday
+- Menaion and Synaxaristes, printed
+- Pedalion; Exomologetarion; John the Faster, Kanonikon
+- Numbers 4:16 and 25:11-13
 
 ## English Bibles
 

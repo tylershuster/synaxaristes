@@ -17,7 +17,7 @@ The rules of this repository. The model is `CONVENTIONS.md` of `Writings-of-the-
 - The months follow the edition: September first, then October, and so to August.
 - One day is one file. PROPOSED path: `nikodemos-the-hagiorite/synaxaristes/MONTH/day-DD.html`.
 - Identifier: `nikodemos-synaxaristes-MONTH-day-DD-commemoration-NN-sentence-SSS`.
-- Matter before the first commemoration is the unit `opening`, and matter after the last is the unit `closing`. Both take the place of `commemoration-NN`.
+- Matter before the first commemoration is the unit `opening`, and matter after the last is the unit `closing`. Both take the place of `commemoration-NN`. A day has an `opening` only when it has such matter; every day has a `closing`.
 - A commemoration begins at each heading that names a saint, a feast or an event.
 - Within a commemoration the sentences are numbered in reading order. The sentences of a footnote stand directly after the sentence that calls it and carry `data-footnote-of` with its identifier.
 - `data-part` is `heading`, `verses`, `notice`, `footnote` or `prayer`.

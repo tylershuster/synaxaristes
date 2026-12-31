@@ -160,8 +160,11 @@ def check_day(day_path):
     units = re.findall(r'<article id="([^"]*)">(.*?)</article>', day_text, re.S)
     commemorations = [identifier for identifier, _ in units if "-commemoration-" in identifier]
     expected = [f"{day_identifier}-commemoration-{number:02d}" for number in range(1, len(commemorations) + 1)]
-    if [identifier for identifier, _ in units] != [f"{day_identifier}-opening", *expected, f"{day_identifier}-closing"]:
-        problems.append("the units are not the opening, the commemorations in order, and the closing")
+    found_units = [identifier for identifier, _ in units]
+    if found_units[:1] == [f"{day_identifier}-opening"]:
+        found_units = found_units[1:]
+    if not expected or found_units != [*expected, f"{day_identifier}-closing"]:
+        problems.append("the units are not the opening if there is one, the commemorations in order, and the closing")
 
     statuses = []
     for unit_identifier, unit_text in units:
