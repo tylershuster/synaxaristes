@@ -2,11 +2,14 @@
 
 A transcription and English translation of the *Synaxaristes of the Twelve Months of the Year*, from the first edition (Venice, 1819). Only 1 September has been done, as a pilot. It is a machine draft that no person has read against the Greek.
 
+Published with GitHub Pages at https://tylershuster.github.io/synaxaristes/.
+
 | Path | Contents |
 |---|---|
 | `PLAN.md` | The task |
 | `CONVENTIONS.md` | The rules |
 | `pilot-report.md` | What the pilot found, and what was decided from it |
+| `index.html` | The front page of the site, edited by hand when a day is added |
 | `nikodemos-the-hagiorite/synaxaristes/` | The text and translation, one file to a day |
 | `machine-drafts/` | The data a day was built from, its transcription and its blind check |
 | `sources.md`, `pages.tsv` | The printings and scans, and the printed page on each scan page |
