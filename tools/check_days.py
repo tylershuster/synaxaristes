@@ -127,7 +127,7 @@ def check_words(identifier, body, textual_notes):
     for greek in re.findall(r'<(p|span) lang="grc">(.*?)</\1>(?=</p>|\n)', body, re.S):
         bare_text = re.sub(r"<[^>]+>", "", greek[1].replace("<br>", "\n"))
         text = unicodedata.normalize("NFC", html.unescape(bare_text))
-        if re.sub(r'<span class="word(?: known)?"[^>]*>[^<]*</span>|<br>|[\s()\d.,;:!·„✠*]|\[|\]', "", greek[1]):
+        if re.sub(r'<span class="word(?: known)?"[^>]*>[^<]*</span>|<br>|[\s()\d.,;:!·„“✠*]|\[|\]', "", greek[1]):
             problems.append(f"{identifier}: Greek outside an annotated word")
         broken = set()
         for _, word, problem in accentuation.problems(text, page=False):

@@ -14,7 +14,7 @@ The rules of this repository. The model is `CONVENTIONS.md` of `Writings-of-the-
 
 ## Units and identifiers
 
-- The months follow the edition: September first, then October, and so to August.
+- The months follow the edition: September first, then October, and so to August. Work also goes backward from 31 August.
 - One day is one file. PROPOSED path: `nikodemos-the-hagiorite/synaxaristes/MONTH/day-DD.html`.
 - Identifier: `nikodemos-synaxaristes-MONTH-day-DD-commemoration-NN-sentence-SSS`.
 - Matter before the first commemoration is the unit `opening`, and matter after the last is the unit `closing`. Both take the place of `commemoration-NN`. A day has an `opening` only when it has such matter; every day has a `closing`.

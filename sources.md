@@ -34,6 +34,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **2 September** is printed pages 6-9. It was compared through the machine-read text of the archive.org copy, not the page images, so a form in `differences-from-1868.tsv` has its accents by rule and not from the page.
 - **3 September** is printed pages 10-12, compared in the same way.
 - **4 September** is printed pages 12-18, compared in the same way.
+- **31 August** is printed pages 351-354 of volume 2, compared in the same way. Two or three lines at the foot of page 353 and the head of 354 are lost in the machine-read text.
 
 ## Zakynthos 1868
 
@@ -45,7 +46,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, and 4 September columns 11-18.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, and 31 August columns 935-940.
 
 1 September:
 
@@ -106,6 +107,16 @@ Delehaye's entry 5, Stephen, hegumen of Triglia, is not in Nikodemos on this day
 
 Delehaye's entry 6 begins with Okeanos, whom Nikodemos does not name on this day. The index in volume 3 puts him on 12 September.
 
+31 August:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Girdle of the Theotokos | columns 935-936, entry 1; the wonder in the lower text |
+| 02 Church in the Neorion | columns 937-938, entry 2, the opening only; the wonders in the lower text of columns 935-940 |
+| 03 Phileortos | columns 939-940, lower text, name only |
+| 04 Diadochos, 05 Virgins of Gaza, 06 Menas and those with him, 07 Martyrs of Perga | introduction, columns 41-44, from manuscript Mf (Paris, Greek 1577) |
+| 08 The 366 martyrs | columns 939-940, lower text, name only |
+
 ## The index of saints in volume 3
 
 Pages 316-352 were read for 2 September. Every saint of the day is there under the 2nd except Parthagape, who is not in the index. The index also puts under the 2nd Hesychios the Confessor, who is not in the text of that day, and Angelis, whom the text has on the 1st.
@@ -115,6 +126,8 @@ For 3 September the index has nine entries, and all nine are the commemorations 
 For 4 September every saint of the day is in the index except Eutychis, who was not seen there. The index also puts under the 4th two martyrs who are not in the text of that day, Hesperos and Kyriakos.
 
 The list of misprints on page 367 corrects two words of 4 September: ἀνθρώπον on page 18 and ἐνταφέασαν on page 20. The other misprints of the day are not in it.
+
+The index was read through for 31 August. Every commemoration of the day is in it, and it has no other saint under the 31st.
 
 ## Works Nikodemos names on 1 September
 
@@ -169,6 +182,18 @@ None of these was opened.
 - Dodekabiblos, page 1152, by Dositheos of Jerusalem
 - Typikon, printed, chapters 47 and 73
 - Menaion and Synaxaristes, printed; Synaxaristes in manuscript
+
+## Works Nikodemos names on 31 August
+
+None of these was opened.
+
+- Horologion, printed
+- Dodekabiblos, page 1152, by Dositheos of Jerusalem
+- George the logothete, probably George Akropolites, History
+- Germanos I of Constantinople, homily on the Girdle and the swaddling clothes
+- Euthymios Zygadenos, homily on the same, in the fifth Panegyrikon of Vatopedi
+- Kalokairine, probably that of Agapios of Crete
+- Synaxaristes of the monastery of Dionysiou, in manuscript
 
 ## English Bibles
 
