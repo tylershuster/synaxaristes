@@ -91,3 +91,7 @@ q.scripture { font-variant: small-caps; }
 @media print {
   body { min-width: 0; }
 }
+
+/* The front page. */
+body.contents { min-width: 0; }
+body.contents > main { padding: 0.5rem 2rem; }
