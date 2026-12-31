@@ -30,7 +30,7 @@ The rules of this repository. The model is `CONVENTIONS.md` of `Writings-of-the-
 - Every word carries its lemma. A known word carries nothing more and has the class `known`. Every other word also carries a parse and a gloss.
 - A word is known when its form stands with its lemma in one of two tables:
   - `known-word-forms.tsv`, from the other repository: forms of the lemmas that occur 50 or more times in the New Testament.
-  - `known-vernacular-word-forms.tsv`, for this repository: common words of the notices that the first table lacks. A word is added when it occurs 5 or more times in the days done and is not a name, a term of the subject, or hard to understand without a gloss.
+  - `known-vernacular-word-forms.tsv`, for this repository: common words of the notices that the first table lacks, vernacular and ancient alike (decided 2026-12-30). A word is added when it occurs 5 or more times in the days done and is not a name, a term of the subject, or hard to understand without a gloss.
 - The draft in `machine-drafts/` keeps the parse and gloss of every word. The builder leaves out those of the known words.
 - The parse vocabulary is that of the other repository, with three tags added for the vernacular: `participle-present-active-indeclinable` (βλέπωντας), `pronoun-indeclinable` (ὁποῦ) and `adjective-indeclinable` (κάθε).
 - The lemma of a vernacular word is its vernacular headword.

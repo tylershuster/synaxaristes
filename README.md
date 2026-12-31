@@ -17,7 +17,7 @@ Published with GitHub Pages at https://tylershuster.github.io/synaxaristes/.
 | `differences-from-1868.tsv` | Where the Athens printing of 1868 differs |
 | `names.tsv`, `glossary.tsv` | Names and terms with their English |
 | `known-lemmas.tsv`, `known-word-forms.tsv` | The known-words lists of the other repository, copied |
-| `known-vernacular-word-forms.tsv` | Common vernacular words that also count as known |
+| `known-vernacular-word-forms.tsv` | Common words of the notices, vernacular and ancient, that also count as known |
 | `status.tsv` | The stage of each day |
 | `tools/build_day.py` | Builds a day from its draft |
 | `tools/check_days.py` | Checks every day against the conventions |
