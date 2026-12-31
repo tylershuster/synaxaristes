@@ -37,6 +37,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **4 September** is printed pages 12-18, compared in the same way.
 - **5 September** is printed pages 18-19, compared in the same way.
 - **6 September** is printed pages 20-23, compared in the same way.
+- **29 July** is printed pages 285-287 of volume 2, compared in the same way.
 - **30 July** is printed pages 286-288 of volume 2, compared in the same way.
 - **31 July** is printed pages 288-289 of volume 2, compared in the same way.
 - **1 August** is printed pages 290-292 of volume 2, compared in the same way.
@@ -81,7 +82,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 6 September columns 19-22, 30 July columns 855-858, 31 July columns 857-858, 1 August columns 859-862, 2 August columns 861-866, 3 August columns 863-866, 4 August columns 865-868, 5 August columns 867-870, 6 August columns 869-870, 7 August columns 869-876, 8 August columns 875-878, 9 August columns 877-882, 10 August columns 881-884, 11 August columns 881-886, 12 August columns 885-888, 13 August columns 887-890, 14 August columns 889-894, 15 August columns 891-904, 16 August columns 893-904, 17 August columns 903-908, 18 August columns 907-908, 19 August columns 907-910, 20 August columns 909-912, 21 August columns 909-914, 22 August columns 913-916, 23 August columns 917-920, 24 August columns 919-922, 25 August columns 921-924 (Bartholomew and Menas in the lower text of 24 August, columns 919-922), 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 6 September columns 19-22, 29 July columns 853-856, 30 July columns 855-858, 31 July columns 857-858, 1 August columns 859-862, 2 August columns 861-866, 3 August columns 863-866, 4 August columns 865-868, 5 August columns 867-870, 6 August columns 869-870, 7 August columns 869-876, 8 August columns 875-878, 9 August columns 877-882, 10 August columns 881-884, 11 August columns 881-886, 12 August columns 885-888, 13 August columns 887-890, 14 August columns 889-894, 15 August columns 891-904, 16 August columns 893-904, 17 August columns 903-908, 18 August columns 907-908, 19 August columns 907-910, 20 August columns 909-912, 21 August columns 909-914, 22 August columns 913-916, 23 August columns 917-920, 24 August columns 919-922, 25 August columns 921-924 (Bartholomew and Menas in the lower text of 24 August, columns 919-922), 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
 
 1 September:
 
@@ -164,6 +165,19 @@ Delehaye's entry 2, Kyrillos of Gortyna, is not in Nikodemos on this day. Entry 
 | 13 Dedication of the Theotokos at the Deuteron | columns 19-20, entry 2; nearer the lower text of columns 21-22 |
 
 Delehaye's entry 4, Ourbanos and those with him, is in Nikodemos on 5 September.
+
+29 July:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Kallinikos | columns 853-854, entry 1 |
+| 02 Mamas | columns 855-856, 30 July, entry 3; 29 July in the apparatus |
+| 03 Basiliskos | columns 855-856, 30 July, entry 3; 29 July in the apparatus |
+| 04 Constantine of Constantinople | columns 855-856, 30 July, entry 5; 29 July in the apparatus |
+| 05 Father, mother and two children | columns 853-854, in the apparatus |
+| 06 John the soldier | columns 855-856, 30 July, entry 2 |
+| 07 Benjamin and Berios | columns 855-856, 30 July, entry 4, as Beniamin, Benios and Binaios; 29 July in the apparatus |
+| 08 Theodosios the Younger | columns 855-856, 30 July, entry 6; 29 July in the apparatus |
 
 30 July:
 
@@ -512,7 +526,7 @@ For 6 September every saint of the day is in the index under the 6th, and no oth
 
 The index was read through for 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August. Every commemoration of the thirty-one days is in it, except Hyperechios on 7 August, Anastasios the Bulgarian and Cassian on 8 August, Photeine on 20 August and the Synaxis of the Theotokos at Pyrsos on 22 August and at Harmatiou on 17 August, and it has no other saint under any of them but two: it prints 13 (ιγʹ) for the martyr Markos, who is on 11 August (ιαʹ), and for the venerable Isaakios, who is on 3 August (γʹ). It also has Nikodemos, Abelboul and Gamaliel under 2 August, who have no commemoration of their own there and are only in the footnote on the finding of the relic of Stephen. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
 
-The index was read through for 30 and 31 July. Every commemoration of the two days is in it.
+The index was read through for 29, 30 and 31 July. Every commemoration of the three days is in it.
 
 ## Works Nikodemos names on 1 September
 
@@ -588,6 +602,15 @@ None of these was opened.
 - New Treasury, for the wonder of Michael
 - An encomium on the wonder, in manuscripts of the Great Lavra and of Iviron
 - The Martyrdom of Eudoxios in ancient Greek, in manuscripts of the same
+
+## Works Nikodemos names on 29 July
+
+None of these was opened.
+
+- The Kalokairine, Life of Kallinikos
+- Greek Martyrdom of Kallinikos, manuscripts of the Lavra and of Iviron
+- The Evergetinos, page 702, on Theodosios and the monk
+- Meletios, Ecclesiastical History, volume 2, on Theodosios the Younger
 
 ## Works Nikodemos names on 30 July
 
