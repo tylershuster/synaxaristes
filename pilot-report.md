@@ -87,7 +87,7 @@ The commonest words the list misses are vernacular or belong to the subject: ν�
 
 | Rule | What happened |
 |---|---|
-| Ligatures and abbreviations are written out in full | Ligatures gave no trouble. Nine words printed in short with a colon, such as `σελ:`, need a case ending that the page does not give. They are written out, and the sentences have notes. Printing them as they stand would be safer. |
+| Ligatures and abbreviations are written out in full | Ligatures gave no trouble. Nine words printed in short with a colon, such as `σελ:`, need a case ending that the page does not give. For the pilot they were written out. Since 2026-12-30 they stand as printed. |
 | Path `nikodemos-the-hagiorite/synaxaristes/september/day-01.html` | Works. |
 | Identifiers with `commemoration-NN-sentence-SSS` | They have no place for matter outside a commemoration, which is 38 of the 155 sentences. `opening` and `closing` were added. |
 | Give up on 1819 if there is no complete scan, or if more than 5 words in 100 are wrong | Neither holds. The scan is complete, and the two pages checked are far below the limit. |
@@ -132,12 +132,14 @@ The two doubtful sentences:
 6. Joshua and Jesus have one Greek name. The rule for biblical names settles the English, but a table with one row to a lemma cannot hold two people well.
 7. The scan cannot be shown beside the text as in the other repository, because the 1819 scan has no image service that a page can link to.
 
-## Decisions wanted
+## Decisions
 
-1. Base text: decided 2026-12-30, Venice 1819 is kept.
-2. Known words: use the New Testament list, that list with the common vernacular words added, or annotate every word?
-3. Identifiers: accept `opening` and `closing`?
-4. Shortened words: write out, or print as they stand?
-5. What stands in for the Latin check, so that a sentence can be `checked`?
-6. Tools: copied, or shared with the other repository?
-7. The name and host of the repository, and the order of the remaining months.
+Made by the owner of the project on 2026-12-30, after the report was read. They replace what the sections above call open.
+
+1. Base text: Venice 1819.
+2. Known words: the New Testament list, with the common vernacular words added. Of the day's 3,471 words 1,860 are now known, 53.6 per cent.
+3. Identifiers: `opening` and `closing` are accepted.
+4. Shortened words: they stand as printed.
+5. In place of the Latin check, a sentence is `checked` when a person has read it against the Greek.
+6. Tools: copied.
+7. Host: GitHub. Order of the months: that of the edition, with October after September.

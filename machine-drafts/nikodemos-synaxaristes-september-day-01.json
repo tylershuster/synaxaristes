@@ -4,7 +4,7 @@
  "day": 1,
  "directory": "nikodemos-the-hagiorite/synaxaristes",
  "title": "Synaxaristes: 1 September",
- "description": "Nikodemos the Hagiorite, Synaxaristes of the Twelve Months of the Year, volume 1 (Venice, 1819), pages 1-6. Machine draft: transcribed, annotated and translated by a language model. A sentence counts as read by a person only when its status is revised or final.",
+ "description": "Nikodemos the Hagiorite, Synaxaristes of the Twelve Months of the Year, volume 1 (Venice, 1819), pages 1-6. Machine draft: transcribed, annotated and translated by a language model. A sentence counts as read by a person only when its status is checked, revised or final.",
  "units": [
   {
    "identifier": "opening",
@@ -269,11 +269,11 @@
      "part": "footnote",
      "footnote_of": "003",
      "venice_1819": "1:1-right",
-     "greek": "οὕτω{οὕτως|adverb|thus} γὰρ{γάρ|particle|for} λέγει{λέγω|verb-present-active-indicative-third-person-singular|say} πρὸς{πρός|preposition|to, towards; besides} τὸν{ὁ|article-accusative-masculine-singular|the} Μωϋσῆν{Μωϋσῆς|noun-accusative-masculine-singular|Moses} „ Καὶ{καί|conjunction|and, also, even} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} πέντε{πέντε|numeral|five} καὶ{καί|conjunction|and, also, even} δεκάτῃ{δέκατος|adjective-dative-feminine-singular|tenth} ἡμέρᾳ{ἡμέρα|noun-dative-feminine-singular|day} τοῦ{ὁ|article-genitive-masculine-singular|the} Μηνὸς{μήν|noun-genitive-masculine-singular|month} τοῦ{ὁ|article-genitive-masculine-singular|the} ἑβδόμου{ἕβδομος|adjective-genitive-masculine-singular|seventh} τούτου{οὗτος|pronoun-genitive-masculine-singular|this}, ὅταν{ὅταν|conjunction|when} συντελέσητε{συντελέω|verb-aorist-active-subjunctive-second-person-plural|complete} τὰ{ὁ|article-accusative-neuter-plural|the} γεννήματα{γέννημα|noun-accusative-neuter-plural|produce, yield} τῆς{ὁ|article-genitive-feminine-singular|the} γῆς{γῆ|noun-genitive-feminine-singular|earth} ἑορτάσετε{ἑορτάζω|verb-future-active-indicative-second-person-plural|celebrate} τῷ{ὁ|article-dative-masculine-singular|the} Κυρίῳ{κύριος|noun-dative-masculine-singular|Lord} ἑπτὰ{ἑπτά|numeral|seven} ἡμέρας{ἡμέρα|noun-accusative-feminine-plural|day} (Λευιτικοῦ{Λευιτικόν|noun-genitive-neuter-singular|Leviticus} κγʹ{κγʹ|numeral|23}. 39{39|numeral|39})",
+     "greek": "οὕτω{οὕτως|adverb|thus} γὰρ{γάρ|particle|for} λέγει{λέγω|verb-present-active-indicative-third-person-singular|say} πρὸς{πρός|preposition|to, towards; besides} τὸν{ὁ|article-accusative-masculine-singular|the} Μωϋσῆν{Μωϋσῆς|noun-accusative-masculine-singular|Moses} „ Καὶ{καί|conjunction|and, also, even} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} πέντε{πέντε|numeral|five} καὶ{καί|conjunction|and, also, even} δεκάτῃ{δέκατος|adjective-dative-feminine-singular|tenth} ἡμέρᾳ{ἡμέρα|noun-dative-feminine-singular|day} τοῦ{ὁ|article-genitive-masculine-singular|the} Μηνὸς{μήν|noun-genitive-masculine-singular|month} τοῦ{ὁ|article-genitive-masculine-singular|the} ἑβδόμου{ἕβδομος|adjective-genitive-masculine-singular|seventh} τούτου{οὗτος|pronoun-genitive-masculine-singular|this}, ὅταν{ὅταν|conjunction|when} συντελέσητε{συντελέω|verb-aorist-active-subjunctive-second-person-plural|complete} τὰ{ὁ|article-accusative-neuter-plural|the} γεννήματα{γέννημα|noun-accusative-neuter-plural|produce, yield} τῆς{ὁ|article-genitive-feminine-singular|the} γῆς{γῆ|noun-genitive-feminine-singular|earth} ἑορτάσετε{ἑορτάζω|verb-future-active-indicative-second-person-plural|celebrate} τῷ{ὁ|article-dative-masculine-singular|the} Κυρίῳ{κύριος|noun-dative-masculine-singular|Lord} ἑπτὰ{ἑπτά|numeral|seven} ἡμέρας{ἡμέρα|noun-accusative-feminine-plural|day} (λευ:{Λευιτικόν|noun-genitive-neuter-singular?|Leviticus} κγʹ{κγʹ|numeral|23}. 39{39|numeral|39})",
      "english": "For thus he says to Moses, {{Leviticus 23:39|And on the fifteenth day of this seventh month, when ye shall have completely gathered in the fruits of the earth, ye shall keep a feast to the Lord seven days}} (Leviticus 23:39).",
      "status": "drafted",
      "confidence": "secure",
-     "reasoning": "The quotation is the Septuagint text, so Brenton's words are used. The abbreviated reference is written out.",
+     "reasoning": "The quotation is the Septuagint text, so Brenton's words are used. The abbreviated reference is written out in the English.",
      "notes": [
       [
        "scripture",
@@ -281,7 +281,7 @@
       ],
       [
        "textual",
-       "Printed in short as λευ: and written out here; the case ending is supplied."
+       "λευ: is short for Λευιτικόν."
       ]
      ]
     },
@@ -793,11 +793,11 @@
      "part": "footnote",
      "footnote_of": "006",
      "venice_1819": "1:2-right",
-     "greek": "ὅρα{ὁράω|verb-present-active-imperative-second-person-singular|see} Ἀλέξανδρον{Ἀλέξανδρος|noun-accusative-masculine-singular|Alexander} εἰς{εἰς|preposition|into, to, in} τὰ{ὁ|article-accusative-neuter-plural|the} Ἰουδαϊκά{Ἰουδαϊκά|noun-accusative-neuter-plural|Jewish matters (a book title)}. σελὶς{σελίς|noun-nominative-feminine-singular|page} ιβʹ{ιβʹ|numeral|12}. καὶ{καί|conjunction|and, also, even} τὸν{ὁ|article-accusative-masculine-singular|the} πρῶτον{πρῶτος|adjective-accusative-masculine-singular|first} Τόμον{τόμος|noun-accusative-masculine-singular|volume} τοῦ{ὁ|article-genitive-masculine-singular|the} Μελετίου{Μελέτιος|noun-genitive-masculine-singular|Meletios} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} εἰσαγωγῇ{εἰσαγωγή|noun-dative-feminine-singular|introduction}.",
+     "greek": "ὅρα{ὁράω|verb-present-active-imperative-second-person-singular|see} Ἀλέξανδρον{Ἀλέξανδρος|noun-accusative-masculine-singular|Alexander} εἰς{εἰς|preposition|into, to, in} τὰ{ὁ|article-accusative-neuter-plural|the} Ἰουδαϊκά{Ἰουδαϊκά|noun-accusative-neuter-plural|Jewish matters (a book title)}. σελ:{σελίς|noun-nominative-feminine-singular?|page} ιβʹ{ιβʹ|numeral|12}. καὶ{καί|conjunction|and, also, even} τὸν{ὁ|article-accusative-masculine-singular|the} πρῶτον{πρῶτος|adjective-accusative-masculine-singular|first} Τόμ:{τόμος|noun-accusative-masculine-singular|volume} τοῦ{ὁ|article-genitive-masculine-singular|the} Μελετίου{Μελέτιος|noun-genitive-masculine-singular|Meletios} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} εἰσαγωγῇ{εἰσαγωγή|noun-dative-feminine-singular|introduction}.",
      "english": "See Alexander in the Ioudaika, page 12, and the first volume of Meletios in the introduction.",
      "status": "drafted",
      "confidence": "probable",
-     "reasoning": "Ὅρα is the imperative of reference. Both abbreviated words, page and volume, are written out.",
+     "reasoning": "Ὅρα is the imperative of reference. Both abbreviated words, page and volume, are written out in the English.",
      "notes": [
       [
        "source",
@@ -805,7 +805,7 @@
       ],
       [
        "textual",
-       "Printed in short as σελ:, Τόμ: and written out here; the case ending is supplied."
+       "σελ: is short for σελίς, and Τόμ: for Τόμον."
       ]
      ]
     },
@@ -813,7 +813,7 @@
      "number": "020",
      "part": "notice",
      "venice_1819": "1:2",
-     "greek": "Καὶ{καί|conjunction|and, also, even} δεύτερον{δεύτερον|adverb|secondly} ἑορτάζει{ἑορτάζω|verb-present-active-indicative-third-person-singular|celebrate} ταύτην{οὗτος|pronoun-accusative-feminine-singular|this} ἡ{ὁ|article-nominative-feminine-singular|the} Ἐκκλησία{ἐκκλησία|noun-nominative-feminine-singular|church}, ἐπειδὴ{ἐπειδή|conjunction|since, because} καὶ{καί|conjunction|and, also, even} κατὰ{κατά|preposition|according to, during, at; against} τὴν{ὁ|article-accusative-feminine-singular|the} σημερινὴν{σημερινός|adjective-accusative-feminine-singular|of today} ἡμέραν{ἡμέρα|noun-accusative-feminine-singular|day}, ἐπῆγεν{ὑπάγω|verb-aorist-active-indicative-third-person-singular|go} ὁ{ὁ|article-nominative-masculine-singular|the} Κύριος{κύριος|noun-nominative-masculine-singular|Lord} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Ἰησοῦς{Ἰησοῦς|noun-nominative-masculine-singular|Jesus} Χριστὸς{Χριστός|noun-nominative-masculine-singular|Christ} μέσα{μέσα|adverb|within} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Συναγωγὴν{συναγωγή|noun-accusative-feminine-singular|synagogue} τῶν{ὁ|article-genitive-masculine-plural|the} Ἰουδαίων{Ἰουδαῖος|noun-genitive-masculine-plural|Jew}, καὶ{καί|conjunction|and, also, even} ἐδόθη{δίδωμι|verb-aorist-passive-indicative-third-person-singular|give} εἰς{εἰς|preposition|into, to, in} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} τὸ{ὁ|article-nominative-neuter-singular|the} Βιβλίον{βιβλίον|noun-nominative-neuter-singular|book} τοῦ{ὁ|article-genitive-masculine-singular|the} Προφήτου{προφήτης|noun-genitive-masculine-singular|prophet} Ἡσαΐου{Ἡσαΐας|noun-genitive-masculine-singular|Isaiah}, καθὼς{καθώς|conjunction|as} γράφει{γράφω|verb-present-active-indicative-third-person-singular|write} ὁ{ὁ|article-nominative-masculine-singular|the} Εὐαγγελιστὴς{εὐαγγελιστής|noun-nominative-masculine-singular|evangelist} Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke}. (Λουκᾶ{Λουκᾶς|noun-genitive-masculine-singular|Luke} δʹ{δʹ|numeral|4}.)",
+     "greek": "Καὶ{καί|conjunction|and, also, even} δεύτερον{δεύτερον|adverb|secondly} ἑορτάζει{ἑορτάζω|verb-present-active-indicative-third-person-singular|celebrate} ταύτην{οὗτος|pronoun-accusative-feminine-singular|this} ἡ{ὁ|article-nominative-feminine-singular|the} Ἐκκλησία{ἐκκλησία|noun-nominative-feminine-singular|church}, ἐπειδὴ{ἐπειδή|conjunction|since, because} καὶ{καί|conjunction|and, also, even} κατὰ{κατά|preposition|according to, during, at; against} τὴν{ὁ|article-accusative-feminine-singular|the} σημερινὴν{σημερινός|adjective-accusative-feminine-singular|of today} ἡμέραν{ἡμέρα|noun-accusative-feminine-singular|day}, ἐπῆγεν{ὑπάγω|verb-aorist-active-indicative-third-person-singular|go} ὁ{ὁ|article-nominative-masculine-singular|the} Κύριος{κύριος|noun-nominative-masculine-singular|Lord} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Ἰησοῦς{Ἰησοῦς|noun-nominative-masculine-singular|Jesus} Χριστὸς{Χριστός|noun-nominative-masculine-singular|Christ} μέσα{μέσα|adverb|within} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Συναγωγὴν{συναγωγή|noun-accusative-feminine-singular|synagogue} τῶν{ὁ|article-genitive-masculine-plural|the} Ἰουδαίων{Ἰουδαῖος|noun-genitive-masculine-plural|Jew}, καὶ{καί|conjunction|and, also, even} ἐδόθη{δίδωμι|verb-aorist-passive-indicative-third-person-singular|give} εἰς{εἰς|preposition|into, to, in} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} τὸ{ὁ|article-nominative-neuter-singular|the} Βιβλίον{βιβλίον|noun-nominative-neuter-singular|book} τοῦ{ὁ|article-genitive-masculine-singular|the} Προφήτου{προφήτης|noun-genitive-masculine-singular|prophet} Ἡσαΐου{Ἡσαΐας|noun-genitive-masculine-singular|Isaiah}, καθὼς{καθώς|conjunction|as} γράφει{γράφω|verb-present-active-indicative-third-person-singular|write} ὁ{ὁ|article-nominative-masculine-singular|the} Εὐαγγελιστὴς{εὐαγγελιστής|noun-nominative-masculine-singular|evangelist} Λουκᾶς{Λουκᾶς|noun-nominative-masculine-singular|Luke}. (λουκ:{Λουκᾶς|noun-genitive-masculine-singular?|Luke} δʹ{δʹ|numeral|4}.)",
      "english": "And secondly the Church celebrates it, since on this day too our Lord Jesus Christ went into the synagogue of the Jews, and there was given to him the book of the prophet Isaiah, as the evangelist Luke writes (Luke 4).",
      "status": "drafted",
      "confidence": "secure",
@@ -829,7 +829,7 @@
       ],
       [
        "textual",
-       "Printed in short as λουκ: and written out here; the case ending is supplied."
+       "λουκ: is short for Λουκᾶς."
       ]
      ]
     },
@@ -1642,7 +1642,7 @@
      "number": "007",
      "part": "notice",
      "venice_1819": "1:4",
-     "greek": "„ στήτω{ἵστημι|verb-aorist-active-imperative-third-person-singular|stand still} ὁ{ὁ|article-nominative-masculine-singular|the} Ἥλιος{ἥλιος|noun-nominative-masculine-singular|sun} κατὰ{κατά|preposition|according to, during, at; against} Γαβαὼν{Γαβαών|noun-accusative-feminine-singular|Gibeon} (Ἰησοῦ{Ἰησοῦς|noun-genitive-masculine-singular|Joshua} ίʹ{ίʹ|numeral|10}. 12{12|numeral|12}) ἤγουν{ἤγουν|conjunction|that is} ἂς{ἄς|particle|let} σταθῇ{ἵστημι|verb-aorist-passive-subjunctive-third-person-singular|stand still} ὁ{ὁ|article-nominative-masculine-singular|the} Ἥλιος{ἥλιος|noun-nominative-masculine-singular|sun} ἐναντίον{ἐναντίον|preposition|against, over against} τῆς{ὁ|article-genitive-feminine-singular|the} πόλεως{πόλις|noun-genitive-feminine-singular|city} Γαβαών{Γαβαών|noun-genitive-feminine-singular|Gibeon}.",
+     "greek": "„ στήτω{ἵστημι|verb-aorist-active-imperative-third-person-singular|stand still} ὁ{ὁ|article-nominative-masculine-singular|the} Ἥλιος{ἥλιος|noun-nominative-masculine-singular|sun} κατὰ{κατά|preposition|according to, during, at; against} Γαβαὼν{Γαβαών|noun-accusative-feminine-singular|Gibeon} (Ἰη:{Ἰησοῦς|noun-genitive-masculine-singular?|Joshua} ίʹ{ίʹ|numeral|10}. 12{12|numeral|12}) ἤγουν{ἤγουν|conjunction|that is} ἂς{ἄς|particle|let} σταθῇ{ἵστημι|verb-aorist-passive-subjunctive-third-person-singular|stand still} ὁ{ὁ|article-nominative-masculine-singular|the} Ἥλιος{ἥλιος|noun-nominative-masculine-singular|sun} ἐναντίον{ἐναντίον|preposition|against, over against} τῆς{ὁ|article-genitive-feminine-singular|the} πόλεως{πόλις|noun-genitive-feminine-singular|city} Γαβαών{Γαβαών|noun-genitive-feminine-singular|Gibeon}.",
      "english": "{{Joshua 10:12|Let the sun stand over against Gabaon}} (Joshua 10:12), that is, let the sun stand still over against the city of Gibeon.",
      "status": "drafted",
      "confidence": "secure",
@@ -1654,7 +1654,7 @@
       ],
       [
        "textual",
-       "Printed in short as Ἰη: and written out here; the case ending is supplied."
+       "Ἰη: is short for Ἰησοῦς."
       ]
      ]
     },
@@ -1737,7 +1737,7 @@
      "part": "footnote",
      "footnote_of": "012",
      "venice_1819": "1:5-left",
-     "greek": "(1) Σημείωσαι{σημειόω|verb-aorist-middle-imperative-second-person-singular|note} ὅτι{ὅτι|conjunction|that} τὰς{ὁ|article-accusative-feminine-plural|the} Σάλπιγγας{σάλπιγξ|noun-accusative-feminine-plural|trumpet}, τὰς{ὁ|article-accusative-feminine-plural|the} ὁποίας{ὁποῖος|pronoun-accusative-feminine-plural|which (with the article)} σαλπίσαντες{σαλπίζω|participle-aorist-active-nominative-masculine-plural|sound a trumpet} οἱ{ὁ|article-nominative-masculine-plural|the} Ἱερεῖς{ἱερεύς|noun-nominative-masculine-plural|priest} ἐπὶ{ἐπί|preposition|upon; in the time of} τοῦ{ὁ|article-genitive-masculine-singular|the} Ἰησοῦ{Ἰησοῦς|noun-genitive-masculine-singular|Joshua} τούτου{οὗτος|pronoun-genitive-masculine-singular|this}, ἐκρήμνισαν{κρημνίζω|verb-aorist-active-indicative-third-person-plural|throw down} τὰ{ὁ|article-accusative-neuter-plural|the} τείχη{τεῖχος|noun-accusative-neuter-plural|wall} τῆς{ὁ|article-genitive-feminine-singular|the} Ἱεριχὼ{Ἱεριχώ|noun-genitive-feminine-singular|Jericho}, ταύτας{οὗτος|pronoun-accusative-feminine-plural|these}, λέγω{λέγω|verb-present-active-indicative-first-person-singular|say, mean}, τὰς{αὐτός|pronoun-accusative-feminine-plural|them} ἔφερεν{φέρω|verb-imperfect-active-indicative-third-person-singular|bring} ὁ{ὁ|article-nominative-masculine-singular|the} βασιλεὺς{βασιλεύς|noun-nominative-masculine-singular|emperor} Ἰουστινιανὸς{Ἰουστινιανός|noun-nominative-masculine-singular|Justinian}, καὶ{καί|conjunction|and, also, even} τὰς{αὐτός|pronoun-accusative-feminine-plural|them} ἔβαλεν{βάλλω|verb-aorist-active-indicative-third-person-singular|put} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Ναὸν{ναός|noun-accusative-masculine-singular|temple, church} τῆς{ὁ|article-genitive-feminine-singular|the} ἁγίας{ἅγιος|adjective-genitive-feminine-singular|holy} Σοφίας{σοφία|noun-genitive-feminine-singular|Wisdom, Sophia}. καὶ{καί|conjunction|and, also, even} ὅρα{ὁράω|verb-present-active-imperative-second-person-singular|see} σελὶς{σελίς|noun-nominative-feminine-singular|page} 1152{1152|numeral|1152}. τῆς{ὁ|article-genitive-feminine-singular|the} Δωδεκαβίβλου{Δωδεκάβιβλος|noun-genitive-feminine-singular|Twelve Books}.",
+     "greek": "(1) Σημείωσαι{σημειόω|verb-aorist-middle-imperative-second-person-singular|note} ὅτι{ὅτι|conjunction|that} τὰς{ὁ|article-accusative-feminine-plural|the} Σάλπιγγας{σάλπιγξ|noun-accusative-feminine-plural|trumpet}, τὰς{ὁ|article-accusative-feminine-plural|the} ὁποίας{ὁποῖος|pronoun-accusative-feminine-plural|which (with the article)} σαλπίσαντες{σαλπίζω|participle-aorist-active-nominative-masculine-plural|sound a trumpet} οἱ{ὁ|article-nominative-masculine-plural|the} Ἱερεῖς{ἱερεύς|noun-nominative-masculine-plural|priest} ἐπὶ{ἐπί|preposition|upon; in the time of} τοῦ{ὁ|article-genitive-masculine-singular|the} Ἰησοῦ{Ἰησοῦς|noun-genitive-masculine-singular|Joshua} τούτου{οὗτος|pronoun-genitive-masculine-singular|this}, ἐκρήμνισαν{κρημνίζω|verb-aorist-active-indicative-third-person-plural|throw down} τὰ{ὁ|article-accusative-neuter-plural|the} τείχη{τεῖχος|noun-accusative-neuter-plural|wall} τῆς{ὁ|article-genitive-feminine-singular|the} Ἱεριχὼ{Ἱεριχώ|noun-genitive-feminine-singular|Jericho}, ταύτας{οὗτος|pronoun-accusative-feminine-plural|these}, λέγω{λέγω|verb-present-active-indicative-first-person-singular|say, mean}, τὰς{αὐτός|pronoun-accusative-feminine-plural|them} ἔφερεν{φέρω|verb-imperfect-active-indicative-third-person-singular|bring} ὁ{ὁ|article-nominative-masculine-singular|the} βασιλεὺς{βασιλεύς|noun-nominative-masculine-singular|emperor} Ἰουστινιανὸς{Ἰουστινιανός|noun-nominative-masculine-singular|Justinian}, καὶ{καί|conjunction|and, also, even} τὰς{αὐτός|pronoun-accusative-feminine-plural|them} ἔβαλεν{βάλλω|verb-aorist-active-indicative-third-person-singular|put} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Ναὸν{ναός|noun-accusative-masculine-singular|temple, church} τῆς{ὁ|article-genitive-feminine-singular|the} ἁγίας{ἅγιος|adjective-genitive-feminine-singular|holy} Σοφίας{σοφία|noun-genitive-feminine-singular|Wisdom, Sophia}. καὶ{καί|conjunction|and, also, even} ὅρα{ὁράω|verb-present-active-imperative-second-person-singular|see} σελ:{σελίς|noun-nominative-feminine-singular?|page} 1152{1152|numeral|1152}. τῆς{ὁ|article-genitive-feminine-singular|the} Δωδεκαβίβλου{Δωδεκάβιβλος|noun-genitive-feminine-singular|Twelve Books}.",
      "english": "(1) Note that the trumpets which the priests sounded in the time of this Joshua, and threw down the walls of Jericho, these, I say, the emperor Justinian brought, and put in the church of holy Wisdom. And see page 1152 of the Dodekabiblos.",
      "status": "drafted",
      "confidence": "secure",
@@ -1749,7 +1749,7 @@
       ],
       [
        "textual",
-       "Printed in short as σελ: and written out here; the case ending is supplied."
+       "σελ: is short for σελίς."
       ]
      ]
     }
@@ -2158,11 +2158,11 @@
      "part": "footnote",
      "footnote_of": "002",
      "venice_1819": "1:6-left",
-     "greek": "Περὶ{περί|preposition|about, concerning} τοῦ{ὁ|article-genitive-masculine-singular|the} ἁγίου{ἅγιος|adjective-genitive-masculine-singular|holy, saint} Μελετίου{Μελέτιος|noun-genitive-masculine-singular|Meletios} τούτου{οὗτος|pronoun-genitive-masculine-singular|this} τοῦ{ὁ|article-genitive-masculine-singular|the} ἐν{ἐν|preposition|in} Μυουπόλει{Μυούπολις|noun-dative-feminine-singular|Myoupolis} γράφει{γράφω|verb-present-active-indicative-third-person-singular|write} ὁ{ὁ|article-nominative-masculine-singular|the} Μελέτιος{Μελέτιος|noun-nominative-masculine-singular|Meletios} (τόμος{τόμος|noun-nominative-masculine-singular|volume} βʹ{βʹ|numeral|2, second}. τῆς{ὁ|article-genitive-feminine-singular|the} Ἐκκλησιαστικῆς{ἐκκλησιαστικός|adjective-genitive-feminine-singular|ecclesiastical} Ἱστορίας{ἱστορία|noun-genitive-feminine-singular|history}) ὅτι{ὅτι|conjunction|that} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} καιρὸν{καιρός|noun-accusative-masculine-singular|time} Ἀλεξίου{Ἀλέξιος|noun-genitive-masculine-singular|Alexios} τοῦ{ὁ|article-genitive-masculine-singular|the} Κομνηνοῦ{Κομνηνός|noun-genitive-masculine-singular|Komnenos} ἐν{ἐν|preposition|in} ἔτει{ἔτος|noun-dative-neuter-singular|year} ͵απαʹ{͵απαʹ|numeral|1081}. Καππαδόκης{Καππαδόκης|noun-nominative-masculine-singular|Cappadocian} τὸ{ὁ|article-accusative-neuter-singular|the} γένος{γένος|noun-accusative-neuter-singular|kind, race}, ἐκ{ἐκ|preposition|out of, from} Κώμης{κώμη|noun-genitive-feminine-singular|village} Μουταλάσκης{Μουταλάσκη|noun-genitive-feminine-singular|Moutalaske}.",
+     "greek": "Περὶ{περί|preposition|about, concerning} τοῦ{ὁ|article-genitive-masculine-singular|the} ἁγίου{ἅγιος|adjective-genitive-masculine-singular|holy, saint} Μελετίου{Μελέτιος|noun-genitive-masculine-singular|Meletios} τούτου{οὗτος|pronoun-genitive-masculine-singular|this} τοῦ{ὁ|article-genitive-masculine-singular|the} ἐν{ἐν|preposition|in} Μυουπόλει{Μυούπολις|noun-dative-feminine-singular|Myoupolis} γράφει{γράφω|verb-present-active-indicative-third-person-singular|write} ὁ{ὁ|article-nominative-masculine-singular|the} Μελέτιος{Μελέτιος|noun-nominative-masculine-singular|Meletios} (τόμ:{τόμος|noun-nominative-masculine-singular?|volume} βʹ{βʹ|numeral|2, second}. τῆς{ὁ|article-genitive-feminine-singular|the} Ἐκκλ:{ἐκκλησιαστικός|adjective-genitive-feminine-singular|ecclesiastical} Ἱστορ:{ἱστορία|noun-genitive-feminine-singular|history}) ὅτι{ὅτι|conjunction|that} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} καιρὸν{καιρός|noun-accusative-masculine-singular|time} Ἀλεξίου{Ἀλέξιος|noun-genitive-masculine-singular|Alexios} τοῦ{ὁ|article-genitive-masculine-singular|the} Κομνηνοῦ{Κομνηνός|noun-genitive-masculine-singular|Komnenos} ἐν{ἐν|preposition|in} ἔτει{ἔτος|noun-dative-neuter-singular|year} ͵απαʹ{͵απαʹ|numeral|1081}. Καππαδόκης{Καππαδόκης|noun-nominative-masculine-singular|Cappadocian} τὸ{ὁ|article-accusative-neuter-singular|the} γένος{γένος|noun-accusative-neuter-singular|kind, race}, ἐκ{ἐκ|preposition|out of, from} Κώμης{κώμη|noun-genitive-feminine-singular|village} Μουταλάσκης{Μουταλάσκη|noun-genitive-feminine-singular|Moutalaske}.",
      "english": "About this Saint Meletios of Myoupolis Meletios writes (volume 2 of the Ecclesiastical History) that he was in the time of Alexios Komnenos, in the year 1081, a Cappadocian by race, from the village Moutalaske.",
      "status": "drafted",
      "confidence": "secure",
-     "reasoning": "Two men named Meletios: the saint, and the author. The abbreviations are written out.",
+     "reasoning": "Two men named Meletios: the saint, and the author. The abbreviations are written out in the English.",
      "notes": [
       [
        "source",
@@ -2174,7 +2174,7 @@
       ],
       [
        "textual",
-       "Printed in short as τόμ:, Ἐκκλ:, Ἱστορ: and written out here; the case ending is supplied."
+       "τόμ: is short for τόμος, Ἐκκλ: for Ἐκκλησιαστικῆς, and Ἱστορ: for Ἱστορίας."
       ]
      ]
     },

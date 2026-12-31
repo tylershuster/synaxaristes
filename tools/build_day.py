@@ -5,14 +5,14 @@ Run from the repository root:
     python3 tools/build_day.py machine-drafts/NAME.json [--force]
 
 The HTML is the canonical text once it exists. This tool creates it, or recreates it while it is still
-wholly a machine draft. It refuses to overwrite a day in which any sentence has the status "revised" or
-"final", unless --force is given, because that would discard a person's work.
+wholly a machine draft. It refuses to overwrite a day in which any sentence has the status "checked",
+"revised" or "final", unless --force is given, because that would discard a person's work.
 
 Adapted from tools/build_chapter.py of Writings-of-the-Greek-Fathers. The draft holds units (the opening,
 the commemorations, the closing), each with its sentences.
 
 Token syntax inside the "greek" and "margin" fields:
-    form{lemma|parse|gloss}   an annotated word
+    form{lemma|parse|gloss}   an annotated word; a known word is built with its lemma only
     /                         the end of a line of verse
     anything else             printed marks and note numbers, kept as they stand
 Syntax inside the "english" field:
@@ -26,16 +26,37 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 ANNOTATED_WORD = re.compile(r"([^\s{}(\[„]+)\{([^|}]*)\|([^|}]*)\|([^}]*)\}")
 SCRIPTURE = re.compile(r"\{\{([^|}]*)\|([^}]*)\}\}")
 SUPPLIED = re.compile(r"\[\[([^\]]*)\]\]")
-STATUSES_READ_BY_A_PERSON = ("revised", "final")
+STATUSES_READ_BY_A_PERSON = ("checked", "revised", "final")
+
+
+def normalise_form(form):
+    """Lower case, with a grave accent turned to acute, so one table row serves both."""
+    decomposed = unicodedata.normalize("NFD", form.lower()).replace("\u0300", "\u0301")
+    return unicodedata.normalize("NFC", decomposed)
+
+
+def read_known_words():
+    """The pairs of form and lemma that carry no parse or gloss."""
+    pairs = set()
+    for path in ("known-word-forms.tsv", "known-vernacular-word-forms.tsv"):
+        with open(path, encoding="utf-8") as table:
+            pairs |= {tuple(line.rstrip("\n").split("\t")[:2]) for line in list(table)[1:]}
+    return pairs
+
+
+KNOWN_WORDS = read_known_words()
 
 
 def build_greek(source):
     def span(match):
         form, lemma, parse, gloss = (html.escape(part) for part in match.groups())
+        if (normalise_form(match.group(1)), match.group(2)) in KNOWN_WORDS:
+            return f'<span class="word known" data-lemma="{lemma}">{form}</span>'
         return (f'<span class="word" tabindex="0" data-lemma="{lemma}" data-parse="{parse}" '
                 f'data-gloss="{gloss}">{form}</span>')
     built = ANNOTATED_WORD.sub(span, source)

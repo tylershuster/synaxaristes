@@ -3,7 +3,8 @@
 
 Adapted from tools/check_chapters.py of Writings-of-the-Greek-Fathers. It checks the markup, the
 identifiers, the reference to the Venice printing, that a footnote names the sentence that calls it, the
-statuses, confidences, note types and parses, that every capitalised lemma is in names.tsv or
+statuses, confidences, note types and parses, that a word lacks a parse and gloss only if it is a known
+word, that every capitalised lemma is in names.tsv or
 glossary.tsv, and that the stage in status.tsv is not ahead of the lowest status of the day's sentences.
 
 Also warn of each Greek word that breaks a rule of accentuation or breathing (tools/accentuation.py), or,
@@ -22,6 +23,7 @@ from html.parser import HTMLParser
 
 import accentuation
 import morphology
+from build_day import KNOWN_WORDS, normalise_form
 
 STATUSES = {"transcribed", "segmented", "annotated", "drafted", "checked", "revised", "final"}
 CONFIDENCES = {"secure", "probable", "doubtful"}
@@ -100,10 +102,17 @@ def attribute(name, attributes):
 
 def check_words(identifier, body, textual_notes):
     problems, warnings = [], []
-    words = re.findall(r'<span class="word"([^>]*)>([^<]*)</span>', body)
+    words = re.findall(r'<span class="word(?: known)?"([^>]*)>([^<]*)</span>', body)
+    known = re.findall(r'<span class="word known"([^>]*)>([^<]*)</span>', body)
     if not words:
         problems.append(f"{identifier}: no annotated word")
     for attributes, form in words:
+        if (attributes, form) in known:
+            if (normalise_form(html.unescape(form)), attribute("data-lemma", attributes)) not in KNOWN_WORDS:
+                problems.append(f"{identifier}: {form} is marked as known, but is not in the tables of known words")
+            if "data-parse" in attributes or "data-gloss" in attributes:
+                problems.append(f"{identifier}: known word {form} carries a parse or gloss")
+            continue
         lemma, parse = attribute("data-lemma", attributes), attribute("data-parse", attributes)
         if not lemma or not parse or not attribute("data-gloss", attributes):
             problems.append(f"{identifier}: {form} lacks lemma, parse or gloss")
@@ -118,7 +127,7 @@ def check_words(identifier, body, textual_notes):
     for greek in re.findall(r'<(p|span) lang="grc">(.*?)</\1>(?=</p>|\n)', body, re.S):
         bare_text = re.sub(r"<[^>]+>", "", greek[1].replace("<br>", "\n"))
         text = unicodedata.normalize("NFC", html.unescape(bare_text))
-        if re.sub(r'<span class="word"[^>]*>[^<]*</span>|<br>|[\s()\d.,;:!·„✠*]|\[|\]', "", greek[1]):
+        if re.sub(r'<span class="word(?: known)?"[^>]*>[^<]*</span>|<br>|[\s()\d.,;:!·„✠*]|\[|\]', "", greek[1]):
             problems.append(f"{identifier}: Greek outside an annotated word")
         broken = set()
         for _, word, problem in accentuation.problems(text, page=False):

@@ -6,14 +6,15 @@ A transcription and English translation of the *Synaxaristes of the Twelve Month
 |---|---|
 | `PLAN.md` | The task |
 | `CONVENTIONS.md` | The rules |
-| `pilot-report.md` | What the pilot found, and the decisions it asks for |
+| `pilot-report.md` | What the pilot found, and what was decided from it |
 | `nikodemos-the-hagiorite/synaxaristes/` | The text and translation, one file to a day |
 | `machine-drafts/` | The data a day was built from, its transcription and its blind check |
 | `sources.md`, `pages.tsv` | The printings and scans, and the printed page on each scan page |
 | `phase-0-findings.md` | Layout, typeface, and the test of the reading model |
 | `differences-from-1868.tsv` | Where the Athens printing of 1868 differs |
 | `names.tsv`, `glossary.tsv` | Names and terms with their English |
-| `known-lemmas.tsv`, `known-word-forms.tsv` | The known-words lists of the other repository, copied for the count |
+| `known-lemmas.tsv`, `known-word-forms.tsv` | The known-words lists of the other repository, copied |
+| `known-vernacular-word-forms.tsv` | Common vernacular words that also count as known |
 | `status.tsv` | The stage of each day |
 | `tools/build_day.py` | Builds a day from its draft |
 | `tools/check_days.py` | Checks every day against the conventions |
