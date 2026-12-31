@@ -44,6 +44,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **10 September** is printed pages 29-32, compared in the same way.
 - **11 September** is printed pages 32-34, compared in the same way.
 - **12 September** is printed pages 34-36, compared in the same way.
+- **13 September** is printed pages 37-39, compared in the same way.
 - **9 May** is printed pages 138-142 of volume 2, compared in the same way.
 - **10 May** is printed pages 142-143 of volume 2, compared in the same way.
 - **11 May** is printed pages 143-145 of volume 2, compared in the same way.
@@ -170,7 +171,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 6 September columns 19-22, 7 September columns 21-26, 8 September columns 25-30, 9 September columns 29-32, 10 September columns 31-34, 11 September columns 33-36, 12 September columns 35-42, 9 May columns 665-670, 10 May columns 671-674, 11 May columns 673-676, 12 May columns 675-680, 13 May columns 679-684, 14 May columns 683-684, 15 May columns 683-686, 16 May columns 685-690, 17 May columns 689-692, 18 May columns 691-694, 19 May columns 695-696, 20 May columns 697-698, 21 May columns 697-700, 22 May columns 699-702, 23 May columns 703-704, 24 May columns 703-708, 25 May columns 707-710, 26 May columns 709-712, 27 May columns 711-714, 28 May columns 713-714, 29 May columns 713-716, 30 May columns 717-718, 31 May columns 717-720, 1 June columns 721-726, 2 June columns 723-726, 3 June columns 725-728, 4 June columns 727-730, 5 June columns 729-734, 6 June columns 731-734, 7 June columns 735-736, 8 June columns 735-740, 9 June columns 739-742, 10 June columns 739-744, 11 June columns 743-746, 12 June columns 745-748, 13 June columns 747-748, 14 June columns 747-750, 15 June columns 749-752, 16 June columns 751-754, 17 June columns 751-754, 18 June columns 755-756, 19 June columns 755-758, 20 June columns 757-760, 21 June columns 759-762, 22 June columns 763-764, 23 June columns 764-766, 24 June columns 767-768, 25 June columns 767-772, 26 June columns 771-774, 27 June columns 773-778, 28 June columns 775-778, 29 June columns 777-780, 30 June columns 779-790, 1 July columns 791-794, 2 July columns 793-794, 3 July columns 793-796, 4 July columns 795-798, 5 July columns 799-802, 6 July columns 801-806, 7 July columns 803-806, 8 July columns 805-808, 9 July columns 807-810, 10 July columns 811-812, 11 July columns 811-814, 12 July columns 813-818, 13 July columns 815-818, 14 July columns 817-822, 15 July columns 819-822, 16 July columns 823-826, 17 July columns 825-826, 18 July columns 827-830, 19 July columns 829-830, 20 July columns 831-832, 21 July columns 831-834, 22 July columns 833-838, 23 July columns 835-840, 24 July columns 839-842, 25 July columns 841-844, 26 July columns 843-848, 27 July columns 847-852, 28 July columns 851-854, 29 July columns 853-856, 30 July columns 855-858, 31 July columns 857-858, 1 August columns 859-862, 2 August columns 861-866, 3 August columns 863-866, 4 August columns 865-868, 5 August columns 867-870, 6 August columns 869-870, 7 August columns 869-876, 8 August columns 875-878, 9 August columns 877-882, 10 August columns 881-884, 11 August columns 881-886, 12 August columns 885-888, 13 August columns 887-890, 14 August columns 889-894, 15 August columns 891-904, 16 August columns 893-904, 17 August columns 903-908, 18 August columns 907-908, 19 August columns 907-910, 20 August columns 909-912, 21 August columns 909-914, 22 August columns 913-916, 23 August columns 917-920, 24 August columns 919-922, 25 August columns 921-924 (Bartholomew and Menas in the lower text of 24 August, columns 919-922), 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 6 September columns 19-22, 7 September columns 21-26, 8 September columns 25-30, 9 September columns 29-32, 10 September columns 31-34, 11 September columns 33-36, 12 September columns 35-42, 13 September columns 38-42, 9 May columns 665-670, 10 May columns 671-674, 11 May columns 673-676, 12 May columns 675-680, 13 May columns 679-684, 14 May columns 683-684, 15 May columns 683-686, 16 May columns 685-690, 17 May columns 689-692, 18 May columns 691-694, 19 May columns 695-696, 20 May columns 697-698, 21 May columns 697-700, 22 May columns 699-702, 23 May columns 703-704, 24 May columns 703-708, 25 May columns 707-710, 26 May columns 709-712, 27 May columns 711-714, 28 May columns 713-714, 29 May columns 713-716, 30 May columns 717-718, 31 May columns 717-720, 1 June columns 721-726, 2 June columns 723-726, 3 June columns 725-728, 4 June columns 727-730, 5 June columns 729-734, 6 June columns 731-734, 7 June columns 735-736, 8 June columns 735-740, 9 June columns 739-742, 10 June columns 739-744, 11 June columns 743-746, 12 June columns 745-748, 13 June columns 747-748, 14 June columns 747-750, 15 June columns 749-752, 16 June columns 751-754, 17 June columns 751-754, 18 June columns 755-756, 19 June columns 755-758, 20 June columns 757-760, 21 June columns 759-762, 22 June columns 763-764, 23 June columns 764-766, 24 June columns 767-768, 25 June columns 767-772, 26 June columns 771-774, 27 June columns 773-778, 28 June columns 775-778, 29 June columns 777-780, 30 June columns 779-790, 1 July columns 791-794, 2 July columns 793-794, 3 July columns 793-796, 4 July columns 795-798, 5 July columns 799-802, 6 July columns 801-806, 7 July columns 803-806, 8 July columns 805-808, 9 July columns 807-810, 10 July columns 811-812, 11 July columns 811-814, 12 July columns 813-818, 13 July columns 815-818, 14 July columns 817-822, 15 July columns 819-822, 16 July columns 823-826, 17 July columns 825-826, 18 July columns 827-830, 19 July columns 829-830, 20 July columns 831-832, 21 July columns 831-834, 22 July columns 833-838, 23 July columns 835-840, 24 July columns 839-842, 25 July columns 841-844, 26 July columns 843-848, 27 July columns 847-852, 28 July columns 851-854, 29 July columns 853-856, 30 July columns 855-858, 31 July columns 857-858, 1 August columns 859-862, 2 August columns 861-866, 3 August columns 863-866, 4 August columns 865-868, 5 August columns 867-870, 6 August columns 869-870, 7 August columns 869-876, 8 August columns 875-878, 9 August columns 877-882, 10 August columns 881-884, 11 August columns 881-886, 12 August columns 885-888, 13 August columns 887-890, 14 August columns 889-894, 15 August columns 891-904, 16 August columns 893-904, 17 August columns 903-908, 18 August columns 907-908, 19 August columns 907-910, 20 August columns 909-912, 21 August columns 909-914, 22 August columns 913-916, 23 August columns 917-920, 24 August columns 919-922, 25 August columns 921-924 (Bartholomew and Menas in the lower text of 24 August, columns 919-922), 26 August columns 923-926, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
 
 1 September:
 
@@ -327,6 +328,24 @@ Entry 4, Peter metropolitan of Nicaea, is in Nikodemos under 10 September.
 | 07 Okeanos | columns 37-38, lower text, manuscripts M and Mv |
 
 Andronikos in Atroa and the veneration of the precious wood, which some manuscripts have on this day, are not in Nikodemos under 12 September.
+
+13 September:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 The dedication of the church of the Resurrection | column 42, entry 7 |
+| 02 Cornelius the centurion | columns 38-40, entry 1 |
+| 03 Kronides, Leontios and Serapion | column 42, entry 5, and columns 41-42, lower text, manuscript Cb |
+| 04 Gordian and Seleukos | columns 40-41, entry 2, for Gordian; column 42, lower text, for Seleukos |
+| 05 Makrobios | columns 40-41, entry 2 |
+| 06 Valerius | column 41, entry 2 |
+| 07 Straton | column 42, lower text, manuscript Cb |
+| 08 Loukianos and Zotikos | columns 40-41, entry 2 |
+| 09 Eli | columns 40-41, entry 2 |
+| 10 Peter in Agrea | column 42, entry 4, where the place is Ἀτρώα |
+| 11 Hierotheos of Iviron | absent |
+
+Julian the presbyter, entry 3, is in Nikodemos under 12 September. Olympiodora, entry 6, is not in Nikodemos on this day.
 
 9 May:
 
@@ -1529,6 +1548,8 @@ For 11 September every saint of the day is in the index under the 11th. The inde
 
 For 12 September every saint of the day is in the index under the 12th, none with an asterisk. The index was read for these entries only. The list of misprints corrects nothing on pages 41-44.
 
+For 13 September every saint of the day is in the index under the 13th except Straton, who is not there under this date. Seleukos is entered as Σελεύκιος. Peter in Agrea and Hierotheos of Iviron have an asterisk. The index was read for these entries only. The list of misprints corrects nothing on pages 44-47.
+
 The index was read through for 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 August. Every commemoration of the thirty-one days is in it, except Hyperechios on 7 August, Anastasios the Bulgarian and Cassian on 8 August, Photeine on 20 August and the Synaxis of the Theotokos at Pyrsos on 22 August and at Harmatiou on 17 August, and it has no other saint under any of them but two: it prints 13 (ιγʹ) for the martyr Markos, who is on 11 August (ιαʹ), and for the venerable Isaakios, who is on 3 August (γʹ). It also has Nikodemos, Abelboul and Gamaliel under 2 August, who have no commemoration of their own there and are only in the footnote on the finding of the relic of Stephen. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
 
 The index was read through for 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 and 31 July. Every commemoration of the thirty-one days is in it, except the martyr Lucia of Cyrene on 4 July, the martyr Apamos on 6 July, the martyr Paul on 18 July, the martyr Eugenios and the three synaxes on 21 July, the martyr Blandina on 25 July and the martyr Jerusalem, the dedication of the archangel Gabriel and the miracle of Paraskeve on Chios on 26 July. It puts Hermippos, who is on 26 July, under 25 July. It puts under 15 July four commemorations of 16 July: Phaustos, Antiochos, the fifteen thousand martyrs in Pisidia and the many women. It also has under 17 July a martyr Euangelos, who is not in the text of that day and is probably the Euangelos of 7 July (ιζʹ for ζʹ). It has under 3 July a martyr Meliton, who is not in the text of that day, and it calls Mokianos of 3 July Mokios. It has under 6 July a martyr Polycarp, who is probably Polycarp the New of 7 July. It has under 28 July a martyr Paul, who is not in the text of that day and is probably the Paul of 18 July (κηʹ for ιηʹ), and the new martyr Christodoulos, who stands in the text under 27 July.
@@ -1672,6 +1693,20 @@ None of these was opened.
 - The Martyrdom of Autonomos by the Metaphrastes
 - The Menaia
 - The printed Synaxaristes
+
+## Works Nikodemos names on 13 September
+
+None of these was opened.
+
+- Cyril of Alexandria, Commentary on John
+- Meletios of Athens, the Geography, page 453
+- Dionysios the Areopagite, Ecclesiastical Hierarchy
+- The Canonical Clement, on lots
+- The Refutation of the lately translated Testament, page 215
+- Apollinarios, on Numbers
+- Theophylaktos, Commentary on Jonah
+- The Life of Cornelius the centurion by the Metaphrastes
+- The New Eklogion
 
 ## Works Nikodemos names on 18 May
 
