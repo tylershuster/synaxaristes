@@ -126,7 +126,7 @@ Delehaye's entry 2, Kyrillos of Gortyna, is not in Nikodemos on this day. Entry 
 |---|---|
 | 01 Alexander, John and Paul | columns 933-934, lower text, names only; the notice of Alexander in columns 723-726, lower text, under 2 June |
 | 02 Phantinos | columns 223-224, entry 5, under 14 November; the name in columns 933-934, lower text |
-| 03 Six martyrs of Melitene, 05 Bryaine, 07 Eulalios | columns 933-934, lower text, names only |
+| 03 Six martyrs of Melitene, 05 Bryaine, 07 Eulalios | columns 933-934, lower text, names only, under 29 August |
 | 04 Sarmatas | not there |
 | 06 Sixteen Thebans | columns 933-934, lower text, name only |
 | 08 Felix, 09 Phourtounianos, 10 Septiminos, 11 Januarius | columns 933-934, entry 1 |
