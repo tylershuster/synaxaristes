@@ -35,6 +35,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **3 September** is printed pages 10-12, compared in the same way.
 - **4 September** is printed pages 12-18, compared in the same way.
 - **5 September** is printed pages 18-19, compared in the same way.
+- **27 August** is printed pages 344-346 of volume 2, compared in the same way.
 - **28 August** is printed pages 346-347 of volume 2, compared in the same way.
 - **29 August** is printed pages 347-349 of volume 2, compared in the same way.
 - **30 August** is printed pages 349-351 of volume 2, compared in the same way.
@@ -50,7 +51,7 @@ Printed by S. Raftanis at the press Parnassos, three volumes of 448, 320 and 360
 
 ## Synaxarion of Constantinople
 
-Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
+Hippolyte Delehaye, *Synaxarium ecclesiae Constantinopolitanae*, 1902: https://archive.org/details/DelehayeSynaxariumConstantinopolitanum. 1 September is columns 1-6, 2 September columns 5-8, 3 September columns 9-12, 4 September columns 11-18, 5 September columns 15-22, 27 August columns 927-930, 28 August columns 929-932, 29 August columns 931-934, 30 August columns 933-934, and 31 August columns 935-940.
 
 1 September:
 
@@ -122,6 +123,16 @@ Delehaye's entry 6 begins with Okeanos, whom Nikodemos does not name on this day
 
 Delehaye's entry 2, Kyrillos of Gortyna, is not in Nikodemos on this day. Entry 4, Thouthael and Bebaia, is in Nikodemos on 4 September. Entry 5, Herais, is the Rhais whom his note puts on 23 September.
 
+27 August:
+
+| Commemoration | Delehaye |
+|---|---|
+| 01 Poimen | columns 927-928, entry 1 |
+| 02 Liberius, pope of Rome | columns 927-930, entry 2 |
+| 03 Hosios of Cordoba | columns 929-930, entry 3 |
+| 04 Baptism of the eunuch, 05 Anthousa the New | columns 929-930, lower text |
+| 06 Phanourios | not there |
+
 28 August:
 
 | Commemoration | Delehaye |
@@ -170,7 +181,7 @@ The list of misprints on page 367 corrects two words of 4 September: ἀνθρώ
 
 For 5 September every saint of the day is in the index under the 5th, with Abdaios spelled Αὐδαῖος, and no other saint was seen there. The list of misprints has nothing for pages 21-23.
 
-The index was read through for 28, 29, 30 and 31 August. Every commemoration of the four days is in it, and it has no other saint under any of them. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
+The index was read through for 27, 28, 29, 30 and 31 August. Every commemoration of the five days is in it, and it has no other saint under any of them. It puts an asterisk before the thirty-three martyrs of 28 August, whose heading has none.
 
 ## Works Nikodemos names on 1 September
 
@@ -238,6 +249,15 @@ None of these was opened.
 - Chrysostom, Augustine, Ambrose, Theophylaktos and Theodoretos, that Zacharias was high priest
 - Gregory the Theologian, discourse to Heron the philosopher (Oration 25); discourses on the priesthood by him and by Chrysostom
 - Menaia, printed
+
+## Works Nikodemos names on 27 August
+
+None of these was opened.
+
+- Paul Evergetinos, Synagoge, pages 281-282
+- Meletios of Athens, Ecclesiastical History, volume 2, page 342
+- The Menaia, for Euthalia
+- New Leimonarion, for the martyrdom of Phanourios
 
 ## Works Nikodemos names on 28 August
 
