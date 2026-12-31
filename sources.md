@@ -171,7 +171,7 @@ Delehaye's entry 4, Ourbanos and those with him, is in Nikodemos on 5 September.
 | 01 Eudokimos | columns 857-858, entry 1 |
 | 02 Joseph of Arimathea | columns 857-858, apparatus |
 | 03 The twelve Roman martyrs | columns 857-858, apparatus |
-| 04 The dedication at Blachernae and the going out of the Cross | columns 857-858, entry 3; the forefeast of the Cross in the apparatus |
+| 04 The dedication at Blachernae and the going out of the Cross | columns 857-858, entry 3; the forefeast of the Cross in the apparatus; the notice of the procession under 30 July, columns 855-856, entry 7 |
 
 1 August:
 
