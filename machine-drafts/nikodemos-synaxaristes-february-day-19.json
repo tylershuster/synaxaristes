@@ -1,0 +1,1176 @@
+{
+ "identifier_prefix": "nikodemos-synaxaristes",
+ "month": "february",
+ "day": 19,
+ "directory": "nikodemos-the-hagiorite/synaxaristes",
+ "title": "Synaxaristes: 19 February",
+ "description": "Nikodemos the Hagiorite, Synaxaristes of the Twelve Months of the Year, volume 2 (Venice, 1819), pages 138-141. Machine draft: transcribed, annotated and translated by a language model. A sentence counts as read by a person only when its status is checked, revised or final.",
+ "units": [
+  {
+   "identifier": "commemoration-01",
+   "title": "1. Archippos the apostle",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:138",
+     "greek": "Τῷ{ὁ|article-dative-masculine-singular|the} αὐτῷ{αὐτός|pronoun-dative-masculine-singular|same} Μηνὶ{μήν|noun-dative-masculine-singular|month} ΙΘʹ{ιθʹ|numeral|19}. Μνήμη{μνήμη|noun-nominative-feminine-singular|memory, commemoration} τοῦ{ὁ|article-genitive-masculine-singular|the} Ἁγίου{ἅγιος|adjective-genitive-masculine-singular|holy, saint} Ἀποστόλου{ἀπόστολος|noun-genitive-masculine-singular|apostle} Ἀρχίππου{Ἄρχιππος|noun-genitive-masculine-singular|Archippos}.",
+     "english": "In the same month, on the 19th, commemoration of the holy apostle Archippos.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading.",
+     "notes": [
+      [
+       "source",
+       "Delehaye 1902, 20 February, entry 1, columns 475-478, with Philemon and Apphia; several manuscripts in his apparatus to 19 February, columns 475-476, have them on this day."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "verses",
+     "venice_1819": "2:138",
+     "margin": "Ἄρχιππος{Ἄρχιππος|noun-nominative-masculine-singular|Archippos}.",
+     "greek": "„Ποθῶν{ποθέω|participle-present-active-nominative-masculine-singular|desire} τὸν{ὁ|article-accusative-masculine-singular|the} ἀκρόγωνον{ἀκρόγωνος|adjective-accusative-masculine-singular|at the corner} Ἄρχιππος{Ἄρχιππος|noun-nominative-masculine-singular|Archippos} λίθον{λίθος|noun-accusative-masculine-singular|stone}, / Κατηλοήθη{καταλοάω|verb-aorist-passive-indicative-third-person-singular|be threshed, be crushed} (ἤτοι{ἤτοι|conjunction|that is} ἀλέσθη{ἀλέθω|verb-aorist-passive-indicative-third-person-singular|be ground}) τῷ{ὁ|article-dative-masculine-singular|the} πόθῳ{πόθος|noun-dative-masculine-singular|longing} τούτου{οὗτος|pronoun-genitive-masculine-singular|this} λίθοις{λίθος|noun-dative-masculine-plural|stone}.",
+     "english": "Longing for the corner stone, Archippos / was threshed (that is, was ground) with stones through longing for it.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "τούτου is the corner stone, Christ. The words in parentheses explain the old verb; they stand outside the meter.",
+     "notes": [
+      [
+       "scripture",
+       "Ephesians 2:20, \"Jesus Christ himself being the chief corner stone\"."
+      ]
+     ]
+    },
+    {
+     "number": "003",
+     "part": "verses",
+     "venice_1819": "2:138",
+     "greek": "* „Ἄρχιππος{Ἄρχιππος|noun-nominative-masculine-singular|Archippos} δεκάτῃ{δέκατος|adjective-dative-feminine-singular|tenth} ἐνάτῃ{ἔνατος|adjective-dative-feminine-singular|ninth} θάνε{θνῄσκω|verb-aorist-active-indicative-third-person-singular|die} χερμαδίοισιν{χερμάδιον|noun-dative-neuter-plural|boulder}. (ἤτοι{ἤτοι|conjunction|that is} μὲ{μέ|preposition|with} πέτρας{πέτρα|noun-accusative-feminine-plural|stone} τόσον{τόσον|adverb|so much} μεγάλας{μέγας|adjective-accusative-feminine-plural|great}, ὥστε{ὥστε|conjunction|so that} ὁποῦ{ὁποῦ|conjunction|that (with ὥστε)} γεμόζουσι{γεμόζω|verb-present-active-indicative-third-person-plural|fill} τὴν{ὁ|article-accusative-feminine-singular|the} χεῖρα{χείρ|noun-accusative-feminine-singular|hand}.)",
+     "english": "* Archippos died on the nineteenth by boulders (that is, by stones so large that they fill the hand).",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "χερμαδίοισιν is a Homeric word, explained in the parentheses. * marks a verse that is not in the Menaia and is supplied from the manuscript. The third line gives the day.",
+     "notes": [
+      [
+       "lexical",
+       "γεμόζουσι is \"fill\", beside γεμίζουσι and γεμόνουσι."
+      ]
+     ]
+    },
+    {
+     "number": "004",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} ἐχρημάτισε{χρηματίζω|verb-aorist-active-indicative-third-person-singular|be, serve as} μαθητὴς{μαθητής|noun-nominative-masculine-singular|disciple} τοῦ{ὁ|article-genitive-masculine-singular|the} Ἀποστόλου{ἀπόστολος|noun-genitive-masculine-singular|apostle} Παύλου{Παῦλος|noun-genitive-masculine-singular|Paul}, ἀπὸ{ἀπό|preposition|from, by} τὸν{ὁ|article-accusative-masculine-singular|the} ὁποῖον{ὁποῖος|pronoun-accusative-masculine-singular|which (with the article)} ἐπαινεῖται{ἐπαινέω|verb-present-passive-indicative-third-person-singular|praise}, καὶ{καί|conjunction|and, also, even} συστρατιώτης{συστρατιώτης|noun-nominative-masculine-singular|fellow soldier} αὐτοῦ{αὐτός|pronoun-genitive-masculine-singular|his, him, itself} ὀνομάζεται{ὀνομάζω|verb-present-middle-passive-indicative-third-person-singular|name} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} πρὸς{πρός|preposition|to, towards; besides} Φιλήμονα{Φιλήμων|noun-accusative-masculine-singular|Philemon} Ἐπιστολῇ{ἐπιστολή|noun-dative-feminine-singular|letter, epistle}, καὶ{καί|conjunction|and, also, even} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} πρὸς{πρός|preposition|to, towards; besides} Κολασσαεῖς{Κολασσαεύς|noun-accusative-masculine-plural|Colossian} Ἐπιστολῇ{ἐπιστολή|noun-dative-feminine-singular|letter, epistle} γράφει{γράφω|verb-present-active-indicative-third-person-singular|write} περὶ{περί|preposition|about, concerning} αὐτοῦ{αὐτός|pronoun-genitive-masculine-singular|his, him, itself}. „Εἴπατε{λέγω|verb-aorist-active-imperative-second-person-plural|say} Ἀρχίππῳ{Ἄρχιππος|noun-dative-masculine-singular|Archippos}, βλέπε{βλέπω|verb-present-active-imperative-second-person-singular|see, take heed} τὴν{ὁ|article-accusative-feminine-singular|the} διακονίαν{διακονία|noun-accusative-feminine-singular|ministry, service}, ἣν{ὅς|pronoun-accusative-feminine-singular|which} παρέλαβες{παραλαμβάνω|verb-aorist-active-indicative-second-person-singular|receive} ἐν{ἐν|preposition|in} Κυρίῳ{κύριος|noun-dative-masculine-singular|Lord} ἵνα{ἵνα|conjunction|in order that} αὐτὴν{αὐτός|pronoun-accusative-feminine-singular|it, her} πληρῇς{πληρόω|verb-present-active-subjunctive-second-person-singular|fulfill} (Κολ{Κολασσαεύς|noun-accusative-masculine-plural|Colossian (printed short)}: δʹ{δʹ|numeral|4}. 17{17|numeral|17}.)",
+     "english": "He was a disciple of the apostle Paul, by whom he is praised, and he is called his fellow soldier in the epistle to Philemon; and in the epistle to the Colossians he writes about him, \"Say to Archippos, Take heed to the ministry which thou hast received in the Lord, that thou fulfil it\" (Colossians 4:17).",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "The subject of γράφει is Paul.",
+     "notes": [
+      [
+       "scripture",
+       "Philemon 2; Colossians 4:17."
+      ],
+      [
+       "textual",
+       "πληρῇς is so printed; the New Testament has πληροῖς."
+      ],
+      [
+       "textual",
+       "Κολ: is so printed, short for Κολασσαεῖς. The quotation has no closing mark."
+      ]
+     ]
+    },
+    {
+     "number": "005",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} λοιπὸν{λοιπόν|adverb|then, therefore} εὑρισκόμενος{εὑρίσκω|participle-present-passive-nominative-masculine-singular|find; passive: be} εἰς{εἰς|preposition|into, to, in} τὰς{ὁ|article-accusative-feminine-plural|the} Κολασσὰς{Κολασσαί|noun-accusative-feminine-plural|Colossae}, αἱ{ὁ|article-nominative-feminine-plural|the} ὁποῖαι{ὁποῖος|pronoun-nominative-feminine-plural|which (with the article)} εἶναι{εἰμί|verb-present-active-indicative-third-person-singular|be} Πόλις{πόλις|noun-nominative-feminine-singular|city} τῆς{ὁ|article-genitive-feminine-singular|the} Φρυγίας{Φρυγία|noun-genitive-feminine-singular|Phrygia}, ἐκήρυττε{κηρύσσω|verb-imperfect-active-indicative-third-person-singular|proclaim, preach} τὸν{ὁ|article-accusative-masculine-singular|the} λόγον{λόγος|noun-accusative-masculine-singular|word} τοῦ{ὁ|article-genitive-neuter-singular|the} Εὐαγγελίου{εὐαγγέλιον|noun-genitive-neuter-singular|Gospel} ὁμοῦ{ὁμοῦ|adverb|together} μὲ{μέ|preposition|with} τὸν{ὁ|article-accusative-masculine-singular|the} Ἅγιον{ἅγιος|adjective-accusative-masculine-singular|holy, saint} Φιλήμονα{Φιλήμων|noun-accusative-masculine-singular|Philemon}.",
+     "english": "So this man, being at Colossae, which is a city of Phrygia, was preaching the word of the gospel together with Saint Philemon.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "006",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} οἱ{ὁ|article-nominative-masculine-plural|the} ἐκεῖσε{ἐκεῖσε|adverb|there} εἰδωλολάτραι{εἰδωλολάτρης|noun-nominative-masculine-plural|idolater} ὥρμησαν{ὁρμάω|verb-aorist-active-indicative-third-person-plural|rush, set out} ἐναντίον{ἐναντίον|preposition|against, over against} τους{αὐτός|pronoun-genitive-masculine-plural|them}, καὶ{καί|conjunction|and, also, even} πιάσαντες{πιάνω|participle-aorist-active-nominative-masculine-plural|seize} τὸν{ὁ|article-accusative-masculine-singular|the} Ἀπόστολον{ἀπόστολος|noun-accusative-masculine-singular|apostle} τοῦτον{οὗτος|pronoun-accusative-masculine-singular|this}, ἔφερον{φέρω|verb-aorist-active-indicative-third-person-plural|bring} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Ἡγεμόνα{ἡγεμών|noun-accusative-masculine-singular|governor} Ἀδροκλῆν{Ἀδροκλῆς|noun-accusative-masculine-singular|Adrokles}.",
+     "english": "Hence the idolaters there rushed against them, and, having seized this apostle, they brought him to the governor Adrokles.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "source",
+       "Delehaye’s text names him Androkles, and puts the attack at a feast of Artemis."
+      ]
+     ]
+    },
+    {
+     "number": "007",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Μὴ{μή|adverb|not} πεισθεὶς{πείθω|participle-aorist-passive-nominative-masculine-singular|persuade} λοιπὸν{λοιπόν|adverb|then, therefore} νὰ{νά|particle|to, that (with the subjunctive)} θυσιάσῃ{θυσιάζω|verb-aorist-active-subjunctive-third-person-singular|sacrifice} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} εἴδωλον{εἴδωλον|noun-accusative-neuter-singular|idol} τὸ{ὁ|article-accusative-neuter-singular|the} καλούμενον{καλέω|participle-present-passive-accusative-neuter-singular|call} Μηνᾶν{Μηνᾶς|noun-accusative-masculine-singular|Menas}, ἐβάλθη{βάλλω|verb-aorist-passive-indicative-third-person-singular|throw, put} μέσα{μέσα|adverb|within} εἰς{εἰς|preposition|into, to, in} ἕνα{εἷς|adjective-accusative-masculine-singular|one, a} λάκκον{λάκκος|noun-accusative-masculine-singular|pit} καὶ{καί|conjunction|and, also, even} ἐχώσθη{χόνω|verb-aorist-passive-indicative-third-person-singular|bury} ἕως{ἕως|preposition|until, up to} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} μέσην{μέση|noun-accusative-feminine-singular|waist, middle}.",
+     "english": "So, not having been persuaded to sacrifice to the idol called Menas, he was put into a pit and was buried up to the waist.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "historical",
+       "The idol is probably the Phrygian god Men."
+      ]
+     ]
+    },
+    {
+     "number": "008",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Ἔπειτα{ἔπειτα|adverb|then, afterwards} ἐκεντήθη{κεντάω|verb-aorist-passive-indicative-third-person-singular|pierce} μὲ{μέ|preposition|with} βελόνας{βελόνη|noun-accusative-feminine-plural|needle} ἀπὸ{ἀπό|preposition|from, by} παιδία{παιδίον|noun-accusative-neuter-plural|child}, καὶ{καί|conjunction|and, also, even} τελευταῖον{τελευταῖον|adverb|at last} λιθοβοληθεὶς{λιθοβολέω|participle-aorist-passive-nominative-masculine-singular|stone}, ἐτελειώθη{τελειόω|verb-aorist-passive-indicative-third-person-singular|be made perfect, die}, καὶ{καί|conjunction|and, also, even} ἔλαβε{λαμβάνω|verb-aorist-active-indicative-third-person-singular|take, receive} παρὰ{παρά|preposition|beside, in; by, from} Κυρίου{κύριος|noun-genitive-masculine-singular|Lord; lord, master} τὸν{ὁ|article-accusative-masculine-singular|the} τοῦ{ὁ|article-genitive-neuter-singular|the} Μαρτυρίου{μαρτύριον|noun-genitive-neuter-singular|martyrdom} ἀμαράντινον{ἀμαράντινος|adjective-accusative-masculine-singular|unfading} Στέφανον{στέφανος|noun-accusative-masculine-singular|crown}. (1)",
+     "english": "Then he was pricked with needles by children, and, last of all having been stoned, he was perfected, and received from the Lord the unfading crown of martyrdom. (1)",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "1 Peter 5:4, \"a crown of glory that fadeth not away\"."
+      ],
+      [
+       "source",
+       "Delehaye’s text has the children prick him with their writing styles."
+      ]
+     ]
+    },
+    {
+     "number": "009",
+     "part": "footnote",
+     "venice_1819": "2:138-left",
+     "footnote_of": "008",
+     "greek": "(1) Ὅρα{ὁράω|verb-present-active-imperative-second-person-singular|see} καὶ{καί|conjunction|and, also, even} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} εἰκοστὴν{εἰκοστός|adjective-accusative-feminine-singular|twentieth} δευτέραν{δεύτερος|adjective-accusative-feminine-singular|second} τοῦ{ὁ|article-genitive-masculine-singular|the} Νοεμβρίου{Νοέμβριος|noun-genitive-masculine-singular|November}, ὅπου{ὅπου|adverb|where} ἑορτάζεται{ἑορτάζω|verb-present-middle-passive-indicative-third-person-singular|celebrate} ὁ{ὁ|article-nominative-masculine-singular|the} Ἀπόστολος{ἀπόστολος|noun-nominative-masculine-singular|apostle} οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} Ἄρχιππος{Ἄρχιππος|noun-nominative-masculine-singular|Archippos} μετὰ{μετά|preposition|after; with} τοῦ{ὁ|article-genitive-masculine-singular|the} Φιλήμονος{Φιλήμων|noun-genitive-masculine-singular|Philemon} καὶ{καί|conjunction|and, also, even} Ὀνησίμου{Ὀνήσιμος|noun-genitive-masculine-singular|Onesimos}.",
+     "english": "(1) See also on the twenty-second of November, where this apostle Archippos is celebrated with Philemon and Onesimos.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "The note is set in one column over the whole width of the page."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "identifier": "commemoration-02",
+   "title": "2. Maximos, Theodotos, and Hesychios",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:138",
+     "greek": "Τῇ{ὁ|article-dative-feminine-singular|the} αὐτῇ{αὐτός|pronoun-dative-feminine-singular|same} ἡμέρᾳ{ἡμέρα|noun-dative-feminine-singular|day} Μνήμη{μνήμη|noun-nominative-feminine-singular|memory, commemoration} τῶν{ὁ|article-genitive-masculine-plural|the} Ἁγίων{ἅγιος|adjective-genitive-masculine-plural|holy, saint} Μαρτύρων{μάρτυς|noun-genitive-masculine-plural|martyr} Μαξίμου{Μάξιμος|noun-genitive-masculine-singular|Maximos}, Θεοδότου{Θεόδοτος|noun-genitive-masculine-singular|Theodotos}, καὶ{καί|conjunction|and, also, even} Ἡσυχίου{Ἡσύχιος|noun-genitive-masculine-singular|Hesychios}.",
+     "english": "On the same day, commemoration of the holy martyrs Maximos, Theodotos, and Hesychios.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading. The notice that follows the next heading tells of these three too.",
+     "notes": [
+      [
+       "source",
+       "Delehaye 1902, 19 February, entry 1, columns 475-476, without Hesychios, who is added in manuscripts of his apparatus."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "verses",
+     "venice_1819": "2:138",
+     "margin": "Μάξιμος{Μάξιμος|noun-nominative-masculine-singular|Maximos}. Θεόδοτος{Θεόδοτος|noun-nominative-masculine-singular|Theodotos}. Ἡσύχιος{Ἡσύχιος|noun-nominative-masculine-singular|Hesychios}.",
+     "greek": "„Ἀνδρῶν{ἀνήρ|noun-genitive-masculine-plural|man} τριὰς{τριάς|noun-nominative-feminine-singular|triad, three} σύναθλος{σύναθλος|adjective-nominative-feminine-singular|contending together} εὐσθενεστάτη{εὐσθενής|adjective-nominative-feminine-singular|strong; superlative: most mighty}, / Ἀνδρίζεταί{ἀνδρίζω|verb-present-middle-indicative-third-person-singular|play the man, be brave} σοι{σύ|pronoun-dative-masculine-singular|you} καὶ{καί|conjunction|and, also, even} τομῆς{τομή|noun-genitive-feminine-singular|cutting} τριὰς{Τριάς|noun-vocative-feminine-singular|Trinity} μέχρι{μέχρι|preposition|until}.",
+     "english": "A most mighty triad of men, fellow contestants, / plays the man for you, O Trinity, even to the cutting.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "The second τριάς is taken as an address to the Holy Trinity. \"The cutting\" is the beheading.",
+     "notes": [
+      [
+       "textual",
+       "The Trinity is printed without a capital, τριὰς."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "identifier": "commemoration-03",
+   "title": "3. Asklepiodote",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:138",
+     "greek": "Μνήμη{μνήμη|noun-nominative-feminine-singular|memory, commemoration} τῆς{ὁ|article-genitive-feminine-singular|the} Ἁγίας{ἅγιος|adjective-genitive-feminine-singular|holy} Μάρτυρος{μάρτυς|noun-genitive-feminine-singular|martyr} Ἀσκληπιοδότης{Ἀσκληπιοδότη|noun-genitive-feminine-singular|Asklepiodote}.",
+     "english": "Commemoration of the holy martyr Asklepiodote.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading.",
+     "notes": [
+      [
+       "source",
+       "Delehaye 1902, 19 February, entry 1, columns 475-476, with Maximos and Theodotos. The three are also on 17 September."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "verses",
+     "venice_1819": "2:138",
+     "margin": "Ἀσκληπιοδότη{Ἀσκληπιοδότη|noun-nominative-feminine-singular|Asklepiodote}.",
+     "greek": "„Ἔστεψε{στέφω|verb-aorist-active-indicative-third-person-singular|crown} Χριστὸς{Χριστός|noun-nominative-masculine-singular|Christ} τὴν{ὁ|article-accusative-feminine-singular|the} Ἀσκληπιοδότην{Ἀσκληπιοδότη|noun-accusative-feminine-singular|Asklepiodote}, / Ἧς{ὅς|pronoun-genitive-feminine-singular|which} ἐξέκοψε{ἐκκόπτω|verb-aorist-active-indicative-third-person-singular|cut off} τὴν{ὁ|article-accusative-feminine-singular|the} κεφαλὴν{κεφαλή|noun-accusative-feminine-singular|head} τὸ{ὁ|article-nominative-neuter-singular|the} Ξίφος{ξίφος|noun-nominative-neuter-singular|sword}.",
+     "english": "Christ crowned Asklepiodote, / whose head the sword cut off.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "003",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Οὗτοι{οὗτος|pronoun-nominative-masculine-plural|these} οἱ{ὁ|article-nominative-masculine-plural|the} ἀνωτέρω{ἀνωτέρω|adverb|above, before-mentioned} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} παρασταθέντες{παρίστημι|participle-aorist-passive-nominative-masculine-plural|present, bring before} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Ἡγεμόνα{ἡγεμών|noun-accusative-masculine-singular|governor}, καὶ{καί|conjunction|and, also, even} μὴ{μή|adverb|not} πεισθέντες{πείθω|participle-aorist-passive-nominative-masculine-plural|persuade} νὰ{νά|particle|to, that (with the subjunctive)} ἀρνηθοῦν{ἀρνέομαι|verb-aorist-passive-subjunctive-third-person-plural|deny} τὸν{ὁ|article-accusative-masculine-singular|the} Χριστὸν{Χριστός|noun-accusative-masculine-singular|Christ}, πολλὰς{πολύς|adjective-accusative-feminine-plural|many} τιμωρίας{τιμωρία|noun-accusative-feminine-plural|punishment} ἔπαθον{πάσχω|verb-aorist-active-indicative-third-person-plural|suffer}.",
+     "english": "These saints above, having been presented to the governor, and not having been persuaded to deny Christ, suffered many punishments.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "\"Above\" are Maximos, Theodotos, and Hesychios with Asklepiodote.",
+     "notes": []
+    },
+    {
+     "number": "004",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Καὶ{καί|conjunction|and, also, even} πρῶτον{πρῶτον|adverb|first} μὲν{μέν|particle|on the one hand} κρεμασθέντες{κρεμάννυμι|participle-aorist-passive-nominative-masculine-plural|hang} ἐπάνω{ἐπάνω|adverb|on top of} εἰς{εἰς|preposition|into, to, in} ξύλον{ξύλον|noun-accusative-neuter-singular|wood; stocks}, ἐξέσθησαν{ξέω|verb-aorist-passive-indicative-third-person-plural|scrape} μὲ{μέ|preposition|with} ὀνύχια{ὀνύχιον|noun-accusative-neuter-plural|claw; nail} σιδηρᾶ{σιδηροῦς|adjective-accusative-neuter-plural|of iron}, ἔπειτα{ἔπειτα|adverb|then, afterwards} μεταφέρονται{μεταφέρω|verb-present-passive-indicative-third-person-plural|carry over} καὶ{καί|conjunction|and, also, even} τραβίζονται{τραβίζω|verb-present-passive-indicative-third-person-plural|draw, pull, drag} ἀπὸ{ἀπό|preposition|from, by} μίαν{εἷς|adjective-accusative-feminine-singular|one, a} Πόλιν{πόλις|noun-accusative-feminine-singular|city} εἰς{εἰς|preposition|into, to, in} ἄλλην{ἄλλος|adjective-accusative-feminine-singular|other}, μετὰ{μετά|preposition|after; with} ταῦτα{οὗτος|pronoun-accusative-neuter-plural|these} δίδονται{δίδω|verb-present-passive-indicative-third-person-plural|give} εἰς{εἰς|preposition|into, to, in} τὰ{ὁ|article-accusative-neuter-plural|the} θηρία{θηρίον|noun-accusative-neuter-plural|wild beast} διὰ{διά|preposition|through, on account of} νὰ{νά|particle|to, that (with the subjunctive)} τοὺς{αὐτός|pronoun-accusative-masculine-plural|them} φάγουν{τρώγω|verb-aorist-active-subjunctive-third-person-plural|eat}, ἀλλ’{ἀλλά|conjunction|but} ὅμως{ὅμως|adverb|nevertheless} ὑπὸ{ὑπό|preposition|by} τῆς{ὁ|article-genitive-feminine-singular|the} θείας{θεῖος|adjective-genitive-feminine-singular|divine} χάριτος{χάρις|noun-genitive-feminine-singular|grace} ἐφυλάχθησαν{φυλάσσω|verb-aorist-passive-indicative-third-person-plural|keep, guard} ἀβλαβεῖς{ἀβλαβής|adjective-nominative-masculine-plural|unharmed}.",
+     "english": "And first, having been hung up on wood, they were scraped with iron claws; then they are carried and dragged from one city to another; after these things they are given to the wild beasts to eat them, but yet they were kept unharmed by divine grace.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "005",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Ὁμοίως{ὁμοίως|adverb|likewise} καὶ{καί|conjunction|and, also, even} ἡ{ὁ|article-nominative-feminine-singular|the} Ἁγία{ἅγιος|adjective-nominative-feminine-singular|holy} Ἀσκληπιοδότη{Ἀσκληπιοδότη|noun-nominative-feminine-singular|Asklepiodote} ῥιφθεῖσα{ῥίπτω|participle-aorist-passive-nominative-feminine-singular|throw} κατὰ{κατά|preposition|according to, during, at; against} γῆς{γῆ|noun-genitive-feminine-singular|earth} ἐτανύσθη{τανύω|verb-aorist-passive-indicative-third-person-singular|stretch} ἐπάνω{ἐπάνω|adverb|on top of} εἰς{εἰς|preposition|into, to, in} ξύλον{ξύλον|noun-accusative-neuter-singular|wood; stocks}, ἔπειτα{ἔπειτα|adverb|then, afterwards} ἐδέθη{δένω|verb-aorist-passive-indicative-third-person-singular|bind} εἰς{εἰς|preposition|into, to, in} ἕνα{εἷς|adjective-accusative-masculine-singular|one, a} ταῦρον{ταῦρος|noun-accusative-masculine-singular|bull}.",
+     "english": "Likewise Saint Asklepiodote also, having been thrown to the ground, was stretched on wood, and then was bound to a bull.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "006",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Μετὰ{μετά|preposition|after; with} ταῦτα{οὗτος|pronoun-accusative-neuter-plural|these} ὅλοι{ὅλος|adjective-nominative-masculine-plural|all, whole} ὁμοῦ{ὁμοῦ|adverb|together} λιθοβολοῦνται{λιθοβολέω|verb-present-passive-indicative-third-person-plural|stone}, καὶ{καί|conjunction|and, also, even} σύρονται{σύρω|verb-present-passive-indicative-third-person-plural|drag} εἰς{εἰς|preposition|into, to, in} τόπους{τόπος|noun-accusative-masculine-plural|place} ἀλσώδεις{ἀλσώδης|adjective-accusative-masculine-plural|wooded} καὶ{καί|conjunction|and, also, even} δυσβάτους{δύσβατος|adjective-accusative-masculine-plural|hard to cross}, καὶ{καί|conjunction|and, also, even} τελευταῖον{τελευταῖον|adverb|at last} ἀποκεφαλίζονται{ἀποκεφαλίζω|verb-present-passive-indicative-third-person-plural|behead}, καὶ{καί|conjunction|and, also, even} οὕτως{οὕτως|adverb|thus} οἱ{ὁ|article-nominative-masculine-plural|the} μακάριοι{μακάριος|adjective-nominative-masculine-plural|blessed} λαμβάνουν{λαμβάνω|verb-present-active-indicative-third-person-plural|receive} τοὺς{ὁ|article-accusative-masculine-plural|the} Στεφάνους{στέφανος|noun-accusative-masculine-plural|crown} τῆς{ὁ|article-genitive-feminine-singular|the} ἀθλήσεως{ἄθλησις|noun-genitive-feminine-singular|contest, martyrdom}.",
+     "english": "After these things they are all stoned together, and are dragged into wooded and impassable places, and last of all are beheaded; and so the blessed ones receive the crowns of the contest.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identifier": "commemoration-04",
+   "title": "4. Rabboulas",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:138",
+     "greek": "Ὁ{ὁ|article-nominative-masculine-singular|the} Ὅσιος{ὅσιος|adjective-nominative-masculine-singular|holy, venerable} Πατὴρ{πατήρ|noun-nominative-masculine-singular|father} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas} ἐν{ἐν|preposition|in} εἰρήνῃ{εἰρήνη|noun-dative-feminine-singular|peace} τελειοῦται{τελειόω|verb-present-middle-passive-indicative-third-person-singular|be made perfect, die}.",
+     "english": "Our venerable father Rabboulas is perfected in peace.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading.",
+     "notes": [
+      [
+       "source",
+       "Delehaye 1902, 19 February, apparatus, columns 475-476, from two manuscripts."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "verses",
+     "venice_1819": "2:138",
+     "margin": "Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas}.",
+     "greek": "„Βουλὰς{βουλή|noun-accusative-feminine-plural|counsel; council} Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas} θεὶς{τίθημι|participle-aorist-active-nominative-masculine-singular|set, put} ἀπράκτους{ἄπρακτος|adjective-accusative-feminine-plural|without effect} Δαιμόνων{δαίμων|noun-genitive-masculine-plural|demon}, / Ἀπῆρε{ἀπαίρω|verb-aorist-active-indicative-third-person-singular|depart} βουλῆς{βουλή|noun-genitive-feminine-singular|counsel, will} τοῦ{ὁ|article-genitive-masculine-singular|the} Θεοῦ{θεός|noun-genitive-masculine-singular|God} τῶν{ὁ|article-genitive-neuter-plural|the} ἐνθάδε{ἐνθάδε|adverb|here}.",
+     "english": "Rabboulas, having made void the counsels of demons, / departed from the things here by the counsel of God.",
+     "status": "drafted",
+     "confidence": "probable",
+     "reasoning": "The verse plays on Ῥαβουλᾶς and βουλή, \"counsel\". The genitive βουλῆς does not fit ἀπῆρε τῶν ἐνθάδε, so it is translated as the dative.",
+     "notes": [
+      [
+       "textual",
+       "βουλῆς is so printed; the machine text of the 1868 edition shows βουλῇ."
+      ]
+     ]
+    },
+    {
+     "number": "003",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} ὁ{ὁ|article-nominative-masculine-singular|the} ἐν{ἐν|preposition|in} Ἁγίοις{ἅγιος|adjective-dative-masculine-plural|holy, saint} Πατὴρ{πατήρ|noun-nominative-masculine-singular|father} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} κατὰ{κατά|preposition|according to, during, at; against} τοὺς{ὁ|article-accusative-masculine-plural|the} χρόνους{χρόνος|noun-accusative-masculine-plural|time, year} τοῦ{ὁ|article-genitive-masculine-singular|the} Βασιλέως{βασιλεύς|noun-genitive-masculine-singular|emperor} Ζήνωνος{Ζήνων|noun-genitive-masculine-singular|Zenon} ἐν{ἐν|preposition|in} ἔτει{ἔτος|noun-dative-neuter-singular|year} υοϛʹ{υοϛʹ|numeral|476}. ἐγεννήθη{γεννάω|verb-aorist-passive-indicative-third-person-singular|beget, bear; passive: be born} δὲ{δέ|particle|and, but} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Πόλιν{πόλις|noun-accusative-feminine-singular|city} τὴν{ὁ|article-accusative-feminine-singular|the} λεγομένην{λέγω|participle-present-middle-passive-accusative-feminine-singular|say; passive: be called} Σαμόσατα{Σαμόσατα|noun-accusative-neuter-plural|Samosata}, ἡ{ὁ|article-nominative-feminine-singular|the} ὁποία{ὁποῖος|pronoun-nominative-feminine-singular|which (with the article)} τώρα{τώρα|adverb|now} κοινῶς{κοινῶς|adverb|in common} ὀνομάζεται{ὀνομάζω|verb-present-middle-passive-indicative-third-person-singular|name} Σεμψὰτ{Σεμψάτ|noun-nominative-neuter-singular|Sempsat}, εὑρισκομένη{εὑρίσκω|participle-present-middle-passive-nominative-feminine-singular|find; passive: be in a place} ἐν{ἐν|preposition|in} τῇ{ὁ|article-dative-feminine-singular|the} Συρίᾳ{Συρία|noun-dative-feminine-singular|Syria}, καὶ{καί|conjunction|and, also, even} τιμημένη{τιμάω|participle-perfect-passive-nominative-feminine-singular|honor} μὲ{μέ|preposition|with} θρόνον{θρόνος|noun-accusative-masculine-singular|throne} Ἐπισκόπου{ἐπίσκοπος|noun-genitive-masculine-singular|bishop} ὑπὸ{ὑπό|preposition|by} τὸν{ὁ|article-accusative-masculine-singular|the} Ἐδέσσης{Ἔδεσσα|noun-genitive-feminine-singular|Edessa} Μητροπολίτην{μητροπολίτης|noun-accusative-masculine-singular|metropolitan}.",
+     "english": "This father of ours among the saints Rabboulas lived in the times of the emperor Zenon, in the year 476. And he was born in the city called Samosata, which is now commonly named Sempsat, being in Syria, and honored with a bishop’s throne under the metropolitan of Edessa.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "The numeral is printed with ς for ϛ."
+      ],
+      [
+       "historical",
+       "Samosata, later Samsat, lay on the Euphrates."
+      ]
+     ]
+    },
+    {
+     "number": "004",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Παιδευθεὶς{παιδεύω|participle-aorist-passive-nominative-masculine-singular|teach} δὲ{δέ|particle|and, but} ἀπὸ{ἀπό|preposition|from, by} ἕνα{εἷς|adjective-accusative-masculine-singular|one, a} ἄνδρα{ἀνήρ|noun-accusative-masculine-singular|man, husband} ἐνδοξότατον{ἔνδοξος|adjective-accusative-masculine-singular|glorious}, Βαρυψαβᾶν{Βαρυψαβᾶς|noun-accusative-masculine-singular|Barypsabas} ὀνομαζόμενον{ὀνομάζω|participle-present-passive-accusative-masculine-singular|name}, ἔμαθε{μανθάνω|verb-aorist-active-indicative-third-person-singular|learn} τὴν{ὁ|article-accusative-feminine-singular|the} Συριακὴν{συριακός|adjective-accusative-feminine-singular|Syriac} γλῶσσαν{γλῶσσα|noun-accusative-feminine-singular|tongue, language}.",
+     "english": "And having been taught by a most glorious man named Barypsabas, he learned the Syriac language.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "005",
+     "part": "notice",
+     "venice_1819": "2:138",
+     "greek": "Ἐπειδὴ{ἐπειδή|conjunction|since, because} δὲ{δέ|particle|and, but} ἐκ{ἐκ|preposition|out of, from} νεαρᾶς{νεαρός|adjective-genitive-feminine-singular|young} του{αὐτός|pronoun-genitive-masculine-singular|his, him} ἡλικίας{ἡλικία|noun-genitive-feminine-singular|age, stature} ἐμεταχειρίζετο{μεταχειρίζομαι|verb-imperfect-middle-indicative-third-person-singular|practice, use} κάθε{κάθε|adjective-accusative-feminine-singular|every} ἀρετὴν{ἀρετή|noun-accusative-feminine-singular|virtue}, διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ἔγινε{γίνομαι|verb-aorist-active-indicative-third-person-singular|become, happen} Μοναχός{μοναχός|noun-nominative-masculine-singular|monk}.",
+     "english": "And since from his young age he practiced every virtue, for this reason he became a monk.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "The sentence runs on to page 139."
+      ]
+     ]
+    },
+    {
+     "number": "006",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} μακρύνας{μακρύνω|participle-aorist-active-nominative-masculine-singular|go far off} ἀπὸ{ἀπό|preposition|from, by} τοὺς{ὁ|article-accusative-masculine-plural|the} ἀνθρώπους{ἄνθρωπος|noun-accusative-masculine-plural|human being}, ἐκατοίκει{κατοικέω|verb-imperfect-active-indicative-third-person-singular|dwell} εἰς{εἰς|preposition|into, to, in} τὰ{ὁ|article-accusative-neuter-plural|the} ὄρη{ὄρος|noun-accusative-neuter-plural|mountain} καὶ{καί|conjunction|and, also, even} σπήλαια{σπήλαιον|noun-accusative-neuter-plural|cave} μόνος{μόνος|adjective-nominative-masculine-singular|only, alone}: καθὼς{καθώς|conjunction|as} ἐκατοίκει{κατοικέω|verb-imperfect-active-indicative-third-person-singular|dwell} μόνος{μόνος|adjective-nominative-masculine-singular|only, alone} καὶ{καί|conjunction|and, also, even} ὁ{ὁ|article-nominative-masculine-singular|the} μέγας{μέγας|adjective-nominative-masculine-singular|great} Ἠλίας{Ἠλίας|noun-nominative-masculine-singular|Elijah}, καὶ{καί|conjunction|and, also, even} Ἰωάννης{Ἰωάννης|noun-nominative-masculine-singular|John} ὁ{ὁ|article-nominative-masculine-singular|the} Βαπτιστής{βαπτιστής|noun-nominative-masculine-singular|baptist}.",
+     "english": "Hence, having gone far from people, he dwelt in the mountains and caves alone, as the great Elijah and John the Baptist also dwelt alone.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "007",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὕστερον{ὕστερον|adverb|afterwards} δὲ{δέ|particle|and, but} ἀπὸ{ἀπό|preposition|from, by} χρόνους{χρόνος|noun-accusative-masculine-plural|time, year} ὀλίγους{ὀλίγος|adjective-accusative-masculine-plural|few}, ἐπῆγεν{ὑπάγω|verb-aorist-active-indicative-third-person-singular|go} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Φοινίκην{Φοινίκη|noun-accusative-feminine-singular|Phoenicia} ὁμοῦ{ὁμοῦ|adverb|together} μὲ{μέ|preposition|with} ἄλλους{ἄλλος|adjective-accusative-masculine-plural|other} τινάς{τις|pronoun-accusative-masculine-plural|some}.",
+     "english": "And after a few years he went to Phoenicia together with some others.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "source",
+       "Delehaye’s text has him go with one other."
+      ]
+     ]
+    },
+    {
+     "number": "008",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Καὶ{καί|conjunction|and, also, even} ἐπειδὴ{ἐπειδή|conjunction|since, because} ἐκεῖ{ἐκεῖ|adverb|there} ἔλαμψε{λάμπω|verb-aorist-active-indicative-third-person-singular|shine} περισσότερον{περισσότερον|adverb|more} μὲ{μέ|preposition|with} τὰς{ὁ|article-accusative-feminine-plural|the} ἀρετὰς{ἀρετή|noun-accusative-feminine-plural|virtue}, διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ἔγινε{γίνομαι|verb-aorist-active-indicative-third-person-singular|become, happen} φανερὸς{φανερός|adjective-nominative-masculine-singular|known, manifest} εἰς{εἰς|preposition|into, to, in} ὅλους{ὅλος|adjective-accusative-masculine-plural|all} καὶ{καί|conjunction|and, also, even} μὴ{μή|adverb|not} θέλωντας{θέλω|participle-present-active-indeclinable|will, wish}.",
+     "english": "And since there he shone more with the virtues, for this reason he became known to all, even without wanting it.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "καὶ μὴ θέλωντας belongs to Rabboulas.",
+     "notes": [
+      [
+       "source",
+       "Delehaye’s text has \"known to the great\"."
+      ]
+     ]
+    },
+    {
+     "number": "009",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} μὲ{μέ|preposition|with} τὴν{ὁ|article-accusative-feminine-singular|the} συνεργίαν{συνέργεια|noun-accusative-feminine-singular|help, working together} τοῦ{ὁ|article-genitive-masculine-singular|the} Βασιλέως{βασιλεύς|noun-genitive-masculine-singular|emperor} Ζήνωνος{Ζήνων|noun-genitive-masculine-singular|Zenon}, καὶ{καί|conjunction|and, also, even} Ἰωάννου{Ἰωάννης|noun-genitive-masculine-singular|John} τοῦ{ὁ|article-genitive-masculine-singular|the} Ἐπισκόπου{ἐπίσκοπος|noun-genitive-masculine-singular|bishop} τῆς{ὁ|article-genitive-feminine-singular|the} Βηρυτοῦ{Βηρυτός|noun-genitive-feminine-singular|Berytus}, ἤτοι{ἤτοι|conjunction|that is} τοῦ{ὁ|article-genitive-neuter-singular|the} Βερουτίου{Βερούτιον|noun-genitive-neuter-singular|Beirut}, ἐποίησε{ποιέω|verb-aorist-active-indicative-third-person-singular|make, do} Μοναστήριον{μοναστήριον|noun-accusative-neuter-singular|monastery} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} μέσον{μέσον|noun-accusative-neuter-singular|middle} τοῦ{ὁ|article-genitive-neuter-singular|the} βουνοῦ{βουνόν|noun-genitive-neuter-singular|mountain}.",
+     "english": "Hence, with the help of the emperor Zenon, and of John the bishop of Berytus, that is, of Beirut, he made a monastery in the middle of the mountain.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "συνεργίαν is so printed, for συνέργειαν, here and below."
+      ]
+     ]
+    },
+    {
+     "number": "010",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Τότε{τότε|adverb|then} λοιπὸν{λοιπόν|adverb|then, therefore} ὁ{ὁ|article-nominative-masculine-singular|the} θεῖος{θεῖος|adjective-nominative-masculine-singular|divine} οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas} καὶ{καί|conjunction|and, also, even} οἱ{ὁ|article-nominative-masculine-plural|the} σὺν{σύν|preposition|with} αὐτῷ{αὐτός|pronoun-dative-masculine-singular|same}, ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-plural|be} ἀνάμεσα{ἀνάμεσα|adverb|between, among} εἰς{εἰς|preposition|into, to, in} τοὺς{ὁ|article-accusative-masculine-plural|the} εἰδωλολάτρας{εἰδωλολάτρης|noun-accusative-masculine-plural|idolater}, καθὼς{καθώς|conjunction|as} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-plural|be} ἀνάμεσα{ἀνάμεσα|adverb|between, among} εἰς{εἰς|preposition|into, to, in} τοὺς{ὁ|article-accusative-masculine-plural|the} Ἰουδαίους{Ἰουδαῖος|noun-accusative-masculine-plural|Jew} ὁ{ὁ|article-nominative-masculine-singular|the} Παῦλος{Παῦλος|noun-nominative-masculine-singular|Paul} καὶ{καί|conjunction|and, also, even} ὁ{ὁ|article-nominative-masculine-singular|the} Βαρνάβας{Βαρνάβας|noun-nominative-masculine-singular|Barnabas}, ἢ{ἤ|conjunction|or} καὶ{καί|conjunction|and, also, even} ὁ{ὁ|article-nominative-masculine-singular|the} Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} καὶ{καί|conjunction|and, also, even} Ἰωάννης{Ἰωάννης|noun-nominative-masculine-singular|John}.",
+     "english": "So then this divine Rabboulas and those with him were among the idolaters as Paul and Barnabas were among the Jews, or as Peter and John also were.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "Acts 13-14 and 3-4."
+      ]
+     ]
+    },
+    {
+     "number": "011",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} ποτὲ{ποτέ|adverb|ever (with δέν: never)} μὲν{μέν|particle|on the one hand}, ἤλεγχον{ἐλέγχω|verb-imperfect-active-indicative-third-person-plural|refute, reprove} ἐκείνους{ἐκεῖνος|pronoun-accusative-masculine-plural|that}, ποτὲ{ποτέ|adverb|ever (with δέν: never)} δὲ{δέ|particle|and, but}, τοὺς{αὐτός|pronoun-accusative-masculine-plural|them} ἐνουθέτουν{νουθετέω|verb-imperfect-active-indicative-third-person-plural|admonish}.",
+     "english": "Hence at times they refuted them, and at times they admonished them.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "012",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ὅλους{ὅλος|adjective-accusative-masculine-plural|all} σχεδὸν{σχεδόν|adverb|almost} τοὺς{ὁ|article-accusative-masculine-plural|the} ἐκεῖ{ἐκεῖ|adverb|there} εὑρισκομένους{εὑρίσκω|participle-present-middle-passive-accusative-masculine-plural|find; passive: be (in a place)} Ἕλληνας{Ἕλλην|noun-accusative-masculine-plural|Greek (a pagan)} μετέβαλον{μεταβάλλω|verb-aorist-active-indicative-third-person-plural|change} εἰς{εἰς|preposition|into, to, in} θεογνωσίαν{θεογνωσία|noun-accusative-feminine-singular|knowledge of God}.",
+     "english": "For this reason they changed almost all the Greeks who were there to the knowledge of God.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "Ἕλληνες are pagans.",
+     "notes": []
+    },
+    {
+     "number": "013",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Τοῦτο{οὗτος|pronoun-nominative-neuter-singular|this} ἐστάθη{ἵστημι|verb-aorist-passive-indicative-third-person-singular|be, stand} τὸ{ὁ|article-nominative-neuter-singular|the} πρῶτον{πρῶτος|adjective-nominative-neuter-singular|first} καὶ{καί|conjunction|and, also, even} ἐξαίρετον{ἐξαίρετος|adjective-nominative-neuter-singular|special} ἔργον{ἔργον|noun-nominative-neuter-singular|work} ὁποῦ{ὁποῦ|pronoun-accusative-neuter-singular|which} ἐκατώρθωσεν{κατορθόω|verb-aorist-active-indicative-third-person-singular|succeed, achieve} ὁ{ὁ|article-nominative-masculine-singular|the} μακάριος{μακάριος|adjective-nominative-masculine-singular|blessed} Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas}.",
+     "english": "This was the first and special work that the blessed Rabboulas accomplished.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "014",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ἀφ’{ἀπό|preposition|from} οὗ{ὅς|pronoun-genitive-masculine-singular|which (ἀφ’ οὗ, after)} δὲ{δέ|particle|and, but} ἀπέθανεν{ἀποθνῄσκω|verb-aorist-active-indicative-third-person-singular|die} ὁ{ὁ|article-nominative-masculine-singular|the} Ζήνων{Ζήνων|noun-nominative-masculine-singular|Zenon}, ἔγινε{γίνομαι|verb-aorist-active-indicative-third-person-singular|become, happen} διάδοχος{διάδοχος|noun-nominative-masculine-singular|successor} τῆς{ὁ|article-genitive-feminine-singular|the} Βασιλείας{βασιλεία|noun-genitive-feminine-singular|kingdom, reign} ὁ{ὁ|article-nominative-masculine-singular|the} Δίκορος{Δίκορος|noun-nominative-masculine-singular|Dikoros} Ἀναστάσιος{Ἀναστάσιος|noun-nominative-masculine-singular|Anastasios}, ἐν{ἐν|preposition|in} ἔτει{ἔτος|noun-dative-neuter-singular|year} υϟαʹ{υϟαʹ|numeral|491}. μὲ{μέ|preposition|with} τοῦ{ὁ|article-genitive-masculine-singular|the} ὁποίου{ὁποῖος|pronoun-genitive-masculine-singular|which (with the article)} τὴν{ὁ|article-accusative-feminine-singular|the} συνεργίαν{συνέργεια|noun-accusative-feminine-singular|help, working together}, ἔκτισεν{κτίζω|verb-aorist-active-indicative-third-person-singular|build} ἄλλο{ἄλλος|adjective-accusative-neuter-singular|other} Μοναστήριον{μοναστήριον|noun-accusative-neuter-singular|monastery} ὁ{ὁ|article-nominative-masculine-singular|the} Ὅσιος{ὅσιος|adjective-nominative-masculine-singular|holy, venerable} Ῥαβουλᾶς{Ῥαβουλᾶς|noun-nominative-masculine-singular|Rabboulas} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Κωνσταντινούπολιν{Κωνσταντινούπολις|noun-accusative-feminine-singular|Constantinople}, τὸ{ὁ|article-nominative-neuter-singular|the} ὁποῖον{ὁποῖος|pronoun-nominative-neuter-singular|which (with the article)} ὀνομάζεται{ὀνομάζω|verb-present-middle-passive-indicative-third-person-singular|name} ἐκ{ἐκ|preposition|out of, from} τοῦ{ὁ|article-genitive-neuter-singular|the} ὀνόματός{ὄνομα|noun-genitive-neuter-singular|name} του{αὐτός|pronoun-genitive-masculine-singular|his, him} Ῥαβουλᾶ{Ῥαβουλᾶς|noun-genitive-masculine-singular|Rabboulas}.",
+     "english": "And after Zenon died, Anastasios Dikoros became successor to the empire, in the year 491, with whose help the venerable Rabboulas built another monastery in Constantinople, which is named from his name, \"of Rabboulas\".",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "historical",
+       "Dikoros, \"with two pupils\", is the surname of Anastasios I, 491-518, whose eyes were of different colors."
+      ]
+     ]
+    },
+    {
+     "number": "015",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "ὁμοίως{ὁμοίως|adverb|likewise} ἐσύστησε{συσταίνω|verb-aorist-active-indicative-third-person-singular|found, establish} καὶ{καί|conjunction|and, also, even} ἄλλα{ἄλλος|adjective-accusative-neuter-plural|other} πολλὰ{πολλά|adverb|greatly, much} Μοναστήρια{μοναστήριον|noun-accusative-neuter-plural|monastery} εἰς{εἰς|preposition|into, to, in} διαφόρους{διάφορος|adjective-accusative-masculine-plural|various, different} τόπους{τόπος|noun-accusative-masculine-plural|place}.",
+     "english": "Likewise he also set up many other monasteries in various places.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "016",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} δὲ{δέ|particle|and, but} ὁ{ὁ|article-nominative-masculine-singular|the} Ὅσιος{ὅσιος|adjective-nominative-masculine-singular|holy, venerable} οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} εἰς{εἰς|preposition|into, to, in} ὅλα{ὅλος|adjective-accusative-neuter-plural|all} προσεκτικὸς{προσεκτικός|adjective-nominative-masculine-singular|attentive} καὶ{καί|conjunction|and, also, even} νηφάλιος{νηφάλιος|adjective-nominative-masculine-singular|sober}, διδακτικὸς{διδακτικός|adjective-nominative-masculine-singular|able to teach}, ἀόργητος{ἀόργητος|adjective-nominative-masculine-singular|free from anger}, συμπαθὴς{συμπαθής|adjective-nominative-masculine-singular|compassionate}, φιλάδελφος{φιλάδελφος|adjective-nominative-masculine-singular|loving the brothers}, καὶ{καί|conjunction|and, also, even} εἰς{εἰς|preposition|into, to, in} ὅλους{ὅλος|adjective-accusative-masculine-plural|all} εὔσπλαγχνος{εὔσπλαγχνος|adjective-nominative-masculine-singular|compassionate}.",
+     "english": "And this venerable man was attentive and sober in all things, able to teach, free from anger, compassionate, loving to the brothers, and tenderhearted to all.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "The words recall 1 Timothy 3:2 and 1 Peter 3:8."
+      ]
+     ]
+    },
+    {
+     "number": "017",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅταν{ὅταν|conjunction|when} δὲ{δέ|particle|and, but} μὲ{μέ|preposition|with} κᾀνένα{κᾀνένας|adjective-accusative-neuter-singular|any} πάθος{πάθος|noun-accusative-neuter-singular|suffering} ἐνωχλοῦσε{ἐνοχλέω|verb-imperfect-active-indicative-third-person-singular|trouble} τοῦτον{οὗτος|pronoun-accusative-masculine-singular|this} ὁ{ὁ|article-nominative-masculine-singular|the} πονηρὸς{πονηρός|adjective-nominative-masculine-singular|wicked} Διάβολος{διάβολος|noun-nominative-masculine-singular|devil}, τότε{τότε|adverb|then} αὐτὸς{αὐτός|pronoun-nominative-masculine-singular|he, himself; with the article: same} ἀντέλεγεν{ἀντιλέγω|verb-imperfect-active-indicative-third-person-singular|answer, speak against} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} πάθος{πάθος|noun-accusative-neuter-singular|suffering} ἐκεῖνο{ἐκεῖνος|pronoun-accusative-neuter-singular|that} μὲ{μέ|preposition|with} ἕνα{εἷς|adjective-accusative-neuter-singular|one, a} ῥητὸν{ῥητόν|noun-accusative-neuter-singular|saying, passage} τῆς{ὁ|article-genitive-feminine-singular|the} Ἁγίας{ἅγιος|adjective-genitive-feminine-singular|holy} γραφῆς{γραφή|noun-genitive-feminine-singular|Scripture}, καὶ{καί|conjunction|and, also, even} ἔτζι{ἔτζι|adverb|thus, so} τὸ{αὐτός|pronoun-accusative-neuter-singular|it} ἐδίωκεν{διώκω|verb-imperfect-active-indicative-third-person-singular|pursue, drive out} ἀπὸ{ἀπό|preposition|from, by} λόγου{λόγος|noun-genitive-masculine-singular|self (ἀπὸ λόγου του, from himself)} του{αὐτός|pronoun-genitive-masculine-singular|his, him}, ἐπειδὴ{ἐπειδή|conjunction|since, because} καὶ{καί|conjunction|and, also, even} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} γεμάτος{γεμάτος|adjective-nominative-masculine-singular|full} ἀπὸ{ἀπό|preposition|from, by} ῥητὰ{ῥητόν|noun-accusative-neuter-plural|saying} τῆς{ὁ|article-genitive-feminine-singular|the} Παλαιᾶς{παλαιός|adjective-genitive-feminine-singular|old} καὶ{καί|conjunction|and, also, even} Νέας{νέος|adjective-genitive-feminine-singular|new} Γραφῆς{γραφή|noun-genitive-feminine-singular|Scripture}.",
+     "english": "And when the evil devil troubled him with some passion, then he would answer that passion with a saying of the holy Scripture, and so he would drive it away from himself, since he was full of sayings of the Old and New Scripture.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ἀπὸ λόγου του is \"from himself\".",
+     "notes": [
+      [
+       "textual",
+       "ἐνωχλοῦσε is so printed, for ἐνοχλοῦσε."
+      ]
+     ]
+    },
+    {
+     "number": "018",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ἔζησε{ζάω|verb-aorist-active-indicative-third-person-singular|live} δὲ{δέ|particle|and, but} ὁ{ὁ|article-nominative-masculine-singular|the} Ὅσιος{ὅσιος|adjective-nominative-masculine-singular|holy, venerable} οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} ἕως{ἕως|preposition|until, up to} εἰς{εἰς|preposition|into, to, in} τοὺς{ὁ|article-accusative-masculine-plural|the} χρόνους{χρόνος|noun-accusative-masculine-plural|time, year} τοῦ{ὁ|article-genitive-masculine-singular|the} Μεγάλου{μέγας|adjective-genitive-masculine-singular|great} Ἰουστινιανοῦ{Ἰουστινιανός|noun-genitive-masculine-singular|Justinian}, τοῦ{ὁ|article-genitive-masculine-singular|the} οἰκοδομήσαντος{οἰκοδομέω|participle-aorist-active-genitive-masculine-singular|build} τὸν{ὁ|article-accusative-masculine-singular|the} Ναὸν{ναός|noun-accusative-masculine-singular|temple, church} τῆς{ὁ|article-genitive-feminine-singular|the} Ἁγίας{ἅγιος|adjective-genitive-feminine-singular|holy} Σοφίας{σοφία|noun-genitive-feminine-singular|wisdom}, καὶ{καί|conjunction|and, also, even} ἐν{ἐν|preposition|in} ἔτει{ἔτος|noun-dative-neuter-singular|year} φκζʹ{φκζʹ|numeral|527}. βασιλεύσαντος{βασιλεύω|participle-aorist-active-genitive-masculine-singular|reign}.",
+     "english": "And this venerable man lived until the times of Justinian the Great, who built the church of Holy Wisdom, and who became emperor in the year 527.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "019",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅταν{ὅταν|conjunction|when} δὲ{δέ|particle|and, but} ἔγινεν{γίνομαι|verb-aorist-active-indicative-third-person-singular|become} ὀγδοήκοντα{ὀγδοήκοντα|numeral|eighty} χρόνων{χρόνος|noun-genitive-masculine-plural|time, year} γέρωντας{γέροντας|noun-nominative-masculine-singular|old man} καὶ{καί|conjunction|and, also, even} ὀλίγον{ὀλίγον|adverb|a little} περισσότερον{περισσότερον|adverb|more}, τότε{τότε|adverb|then} ἤκουσε{ἀκούω|verb-aorist-active-indicative-third-person-singular|hear} μίαν{εἷς|adjective-accusative-feminine-singular|one, a} φωνὴν{φωνή|noun-accusative-feminine-singular|voice} ἄνωθεν{ἄνωθεν|adverb|above}, ἡ{ὁ|article-nominative-feminine-singular|the} ὁποία{ὁποῖος|pronoun-nominative-feminine-singular|which (with the article)} ἔλεγε{λέγω|verb-imperfect-active-indicative-third-person-singular|say}. „Δεῦτε{δεῦτε|adverb|come} πρός{πρός|preposition|to, towards; besides} με{ἐγώ|pronoun-accusative-masculine-singular|me} πᾶντες{πᾶς|pronoun-nominative-masculine-plural|all} οἱ{ὁ|article-nominative-masculine-plural|the} κοπιῶντες{κοπιάζω|participle-present-active-nominative-masculine-plural|toil} καὶ{καί|conjunction|and, also, even} πεφορτισμένοι{φορτίζω|participle-perfect-passive-nominative-masculine-plural|burden}, κᾀγὼ{κἀγώ|pronoun-nominative-masculine-singular|I also (καὶ ἐγώ)} ἀναπαύσω{ἀναπαύω|verb-future-active-indicative-first-person-singular|give rest} ὑμᾶς{σύ|pronoun-accusative-masculine-plural|you}.",
+     "english": "And when he became an old man of eighty years and a little more, then he heard a voice from above, which said, \"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "Matthew 11:28."
+      ],
+      [
+       "textual",
+       "πᾶντες is so printed. The quotation has no closing mark."
+      ]
+     ]
+    },
+    {
+     "number": "020",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} ὕστερον{ὕστερον|adverb|afterwards} ἀσθενήσας{ἀσθενέω|participle-aorist-active-nominative-masculine-singular|fall ill} ὀλίγον{ὀλίγον|adverb|a little}, ἀπῆλθε{ἀπέρχομαι|verb-aorist-active-indicative-third-person-singular|go away, depart} πρὸς{πρός|preposition|to, towards; besides} Κύριον{κύριος|noun-accusative-masculine-singular|Lord}.",
+     "english": "Hence, having afterwards been ill a little, he departed to the Lord.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identifier": "commemoration-05",
+   "title": "5. Eugenios and Makarios",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:139",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} Ὅσιοι{ὅσιος|adjective-nominative-masculine-plural|holy, venerable} Πατέρες{πατήρ|noun-nominative-masculine-plural|father} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} καὶ{καί|conjunction|and, also, even} Ὁμολογηταὶ{ὁμολογητής|noun-nominative-masculine-plural|confessor} Εὐγένιος{Εὐγένιος|noun-nominative-masculine-singular|Eugenios}, καὶ{καί|conjunction|and, also, even} Μακάριος{Μακάριος|noun-nominative-masculine-singular|Makarios}, ἐν{ἐν|preposition|in} εἰρήνῃ{εἰρήνη|noun-dative-feminine-singular|peace} τελειοῦνται{τελειόω|verb-present-middle-passive-indicative-third-person-plural|be made perfect, die}.",
+     "english": "Our venerable fathers and confessors Eugenios and Makarios are perfected in peace.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading.",
+     "notes": [
+      [
+       "source",
+       "Delehaye 1902, 19 February, apparatus, columns 475-476, the names only; the story is under 20 December, entry 2, columns 329-332."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "verses",
+     "venice_1819": "2:139",
+     "margin": "Εὐγένιος{Εὐγένιος|noun-nominative-masculine-singular|Eugenios}. Μακάριος{Μακάριος|noun-nominative-masculine-singular|Makarios}",
+     "greek": "* „Πρὸ{πρό|preposition|before} τοῦ{ὁ|article-genitive-neuter-singular|the} θανεῖν{θνῄσκω|infinitive-aorist-active|die} πάσχουσι{πάσχω|verb-present-active-indicative-third-person-plural|suffer} δεινὰ{δεινός|adjective-accusative-neuter-plural|terrible} μυρία{μυρίος|adjective-accusative-neuter-plural|countless}, / Εὐγένιός{Εὐγένιος|noun-nominative-masculine-singular|Eugenios} τε{τε|particle|and, both} καὶ{καί|conjunction|and, also, even} Μακάριος{Μακάριος|noun-nominative-masculine-singular|Makarios} ἅμα{ἅμα|adverb|at once}.",
+     "english": "* Before dying they suffer countless terrible things, / Eugenios and Makarios together.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "* marks verses that are not in the Menaia and are supplied from the manuscript.",
+     "notes": []
+    },
+    {
+     "number": "003",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅταν{ὅταν|conjunction|when} ὁ{ὁ|article-nominative-masculine-singular|the} Παραβάτης{παραβάτης|noun-nominative-masculine-singular|transgressor, apostate} Ἰουλιανὸς{Ἰουλιανός|noun-nominative-masculine-singular|Julian} ἐβασίλευσε{βασιλεύω|verb-aorist-active-indicative-third-person-singular|reign, become emperor} κατὰ{κατά|preposition|according to, during, at; against} συγχώρησιν{συγχώρησις|noun-accusative-feminine-singular|permission} Θεοῦ{θεός|noun-genitive-masculine-singular|God} ἐν{ἐν|preposition|in} ἔτει{ἔτος|noun-dative-neuter-singular|year} τξαʹ{τξαʹ|numeral|361}. τότε{τότε|adverb|then} οἱ{ὁ|article-nominative-masculine-plural|the} Χριστιανοὶ{χριστιανός|adjective-nominative-masculine-plural|Christian} ὅλοι{ὅλος|adjective-nominative-masculine-plural|all, whole} ἔφευγον{φεύγω|verb-imperfect-active-indicative-third-person-plural|flee} καὶ{καί|conjunction|and, also, even} ἐκρύπτοντο{κρύπτω|verb-imperfect-middle-passive-indicative-third-person-plural|hide}, διὰ{διά|preposition|through, on account of} νὰ{νά|particle|to, that (with the subjunctive)} μὴ{μή|adverb|not} βλέπουν{βλέπω|verb-present-active-subjunctive-third-person-plural|see} τὰς{ὁ|article-accusative-feminine-plural|the} μιαρὰς{μιαρός|adjective-accusative-feminine-plural|defiled, foul} θυσίας{θυσία|noun-accusative-feminine-plural|sacrifice}, ὁποῦ{ὁποῦ|pronoun-accusative-feminine-plural|which} ἐπρόσφερεν{προσφέρω|verb-imperfect-active-indicative-third-person-singular|bring, offer} ὁ{ὁ|article-nominative-masculine-singular|the} ἀλιτήριος{ἀλιτήριος|adjective-nominative-masculine-singular|accursed} εἰς{εἰς|preposition|into, to, in} τὰ{ὁ|article-accusative-neuter-plural|the} Εἴδωλα{εἴδωλον|noun-accusative-neuter-plural|idol}.",
+     "english": "When Julian the Apostate became emperor by the permission of God, in the year 361, then all the Christians were fleeing and hiding, so as not to see the foul sacrifices that the accursed man was offering to the idols.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "κατὰ συγχώρησιν Θεοῦ is \"God allowing it\".",
+     "notes": []
+    },
+    {
+     "number": "004",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} δὲ{δέ|particle|and, but} ὁμόφρονές{ὁμόφρων|adjective-nominative-masculine-plural|of the same mind} του{αὐτός|pronoun-genitive-masculine-singular|his, him} Ἕλληνες{Ἕλλην|noun-nominative-masculine-plural|Greek, pagan}, ὄχι{ὄχι|adverb|not} μόνον{μόνον|adverb|only} αὐτοὶ{αὐτός|pronoun-nominative-masculine-plural|they} ἔκαμναν{κάμνω|verb-imperfect-active-indicative-third-person-plural|make, do} ἀσελγείας{ἀσέλγεια|noun-accusative-feminine-plural|lewdness} μαζὶ{μαζί|adverb|together} μὲ{μέ|preposition|with} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it}, καὶ{καί|conjunction|and, also, even} μὲ{μέ|preposition|with} αὐτὰς{αὐτός|pronoun-accusative-feminine-plural|them} ἐκατάσταινον{κατασταίνω|verb-imperfect-active-indicative-third-person-plural|make, render} τὸν{ὁ|article-accusative-masculine-singular|the} ἑαυτόν{ἑαυτοῦ|pronoun-accusative-masculine-singular|themselves (with τόν and τους)} τους{αὐτός|pronoun-genitive-masculine-plural|them, their} ὕλην{ὕλη|noun-accusative-feminine-singular|matter, fuel} καὶ{καί|conjunction|and, also, even} προσάναμμα{προσάναμμα|noun-accusative-neuter-singular|kindling} τοῦ{ὁ|article-genitive-neuter-singular|the} αἰωνίου{αἰώνιος|adjective-genitive-neuter-singular|eternal} πυρὸς{πῦρ|noun-genitive-neuter-singular|fire} τῆς{ὁ|article-genitive-feminine-singular|the} κολάσεως{κόλασις|noun-genitive-feminine-singular|punishment, hell}. ἀλλὰ{ἀλλά|conjunction|but} ἀκόμη{ἀκόμη|adverb|still} καὶ{καί|conjunction|and, also, even} τοὺς{ὁ|article-accusative-masculine-plural|the} Χριστιανοὺς{χριστιανός|adjective-accusative-masculine-plural|Christian} ἠνάγκαζον{ἀναγκάζω|verb-imperfect-active-indicative-third-person-plural|force} νὰ{νά|particle|to, that (with the subjunctive)} κάμνουσι{κάμνω|verb-present-active-subjunctive-third-person-plural|do, make} τὰς{ὁ|article-accusative-feminine-plural|the} αὐτὰς{αὐτός|pronoun-accusative-feminine-plural|same} ἀσελγείας{ἀσέλγεια|noun-accusative-feminine-plural|lewdness}, καὶ{καί|conjunction|and, also, even} χωρὶς{χωρίς|preposition|without} νὰ{νά|particle|to, that (with the subjunctive)} θέλουν{θέλω|verb-present-active-subjunctive-third-person-plural|wish, will}.",
+     "english": "And the Greeks who were of one mind with him not only themselves committed acts of lewdness together with him, and by them made themselves fuel and kindling for the eternal fire of hell, but were also forcing the Christians to commit the same acts of lewdness, even against their will.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "The full stop after κολάσεως does not end the sentence; \"not only\" is answered by \"but also\".",
+     "notes": []
+    },
+    {
+     "number": "005",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Τότε{τότε|adverb|then} λοιπὸν{λοιπόν|adverb|then, therefore} ὁ{ὁ|article-nominative-masculine-singular|the} Μακάριος{Μακάριος|noun-nominative-masculine-singular|Makarios} οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} καὶ{καί|conjunction|and, also, even} ὁ{ὁ|article-nominative-masculine-singular|the} Εὐγένιος{Εὐγένιος|noun-nominative-masculine-singular|Eugenios}, οἱ{ὁ|article-nominative-masculine-plural|the} δοῦλοι{δοῦλος|noun-nominative-masculine-plural|servant} καὶ{καί|conjunction|and, also, even} θεράποντες{θεράπων|noun-nominative-masculine-plural|servant, attendant} τοῦ{ὁ|article-genitive-masculine-singular|the} Χριστοῦ{Χριστός|noun-genitive-masculine-singular|Christ}, ἐπιάσθησαν{πιάνω|verb-aorist-passive-indicative-third-person-plural|seize, arrest}, καὶ{καί|conjunction|and, also, even} τὸν{ὁ|article-accusative-masculine-singular|the} μὲν{μέν|particle|on the one hand} Χριστὸν{Χριστός|noun-accusative-masculine-singular|Christ}, ὡμολόγησαν{ὁμολογέω|verb-aorist-active-indicative-third-person-plural|confess} ἐνώπιον{ἐνώπιον|preposition|before, in the sight of} τοῦ{ὁ|article-genitive-masculine-singular|the} Παραβάτου{παραβάτης|noun-genitive-masculine-singular|transgressor, apostate}, Θεὸν{θεός|noun-accusative-masculine-singular|God} ἀληθινὸν{ἀληθινός|adjective-accusative-masculine-singular|true} καὶ{καί|conjunction|and, also, even} κριτὴν{κριτής|noun-accusative-masculine-singular|judge} ζώντων{ζάω|participle-present-active-genitive-masculine-plural|live} καὶ{καί|conjunction|and, also, even} νεκρῶν{νεκρός|adjective-genitive-masculine-plural|dead}.",
+     "english": "So then this Makarios and Eugenios, the servants and attendants of Christ, were seized, and before the Apostate they confessed Christ as true God and judge of the living and the dead.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "Acts 10:42."
+      ]
+     ]
+    },
+    {
+     "number": "006",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} δὲ{δέ|particle|and, but} τὸν{ὁ|article-accusative-masculine-singular|the} δυσσεβῆ{δυσσεβής|adjective-accusative-masculine-singular|ungodly} καὶ{καί|conjunction|and, also, even} ἀλάστορα{ἀλάστωρ|noun-accusative-masculine-singular|accursed wretch} Τύραννον{τύραννος|noun-accusative-masculine-singular|tyrant} ἤλεγξαν{ἐλέγχω|verb-aorist-active-indicative-third-person-plural|rebuke}, διὰ{διά|preposition|through, on account of} τὶ{τίς|pronoun-accusative-neuter-singular|what (διὰ τί, because)} ἐπαρέβη{παραβαίνω|verb-aorist-active-indicative-third-person-singular|transgress} τὴν{ὁ|article-accusative-feminine-singular|the} εἰς{εἰς|preposition|into, to, in} Χριστὸν{Χριστός|noun-accusative-masculine-singular|Christ} πίστιν{πίστις|noun-accusative-feminine-singular|faith}, καὶ{καί|conjunction|and, also, even} ἔγινεν{γίνομαι|verb-aorist-active-indicative-third-person-singular|become} εἰδωλολάτρης{εἰδωλολάτρης|noun-nominative-masculine-singular|idolater}.",
+     "english": "But the ungodly and accursed tyrant himself they reproved, because he had transgressed the faith in Christ and had become an idolater.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "007",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} ὁ{ὁ|article-nominative-masculine-singular|the} μιαρὸς{μιαρός|adjective-nominative-masculine-singular|defiled, foul} θυμωθεὶς{θυμόνω|participle-aorist-passive-nominative-masculine-singular|make angry; passive: become angry}, ἐπρόσταξε{προστάζω|verb-aorist-active-indicative-third-person-singular|command} νὰ{νά|particle|to, that (with the subjunctive)} δεθοῦν{δένω|verb-aorist-passive-subjunctive-third-person-plural|bind} οἱ{ὁ|article-nominative-masculine-plural|the} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} μὲ{μέ|preposition|with} λεπτὰ{λεπτός|adjective-accusative-neuter-plural|small, fine} λουρία{λουρίον|noun-accusative-neuter-plural|strap}, καὶ{καί|conjunction|and, also, even} ἔτζι{ἔτζι|adverb|thus, so} νὰ{νά|particle|to, that (with the subjunctive)} κρεμασθοῦν{κρεμάω|verb-aorist-passive-subjunctive-third-person-plural|hang} κατακέφαλα{κατακέφαλα|adverb|head downward}, καὶ{καί|conjunction|and, also, even} εἰς{εἰς|preposition|into, to, in} πολλὰς{πολύς|adjective-accusative-feminine-plural|many} ὥρας{ὥρα|noun-accusative-feminine-plural|hour} νὰ{νά|particle|to, that (with the subjunctive)} καπνίζωνται{καπνίζω|verb-present-passive-subjunctive-third-person-plural|smoke} ὑποκάτω{ὑποκάτω|adverb|underneath, under} μὲ{μέ|preposition|with} κόπρον{κόπρος|noun-accusative-feminine-singular|dung}.",
+     "english": "Hence the foul man, having become angry, commanded that the saints be bound with thin straps, and so be hung head downward, and for many hours be smoked from below with dung.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "008",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ἔπειτα{ἔπειτα|adverb|then, afterwards} ἐπρόσταξε{προστάζω|verb-aorist-active-indicative-third-person-singular|command} νὰ{νά|particle|to, that (with the subjunctive)} πυρωθῇ{πυρόω|verb-aorist-passive-subjunctive-third-person-singular|heat in the fire} μία{εἷς|adjective-nominative-feminine-singular|one, a} σκάρα{σκάρα|noun-nominative-feminine-singular|gridiron}, καὶ{καί|conjunction|and, also, even} ἐπάνω{ἐπάνω|adverb|on top of} εἰς{εἰς|preposition|into, to, in} αὐτὴν{αὐτός|pronoun-accusative-feminine-singular|it, her} νὰ{νά|particle|to, that (with the subjunctive)} ἁπλωθοῦν{ἁπλώνω|verb-aorist-passive-subjunctive-third-person-plural|stretch out} γυμνοὶ{γυμνός|adjective-nominative-masculine-plural|naked} οἱ{ὁ|article-nominative-masculine-plural|the} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} Μάρτυρες{μάρτυς|noun-nominative-masculine-plural|martyr}, οἱ{ὁ|article-nominative-masculine-plural|the} ὁποῖοι{ὁποῖος|pronoun-nominative-masculine-plural|which (with the article)} ἔχοντες{ἔχω|participle-present-active-nominative-masculine-plural|have} τὰ{ὁ|article-accusative-neuter-plural|the} ὀμμάτιά{ὀμμάτιον|noun-accusative-neuter-plural|eye} των{αὐτός|pronoun-genitive-masculine-plural|their, them} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Οὐρανὸν{οὐρανός|noun-accusative-masculine-singular|heaven}, καὶ{καί|conjunction|and, also, even} ὑπὸ{ὑπό|preposition|by} τῆς{ὁ|article-genitive-feminine-singular|the} θείας{θεῖος|adjective-genitive-feminine-singular|divine} χάριτος{χάρις|noun-genitive-feminine-singular|grace} δυναμούμενοι{δυναμόω|participle-present-passive-nominative-masculine-plural|strengthen}, ἤλεγχον{ἐλέγχω|verb-imperfect-active-indicative-third-person-plural|refute, reprove} τὴν{ὁ|article-accusative-feminine-singular|the} πονηρίαν{πονηρία|noun-accusative-feminine-singular|wickedness} καὶ{καί|conjunction|and, also, even} ἀσέβειαν{ἀσέβεια|noun-accusative-feminine-singular|ungodliness} τοῦ{ὁ|article-genitive-masculine-singular|the} Παραβάτου{παραβάτης|noun-genitive-masculine-singular|transgressor, apostate}.",
+     "english": "Then he commanded that a gridiron be heated, and that the holy martyrs be stretched out naked on it; and they, having their eyes toward heaven, and being strengthened by divine grace, were reproving the wickedness and ungodliness of the Apostate.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "009",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ἐπρόσταξεν{προστάζω|verb-aorist-active-indicative-third-person-singular|command} ὁ{ὁ|article-nominative-masculine-singular|the} θηριώδης{θηριώδης|adjective-nominative-masculine-singular|beastly} καὶ{καί|conjunction|and, also, even} ἔβαλαν{βάλλω|verb-aorist-active-indicative-third-person-plural|put} σίδηρα{σίδηρον|noun-accusative-neuter-plural|iron} εἰς{εἰς|preposition|into, to, in} ὅλα{ὅλος|adjective-accusative-neuter-plural|all} τὰ{ὁ|article-accusative-neuter-plural|the} μέλη{μέλος|noun-accusative-neuter-plural|limb} τοῦ{ὁ|article-genitive-neuter-singular|the} σώματός{σῶμα|noun-genitive-neuter-singular|body} των{αὐτός|pronoun-genitive-masculine-plural|their, them}, καὶ{καί|conjunction|and, also, even} ἔτζι{ἔτζι|adverb|thus, so} τοὺς{αὐτός|pronoun-accusative-masculine-plural|them} ἐξώρισεν{ἐξορίζω|verb-aorist-active-indicative-third-person-singular|exile} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Μαυριτανίαν{Μαυριτανία|noun-accusative-feminine-singular|Mauretania}, ἡ{ὁ|article-nominative-feminine-singular|the} ὁποία{ὁποῖος|pronoun-nominative-feminine-singular|which (with the article)} εὑρίσκεται{εὑρίσκω|verb-present-middle-passive-indicative-third-person-singular|find} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Ἀφρικὴν{Ἀφρική|noun-accusative-feminine-singular|Africa} κατὰ{κατά|preposition|according to, during, at; against} τὸ{ὁ|article-accusative-neuter-singular|the} Βασίλειον{βασίλειον|noun-accusative-neuter-singular|kingdom} τοῦ{ὁ|article-genitive-neuter-singular|the} Ἀλιτζερίου{Ἀλιτζέριον|noun-genitive-neuter-singular|Algiers}.",
+     "english": "For this reason the beastly man gave a command, and they put irons on all the members of their body, and so he exiled them to Mauretania, which is found in Africa, in the kingdom of Algiers.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "historical",
+       "In Nikodemos’s time Algiers was a state under the Ottomans."
+      ]
+     ]
+    },
+    {
+     "number": "010",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} δὲ{δέ|particle|and, but} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} Μάρτυρες{μάρτυς|noun-nominative-masculine-plural|martyr} ἔχαιρον{χαίρω|verb-imperfect-active-indicative-third-person-plural|rejoice} διὰ{διά|preposition|through, on account of} τὶ{τίς|pronoun-accusative-neuter-singular|what (διὰ τί, because)} ἐξωρίζοντο{ἐξορίζω|verb-imperfect-passive-indicative-third-person-plural|exile} ὑπὲρ{ὑπέρ|preposition|beyond} τοῦ{ὁ|article-genitive-masculine-singular|the} Χριστοῦ{Χριστός|noun-genitive-masculine-singular|Christ}. ὅθεν{ὅθεν|adverb|whence, therefore} καὶ{καί|conjunction|and, also, even} ἀγαλλώμενοι{ἀγάλλομαι|participle-present-middle-nominative-masculine-plural|exult} ἔψαλον{ψάλλω|verb-aorist-active-indicative-third-person-plural|sing, chant} „Μακάριοι{μακάριος|adjective-nominative-masculine-plural|blessed} οἱ{ὁ|article-nominative-masculine-plural|the} ἄμωμοι{ἄμωμος|adjective-nominative-masculine-plural|undefiled, without blemish} ἐν{ἐν|preposition|in} ὁδῷ{ὁδός|noun-dative-feminine-singular|road, way}, οἱ{ὁ|article-nominative-masculine-plural|the} πορευόμενοι{πορεύομαι|participle-present-middle-nominative-masculine-plural|go, walk} ἐν{ἐν|preposition|in} νόμῳ{νόμος|noun-dative-masculine-singular|law} Κυρίου{κύριος|noun-genitive-masculine-singular|Lord}.",
+     "english": "And the holy martyrs were rejoicing because they were being exiled for the sake of Christ. Hence, exulting, they also sang, \"Blessed are the undefiled in the way, who walk in the law of the LORD.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "Psalm 118:1 in the Septuagint, 119:1 in the English Bible."
+      ],
+      [
+       "textual",
+       "ἀγαλλώμενοι is so printed, for ἀγαλλόμενοι. The quotation has no closing mark."
+      ]
+     ]
+    },
+    {
+     "number": "011",
+     "part": "notice",
+     "venice_1819": "2:139",
+     "greek": "Ὅταν{ὅταν|conjunction|when} δὲ{δέ|particle|and, but} ἔφθασαν{φθάνω|verb-aorist-active-indicative-third-person-plural|arrive, reach} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} Μαυριτανίαν{Μαυριτανία|noun-accusative-feminine-singular|Mauretania}, ἀνέβηκαν{ἀναβαίνω|verb-aorist-active-indicative-third-person-plural|go up} ἐπάνω{ἐπάνω|adverb|on top of} εἰς{εἰς|preposition|into, to, in} ἕνα{εἷς|adjective-accusative-masculine-singular|one, a} τόπον{τόπος|noun-accusative-masculine-singular|place} ὑψιλὸν{ὑψηλός|adjective-accusative-masculine-singular|high} καὶ{καί|conjunction|and, also, even} ἐκεῖ{ἐκεῖ|adverb|there} ἀπερνοῦσαν{ἀπερνάω|verb-imperfect-active-indicative-third-person-plural|pass, live} μόνοι{μόνος|adjective-nominative-masculine-plural|only, alone}.",
+     "english": "And when they arrived in Mauretania, they went up to a high place, and there they lived alone.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ἀπερνοῦσαν is \"were passing their life\".",
+     "notes": [
+      [
+       "textual",
+       "ὑψιλὸν is so printed, for ὑψηλὸν."
+      ],
+      [
+       "source",
+       "Delehaye’s text says that they were sent to a city called Anthedon, and brought it to the knowledge of Christ."
+      ]
+     ]
+    },
+    {
+     "number": "012",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} δὲ{δέ|particle|and, but} ἐγχώριοι{ἐγχώριος|adjective-nominative-masculine-plural|of the country} ἔλεγον{λέγω|verb-imperfect-active-indicative-third-person-plural|say} εἰς{εἰς|preposition|into, to, in} αὐτοὺς{αὐτός|pronoun-accusative-masculine-plural|them, very}, εὐγῆτε{εὐγαίνω|verb-aorist-active-imperative-second-person-plural|come out}, ἀδελφοὶ{ἀδελφός|noun-vocative-masculine-plural|brother}, ἀπὸ{ἀπό|preposition|from, by} τὸν{ὁ|article-accusative-masculine-singular|the} τόπον{τόπος|noun-accusative-masculine-singular|place} τοῦτον{οὗτος|pronoun-accusative-masculine-singular|this}, διὰ{διά|preposition|through, on account of} τὶ{τίς|pronoun-accusative-neuter-singular|what (διὰ τί, because)} εἰς{εἰς|preposition|into, to, in} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} κατοικεῖ{κατοικέω|verb-present-active-indicative-third-person-singular|dwell} ἕνας{εἷς|adjective-nominative-masculine-singular|one, a} φοβερὸς{φοβερός|adjective-nominative-masculine-singular|fearful} δράκων{δράκων|noun-nominative-masculine-singular|dragon, serpent}, ὁ{ὁ|article-nominative-masculine-singular|the} ὁποῖος{ὁποῖος|pronoun-nominative-masculine-singular|which (with the article)} εἶναι{εἰμί|verb-present-active-indicative-third-person-singular|be} φθοροποιὸς{φθοροποιός|adjective-nominative-masculine-singular|destructive} ἐκείνων{ἐκεῖνος|pronoun-genitive-masculine-plural|those} ὁποῦ{ὁποῦ|pronoun-nominative-masculine-plural|who} πλησιάζουσιν{πλησιάζω|verb-present-active-indicative-third-person-plural|draw near} εἰς{εἰς|preposition|into, to, in} αὐτόν{αὐτός|pronoun-accusative-masculine-singular|him, it}.",
+     "english": "And the people of the country said to them, \"Come away, brothers, from this place, because in it lives a fearful dragon, which destroys those who come near it.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "013",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} δὲ{δέ|particle|and, but} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} δείξατε{δείχνω|verb-aorist-active-imperative-second-person-plural|show}, εἶπον{λέγω|verb-aorist-active-indicative-third-person-plural|say}, εἰς{εἰς|preposition|into, to, in} ἡμᾶς{ἐγώ|pronoun-accusative-masculine-plural|us}, τὸ{ὁ|article-accusative-neuter-singular|the} σπήλαιον{σπήλαιον|noun-accusative-neuter-singular|cave}, εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} ὁποῖον{ὁποῖος|pronoun-accusative-neuter-singular|which (with the article)} ὁ{ὁ|article-nominative-masculine-singular|the} δράκων{δράκων|noun-nominative-masculine-singular|dragon, serpent} εὑρίσκεται{εὑρίσκω|verb-present-middle-passive-indicative-third-person-singular|find}. ἐκεῖνοι{ἐκεῖνος|pronoun-nominative-masculine-plural|that} δὲ{δέ|particle|and, but} ἔδειξαν{δείκνυμι|verb-aorist-active-indicative-third-person-plural|show} εἰς{εἰς|preposition|into, to, in} αὐτοὺς{αὐτός|pronoun-accusative-masculine-plural|them, very} ἀπὸ{ἀπό|preposition|from, by} μακρόθεν{μακρόθεν|adverb|from far off} τὸ{ὁ|article-accusative-neuter-singular|the} σπήλαιον{σπήλαιον|noun-accusative-neuter-singular|cave}.",
+     "english": "But the saints said, \"Show us the cave in which the dragon is found.\" And they showed them the cave from afar.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "014",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} δὲ{δέ|particle|and, but} ἀοίδιμοι{ἀοίδιμος|adjective-nominative-masculine-plural|renowned} Μάρτυρες{μάρτυς|noun-nominative-masculine-plural|martyr} κλίναντες{κλίνω|participle-aorist-active-nominative-masculine-plural|bend} τὰ{ὁ|article-accusative-neuter-plural|the} γόνατα{γόνυ|noun-accusative-neuter-plural|knee} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} γῆν{γῆ|noun-accusative-feminine-singular|earth, land}, ἐπροσευχήθησαν{προσεύχομαι|verb-aorist-passive-indicative-third-person-plural|pray}, καὶ{καί|conjunction|and, also, even} ὢ{ὤ|interjection|oh} τοῦ{ὁ|article-genitive-neuter-singular|the} θαύματος{θαῦμα|noun-genitive-neuter-singular|wonder, miracle}! παρευθὺς{παρευθύς|adverb|at once} ἦλθεν{ἔρχομαι|verb-aorist-active-indicative-third-person-singular|come} ἀστραποπελέκυ{ἀστραποπέλεκυ|noun-nominative-neuter-singular|thunderbolt} ἀπὸ{ἀπό|preposition|from, by} τὸν{ὁ|article-accusative-masculine-singular|the} Οὐρανὸν{οὐρανός|noun-accusative-masculine-singular|heaven}, καὶ{καί|conjunction|and, also, even} κατέκαυσε{κατακαίω|verb-aorist-active-indicative-third-person-singular|burn up, consume} τὸν{ὁ|article-accusative-masculine-singular|the} δράκοντα{δράκων|noun-accusative-masculine-singular|dragon, serpent}, ὁ{ὁ|article-nominative-masculine-singular|the} ὁποῖος{ὁποῖος|pronoun-nominative-masculine-singular|which (with the article)} ἐπήδησε{πηδάω|verb-aorist-active-indicative-third-person-singular|leap} διὰ{διά|preposition|through, on account of} νὰ{νά|particle|to, that (with the subjunctive)} φύγῃ{φεύγω|verb-aorist-active-subjunctive-third-person-singular|flee}, ἀλλὰ{ἀλλά|conjunction|but} δὲν{δέν|adverb|not} ἐδυνήθη{δύναμαι|verb-aorist-passive-indicative-third-person-singular|be able}.",
+     "english": "And the renowned martyrs, having bent their knees to the ground, prayed; and, O the wonder! at once a thunderbolt came from heaven and burned up the dragon, which leaped up to flee but could not.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "ἀστραποπελέκυ is so printed, for ἀστραποπέλεκυ."
+      ]
+     ]
+    },
+    {
+     "number": "015",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "κατεκαύθη{κατακαίω|verb-aorist-passive-indicative-third-person-singular|burn} λοιπὸν{λοιπόν|adverb|then, therefore} καὶ{καί|conjunction|and, also, even} αὐτὸ{αὐτός|pronoun-nominative-neuter-singular|itself, very} τὸ{ὁ|article-nominative-neuter-singular|the} χῶμα{χῶμα|noun-nominative-neuter-singular|soil} τῆς{ὁ|article-genitive-feminine-singular|the} γῆς{γῆ|noun-genitive-feminine-singular|earth} ὁμοῦ{ὁμοῦ|adverb|together} μὲ{μέ|preposition|with} τὸν{ὁ|article-accusative-masculine-singular|the} δράκοντα{δράκων|noun-accusative-masculine-singular|dragon, serpent}, καὶ{καί|conjunction|and, also, even} ὁ{ὁ|article-nominative-masculine-singular|the} ἀέρας{ἀέρας|noun-nominative-masculine-singular|air} ὅλος{ὅλος|adjective-nominative-masculine-singular|all, whole} ἐγέμωσεν{γεμόνω|verb-aorist-active-indicative-third-person-singular|fill, be filled} ἀπὸ{ἀπό|preposition|from, by} φαρμάκι{φαρμάκι|noun-accusative-neuter-singular|poison}.",
+     "english": "So the very soil of the earth was burned up together with the dragon, and the whole air was filled with poison.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "016",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} δὲ{δέ|particle|and, but} τὸ{ὁ|article-accusative-neuter-singular|the} θαῦμα{θαῦμα|noun-accusative-neuter-singular|wonder, miracle} βλέποντες{βλέπω|participle-present-active-nominative-masculine-plural|see} οἱ{ὁ|article-nominative-masculine-plural|the} ἐγχώριοι{ἐγχώριος|adjective-nominative-masculine-plural|of the country} Ἕλληνες{Ἕλλην|noun-nominative-masculine-plural|Greek (a pagan)}, ἐπίστευσαν{πιστεύω|verb-aorist-active-indicative-third-person-plural|believe} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Χριστόν{Χριστός|noun-accusative-masculine-singular|Christ}.",
+     "english": "And the Greeks of the country, seeing this miracle, believed in Christ.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "Ἕλληνες are pagans.",
+     "notes": []
+    },
+    {
+     "number": "017",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Τότε{τότε|adverb|then} ἐμβαίνοντες{ἐμβαίνω|participle-present-active-nominative-masculine-plural|enter} οἱ{ὁ|article-nominative-masculine-plural|the} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} μέσα{μέσα|adverb|within} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} σπήλαιον{σπήλαιον|noun-accusative-neuter-singular|cave} τοῦ{ὁ|article-genitive-masculine-singular|the} δράκοντος{δράκων|noun-genitive-masculine-singular|dragon, serpent}, ἐπροσηύχοντο{προσεύχομαι|verb-imperfect-middle-indicative-third-person-plural|pray} εἰς{εἰς|preposition|into, to, in} ἡμέρας{ἡμέρα|noun-accusative-feminine-plural|day} ὁλοκλήρους{ὁλόκληρος|adjective-accusative-masculine-plural|whole} τριάκοντα{τριάκοντα|numeral|thirty}, χωρὶς{χωρίς|preposition|without} νὰ{νά|particle|to, that (with the subjunctive)} ἔχουν{ἔχω|verb-present-active-subjunctive-third-person-plural|have} τὶ{τίς|pronoun-accusative-neuter-singular|what} νὰ{νά|particle|to, that (with the subjunctive)} φάγουν{τρώγω|verb-aorist-active-subjunctive-third-person-plural|eat}, ἢ{ἤ|conjunction|or} τὶ{τίς|pronoun-accusative-neuter-singular|what} νὰ{νά|particle|to, that (with the subjunctive)} πίουν{πίνω|verb-aorist-active-subjunctive-third-person-plural|drink}.",
+     "english": "Then the saints, going into the cave of the dragon, were praying for thirty whole days, without having anything to eat or anything to drink.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "018",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ἀλλ’{ἀλλά|conjunction|but} ὅμως{ὅμως|adverb|nevertheless} μετὰ{μετά|preposition|after; with} ταῦτα{οὗτος|pronoun-accusative-neuter-plural|these} ἦλθε{ἔρχομαι|verb-aorist-active-indicative-third-person-singular|come} φωνὴ{φωνή|noun-nominative-feminine-singular|voice} εἰς{εἰς|preposition|into, to, in} αὐτοὺς{αὐτός|pronoun-accusative-masculine-plural|them, very} λέγουσα{λέγω|participle-present-active-nominative-feminine-singular|say}, δοῦλοι{δοῦλος|noun-vocative-masculine-plural|servant} τοῦ{ὁ|article-genitive-masculine-singular|the} ἀληθινοῦ{ἀληθινός|adjective-genitive-masculine-singular|true} Θεοῦ{θεός|noun-genitive-masculine-singular|God} καὶ{καί|conjunction|and, also, even} Κυρίου{κύριος|noun-genitive-masculine-singular|Lord; lord, master} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Ἰησοῦ{Ἰησοῦς|noun-genitive-masculine-singular|Jesus} Χριστοῦ{Χριστός|noun-genitive-masculine-singular|Christ}, πηγαίνετε{πηγαίνω|verb-present-active-imperative-second-person-plural|go} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} πέτραν{πέτρα|noun-accusative-feminine-singular|rock}, ὁποῦ{ὁποῦ|pronoun-nominative-feminine-singular|which} εἶναι{εἰμί|verb-present-active-indicative-third-person-singular|be} κοντά{κοντά|adverb|near; with εἰς: among} σας{ὑμεῖς|pronoun-genitive-masculine-plural|your}.",
+     "english": "But yet after these things a voice came to them, saying, \"Servants of the true God and our Lord Jesus Christ, go to the rock that is near you.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "019",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Οἱ{ὁ|article-nominative-masculine-plural|the} δὲ{δέ|particle|and, but} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} προσέξαντες{προσέχω|participle-aorist-active-nominative-masculine-plural|pay attention}, εἶδον{ὁράω|verb-aorist-active-indicative-third-person-plural|see} φῶς{φῶς|noun-accusative-neuter-singular|light} εἰς{εἰς|preposition|into, to, in} μίαν{εἷς|adjective-accusative-feminine-singular|one, a} πέτραν{πέτρα|noun-accusative-feminine-singular|rock}, καὶ{καί|conjunction|and, also, even} ὢ{ὤ|interjection|oh} τοῦ{ὁ|article-genitive-neuter-singular|the} θαύματος{θαῦμα|noun-genitive-neuter-singular|wonder, miracle}! εὐθὺς{εὐθύς|adverb|at once} ἐσχίσθη{σχίζω|verb-aorist-passive-indicative-third-person-singular|split} ἡ{ὁ|article-nominative-feminine-singular|the} πέτρα{πέτρα|noun-nominative-feminine-singular|rock} εἰς{εἰς|preposition|into, to, in} δύω{δύο|numeral|two} μέρη{μέρος|noun-accusative-neuter-plural|part, place}, καὶ{καί|conjunction|and, also, even} εὐγῆκε{εὐγαίνω|verb-aorist-active-indicative-third-person-singular|go out, come out} νερὸν{νερόν|noun-accusative-neuter-singular|water} πολὺ{πολύς|adjective-accusative-neuter-singular|much, great}, ἀπὸ{ἀπό|preposition|from, by} τὸ{ὁ|article-accusative-neuter-singular|the} ὁποῖον{ὁποῖος|pronoun-accusative-neuter-singular|which (with the article)} πέρνοντες{παίρνω|participle-present-active-nominative-masculine-plural|take} οἱ{ὁ|article-nominative-masculine-plural|the} Ἅγιοι{ἅγιος|adjective-nominative-masculine-plural|holy, saint} ἔπιον{πίνω|verb-aorist-active-indicative-third-person-plural|drink} καὶ{καί|conjunction|and, also, even} ἐχόρτασαν{χορταίνω|verb-aorist-active-indicative-third-person-plural|have one's fill}.",
+     "english": "And the saints, having looked carefully, saw a light on a rock; and, O the wonder! at once the rock was split into two parts, and much water came out, from which the saints took and drank and had their fill.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "scripture",
+       "Compare the rock struck by Moses, Exodus 17:6."
+      ]
+     ]
+    },
+    {
+     "number": "020",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} μὲ{μέ|preposition|with} τὴν{ὁ|article-accusative-feminine-singular|the} δύναμιν{δύναμις|noun-accusative-feminine-singular|power, strength} ἐκείνου{ἐκεῖνος|pronoun-genitive-masculine-singular|that} ἐλαφρώθησαν{ἐλαφρόνω|verb-aorist-passive-indicative-third-person-plural|lighten, relieve} ἀπὸ{ἀπό|preposition|from, by} τὴν{ὁ|article-accusative-feminine-singular|the} πεῖναν{πεῖνα|noun-accusative-feminine-singular|hunger, famine} καὶ{καί|conjunction|and, also, even} δίψαν{δίψα|noun-accusative-feminine-singular|thirst}, ὁποῦ{ὁποῦ|pronoun-accusative-feminine-singular|which} εἶχον{ἔχω|verb-imperfect-active-indicative-third-person-plural|have} τοπρότερον{τοπρότερον|adverb|before}.",
+     "english": "Hence by the power of that water they were relieved of the hunger and thirst that they had before.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ἐκείνου is the water.",
+     "notes": []
+    },
+    {
+     "number": "021",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Κατὰ{κατά|preposition|according to, during, at; against} δὲ{δέ|particle|and, but} τὴν{ὁ|article-accusative-feminine-singular|the} τριακοστὴν{τριακοστός|adjective-accusative-feminine-singular|thirtieth} ὀγδόην{ὄγδοος|adjective-accusative-feminine-singular|eighth} ἡμέραν{ἡμέρα|noun-accusative-feminine-singular|day} παρεκάλεσαν{παρακαλέω|verb-aorist-active-indicative-third-person-plural|entreat} τὸν{ὁ|article-accusative-masculine-singular|the} Θεὸν{θεός|noun-accusative-masculine-singular|God}, νὰ{νά|particle|to, that (with the subjunctive)} εὔγουν{εὐγαίνω|verb-aorist-active-subjunctive-third-person-plural|come out} ἀπὸ{ἀπό|preposition|from, by} τὴν{ὁ|article-accusative-feminine-singular|the} παροῦσαν{πάρειμι|participle-present-active-accusative-feminine-singular|be present} ζωὴν{ζωή|noun-accusative-feminine-singular|life}, καὶ{καί|conjunction|and, also, even} νὰ{νά|particle|to, that (with the subjunctive)} ὑπάγουν{ὑπάγω|verb-present-active-subjunctive-third-person-plural|go} εἰς{εἰς|preposition|into, to, in} τὴν{ὁ|article-accusative-feminine-singular|the} ἄλλην{ἄλλος|adjective-accusative-feminine-singular|other}.",
+     "english": "And on the thirty-eighth day they begged God that they might go out of the present life and go to the other.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "022",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὁ{ὁ|article-nominative-masculine-singular|the} δὲ{δέ|particle|and, but} Κύριος{κύριος|noun-nominative-masculine-singular|Lord} ἐπακούσας{ἐπακούω|participle-aorist-active-nominative-masculine-singular|hear, give ear to} τῆς{ὁ|article-genitive-feminine-singular|the} δεήσεώς{δέησις|noun-genitive-feminine-singular|entreaty} των{αὐτός|pronoun-genitive-masculine-plural|their, them}, παρέλαβε{παραλαμβάνω|verb-aorist-active-indicative-third-person-singular|receive, take} τὰς{ὁ|article-accusative-feminine-plural|the} ψυχὰς{ψυχή|noun-accusative-feminine-plural|soul} καὶ{καί|conjunction|and, also, even} τῶν{ὁ|article-genitive-masculine-plural|the} δύω{δύο|numeral|two}, δοξαζόντων{δοξάζω|participle-present-active-genitive-masculine-plural|glorify} καὶ{καί|conjunction|and, also, even} εὐλογούντων{εὐλογέω|participle-present-active-genitive-masculine-plural|bless} αὐτόν{αὐτός|pronoun-accusative-masculine-singular|him, it}.",
+     "english": "And the Lord, having heard their prayer, received the souls of both as they were glorifying and blessing him.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identifier": "commemoration-06",
+   "title": "6. Konon",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:140",
+     "greek": "Μνήμη{μνήμη|noun-nominative-feminine-singular|memory, commemoration} τοῦ{ὁ|article-genitive-masculine-singular|the} Ὁσίου{ὅσιος|adjective-genitive-masculine-singular|holy, venerable} Πατρὸς{πατήρ|noun-genitive-masculine-singular|father} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Κόνωνος{Κόνων|noun-genitive-masculine-singular|Konon}.",
+     "english": "Commemoration of our venerable father Konon.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading.",
+     "notes": [
+      [
+       "source",
+       "Delehaye 1902, 19 February, apparatus, columns 475-476, the name only, in one manuscript. The story is in the Spiritual Meadow of John Moschos, chapter 3, which was not opened."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "verses",
+     "venice_1819": "2:140",
+     "margin": "Κόνων{Κόνων|noun-nominative-masculine-singular|Konon}.",
+     "greek": "✠ „Κόνων{Κόνων|noun-vocative-masculine-singular|Konon} Ὅσιε{ὅσιος|adjective-vocative-masculine-singular|venerable} εἰ{εἰ|conjunction|if} πάλην{πάλη|noun-accusative-feminine-singular|wrestling} οἶδας{οἶδα|verb-perfect-active-indicative-second-person-singular|know} φέρειν{φέρω|infinitive-present-active|bear}, / Καὶ{καί|conjunction|and, also, even} μισθὸν{μισθός|noun-accusative-masculine-singular|wage, reward} εἶχες{ἔχω|verb-imperfect-active-indicative-second-person-singular|have} παρὰ{παρά|preposition|beside, in; by, from} Κυρίου{κύριος|noun-genitive-masculine-singular|Lord; lord, master} μέγαν{μέγας|adjective-accusative-masculine-singular|great}.",
+     "english": "✠ Venerable Konon, if you had known how to bear the wrestling, / you would also have had a great reward from the Lord.",
+     "status": "drafted",
+     "confidence": "probable",
+     "reasoning": "The wrestling is the struggle with the flesh told below. The condition is taken as unfulfilled, because in the story the Forerunner takes away the war and with it the reward. Taken as fulfilled it would be \"if you know how to bear the wrestling, you also had a great reward\". ✠ marks verses composed by Nikodemos.",
+     "notes": []
+    },
+    {
+     "number": "003",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Οὗτος{οὗτος|pronoun-nominative-masculine-singular|this} ὁ{ὁ|article-nominative-masculine-singular|the} Ὅσιος{ὅσιος|adjective-nominative-masculine-singular|holy, venerable} ἐκατάγετο{κατάγομαι|verb-imperfect-middle-passive-indicative-third-person-singular|come from} ἀπὸ{ἀπό|preposition|from, by} τὴν{ὁ|article-accusative-feminine-singular|the} Κιλικίαν{Κιλικία|noun-accusative-feminine-singular|Cilicia}, ἔγινε{γίνομαι|verb-aorist-active-indicative-third-person-singular|become, happen} δὲ{δέ|particle|and, but} Μοναχὸς{μοναχός|noun-nominative-masculine-singular|monk} ὅταν{ὅταν|conjunction|when} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} πολλὰ{πολλά|adverb|very} νέος{νέος|adjective-nominative-masculine-singular|young, new}, εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} Μοναστήριον{μοναστήριον|noun-accusative-neuter-singular|monastery} τὸ{ὁ|article-accusative-neuter-singular|the} καλούμενον{καλέω|participle-present-passive-accusative-neuter-singular|call} τοῦ{ὁ|article-genitive-masculine-singular|the} Πενθουκλᾶ{Πενθουκλᾶς|noun-genitive-masculine-singular|Penthouklas}, τὸ{ὁ|article-nominative-neuter-singular|the} ὁποῖον{ὁποῖος|pronoun-nominative-neuter-singular|which (with the article)} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} κοντὰ{κοντά|adverb|near; with εἰς: among} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Ἰορδάνην{Ἰορδάνης|noun-accusative-masculine-singular|Jordan}.",
+     "english": "This venerable man came from Cilicia, and became a monk when he was very young, in the monastery called that of Penthouklas, which was near the Jordan.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "004",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "ἔγινε{γίνομαι|verb-aorist-active-indicative-third-person-singular|become, happen} δὲ{δέ|particle|and, but} καὶ{καί|conjunction|and, also, even} Πρεσβύτερος{πρεσβύτερος|noun-nominative-masculine-singular|presbyter, elder}, καὶ{καί|conjunction|and, also, even} ἔφθασεν{φθάνω|verb-aorist-active-indicative-third-person-singular|arrive, reach} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} ἄκρον{ἄκρον|noun-accusative-neuter-singular|height, summit} τῆς{ὁ|article-genitive-feminine-singular|the} ἀσκήσεως{ἄσκησις|noun-genitive-feminine-singular|ascetic life}.",
+     "english": "And he also became a presbyter, and reached the height of the ascetic life.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "005",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ἐπειδὴ{ἐπειδή|conjunction|since, because} δὲ{δέ|particle|and, but} ὁ{ὁ|article-nominative-masculine-singular|the} τότε{τότε|adverb|then} Ἀρχιεπίσκοπος{ἀρχιεπίσκοπος|noun-nominative-masculine-singular|archbishop} Ἱεροσολύμων{Ἱεροσόλυμα|noun-genitive-neuter-plural|Jerusalem}, Πέτρος{Πέτρος|noun-nominative-masculine-singular|Peter} ὀνόματι{ὄνομα|noun-dative-neuter-singular|name}, ἔμαθε{μανθάνω|verb-aorist-active-indicative-third-person-singular|learn} τὴν{ὁ|article-accusative-feminine-singular|the} θαυμαστὴν{θαυμαστός|adjective-accusative-feminine-singular|wonderful} ἄσκησιν{ἄσκησις|noun-accusative-feminine-singular|ascetic life} τοῦ{ὁ|article-genitive-masculine-singular|the} Ὁσίου{ὅσιος|adjective-genitive-masculine-singular|holy, venerable}, διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ἐδιώρισεν{διορίζω|verb-aorist-active-indicative-third-person-singular|appoint} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} νὰ{νά|particle|to, that (with the subjunctive)} βαπτίζῃ{βαπτίζω|verb-present-active-subjunctive-third-person-singular|baptize} ὅλους{ὅλος|adjective-accusative-masculine-plural|all} ἐκείνους{ἐκεῖνος|pronoun-accusative-masculine-plural|that}, ὁποῦ{ὁποῦ|pronoun-nominative-masculine-plural|who} ἐπήγαιναν{πηγαίνω|verb-imperfect-active-indicative-third-person-plural|go; take, bring} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} Ἰορδάνην{Ἰορδάνης|noun-accusative-masculine-singular|Jordan}.",
+     "english": "And since the archbishop of Jerusalem at that time, Peter by name, learned of the wonderful ascetic life of the venerable man, for this reason he appointed him to baptize all those who went to the Jordan.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "historical",
+       "Peter was patriarch of Jerusalem from 524 to 552."
+      ]
+     ]
+    },
+    {
+     "number": "006",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} ἔχριεν{χρίω|verb-imperfect-active-indicative-third-person-singular|anoint} αὐτοὺς{αὐτός|pronoun-accusative-masculine-plural|them, very} μὲ{μέ|preposition|with} τὸ{ὁ|article-accusative-neuter-singular|the} Ἅγιον{ἅγιος|adjective-accusative-neuter-singular|holy} ἔλεον{ἔλαιον|noun-accusative-neuter-singular|oil} καὶ{καί|conjunction|and, also, even} ἐβάπτιζεν{βαπτίζω|verb-imperfect-active-indicative-third-person-singular|baptize}.",
+     "english": "Hence he would anoint them with the holy oil and baptize them.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "ἔλεον is so printed, for ἔλαιον, \"oil\"."
+      ]
+     ]
+    },
+    {
+     "number": "007",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὅταν{ὅταν|conjunction|when} δὲ{δέ|particle|and, but} ἔμελλε{μέλλω|verb-imperfect-active-indicative-third-person-singular|be about to} νὰ{νά|particle|to, that (with the subjunctive)} χρίσῃ{χρίω|verb-aorist-active-subjunctive-third-person-singular|anoint} κᾀμμίαν{κᾀνένας|adjective-accusative-feminine-singular|any} γυναῖκα{γυνή|noun-accusative-feminine-singular|woman, wife}, ἐσκανδαλίζετο{σκανδαλίζω|verb-imperfect-passive-indicative-third-person-singular|make to stumble} ὡς{ὡς|conjunction|as} ἄνθρωπος{ἄνθρωπος|noun-nominative-masculine-singular|human being}, καὶ{καί|conjunction|and, also, even} διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ἐβούλετο{βούλομαι|verb-imperfect-middle-indicative-third-person-singular|wish} νὰ{νά|particle|to, that (with the subjunctive)} ἀναχωρήσῃ{ἀναχωρέω|verb-aorist-active-subjunctive-third-person-singular|withdraw, depart} ἀπὸ{ἀπό|preposition|from, by} τὸ{ὁ|article-accusative-neuter-singular|the} Κοινόβιον{κοινόβιον|noun-accusative-neuter-singular|community of monks living a common life}.",
+     "english": "And when he was about to anoint some woman, he was offended, as a man, and for this reason he wished to depart from the cenobium.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ἐσκανδαλίζετο is \"was led to stumble\", here by desire.",
+     "notes": []
+    },
+    {
+     "number": "008",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὅσαις{ὅσος|pronoun-dative-feminine-plural|as many as} δὲ{δέ|particle|and, but} φοραῖς{φορά|noun-dative-feminine-plural|time, occasion} τοῦ{αὐτός|pronoun-genitive-masculine-singular|him, to him} ἤρχετο{ἔρχομαι|verb-imperfect-middle-passive-indicative-third-person-singular|come} λογισμὸς{λογισμός|noun-nominative-masculine-singular|thought, reason} νὰ{νά|particle|to, that (with the subjunctive)} ἀναχωρήσῃ{ἀναχωρέω|verb-aorist-active-subjunctive-third-person-singular|withdraw, depart}, ἐφαίνετο{φαίνω|verb-imperfect-middle-passive-indicative-third-person-singular|appear} εἰς{εἰς|preposition|into, to, in} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} ὁ{ὁ|article-nominative-masculine-singular|the} μακάριος{μακάριος|adjective-nominative-masculine-singular|blessed} Ἰωάννης{Ἰωάννης|noun-nominative-masculine-singular|John} ὁ{ὁ|article-nominative-masculine-singular|the} Βαπτιστὴς{βαπτιστής|noun-nominative-masculine-singular|baptist} καὶ{καί|conjunction|and, also, even} Πρόδρομος{πρόδρομος|noun-nominative-masculine-singular|forerunner} τοῦ{ὁ|article-genitive-masculine-singular|the} Κυρίου{κύριος|noun-genitive-masculine-singular|Lord; lord, master}, λέγων{λέγω|participle-present-active-nominative-masculine-singular|say}. ὑπόμεινον{ὑπομένω|verb-aorist-active-imperative-second-person-singular|endure} γέρων{γέρων|noun-vocative-masculine-singular|elder}, καὶ{καί|conjunction|and, also, even} ἐγὼ{ἐγώ|pronoun-nominative-masculine-singular|I} σὲ{σύ|pronoun-accusative-masculine-singular|you} ἐλαφρόνω{ἐλαφρόνω|verb-present-active-indicative-first-person-singular|lighten, relieve} ἀπὸ{ἀπό|preposition|from, by} τὸν{ὁ|article-accusative-masculine-singular|the} πόλεμον{πόλεμος|noun-accusative-masculine-singular|war}.",
+     "english": "And as often as the thought of departing came to him, the blessed John, the Baptist and Forerunner of the Lord, would appear to him, saying, \"Endure, elder, and I will relieve you of the war.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ἐλαφρόνω is a present with the sense of a promise. \"The war\" is that of the flesh.",
+     "notes": []
+    },
+    {
+     "number": "009",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Μίαν{εἷς|adjective-accusative-feminine-singular|one, a} δὲ{δέ|particle|and, but} ἡμέραν{ἡμέρα|noun-accusative-feminine-singular|day} ἦλθε{ἔρχομαι|verb-aorist-active-indicative-third-person-singular|come} μία{εἷς|adjective-nominative-feminine-singular|one, a} κόρη{κόρη|noun-nominative-feminine-singular|girl} ἀπὸ{ἀπό|preposition|from, by} τὴν{ὁ|article-accusative-feminine-singular|the} Περσίαν{Περσία|noun-accusative-feminine-singular|Persia} διὰ{διά|preposition|through, on account of} νὰ{νά|particle|to, that (with the subjunctive)} βαπτισθῇ{βαπτίζω|verb-aorist-passive-subjunctive-third-person-singular|baptize}, ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} δὲ{δέ|particle|and, but} τόσον{τόσον|adverb|so much} πολλὰ{πολλά|adverb|very} ὡραία{ὡραῖος|adjective-nominative-feminine-singular|beautiful}, ὥστε{ὥστε|conjunction|so that} ὁποῦ{ὁποῦ|conjunction|that (with ὥστε)} δὲν{δέν|adverb|not} ἐδυνήθη{δύναμαι|verb-aorist-passive-indicative-third-person-singular|be able} ὁ{ὁ|article-nominative-masculine-singular|the} Ἅγιος{ἅγιος|adjective-nominative-masculine-singular|holy, saint} νὰ{νά|particle|to, that (with the subjunctive)} τὴν{αὐτός|pronoun-accusative-feminine-singular|her} χρίσῃ{χρίω|verb-aorist-active-subjunctive-third-person-singular|anoint} γυμνήν{γυμνός|adjective-accusative-feminine-singular|naked}.",
+     "english": "And one day a girl came from Persia to be baptized, and she was so very beautiful that the saint was not able to anoint her naked.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "010",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} ἔκαμε{κάμνω|verb-aorist-active-indicative-third-person-singular|make; spend (time)} δύω{δύο|numeral|two} ἡμέρας{ἡμέρα|noun-accusative-feminine-plural|day} ἐκεῖ{ἐκεῖ|adverb|there} ἡ{ὁ|article-nominative-feminine-singular|the} κόρη{κόρη|noun-nominative-feminine-singular|girl} ἄχριστος{ἄχριστος|adjective-nominative-feminine-singular|unanointed} καὶ{καί|conjunction|and, also, even} ἀβάπτιστος{ἀβάπτιστος|adjective-nominative-feminine-singular|unbaptized}.",
+     "english": "Hence the girl spent two days there unanointed and unbaptized.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ἄχριστος is \"not anointed\", from χρίω.",
+     "notes": []
+    },
+    {
+     "number": "011",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ἀκούσας{ἀκούω|participle-aorist-active-nominative-masculine-singular|hear} δὲ{δέ|particle|and, but} ὁ{ὁ|article-nominative-masculine-singular|the} Ἀρχιεπίσκοπος{ἀρχιεπίσκοπος|noun-nominative-masculine-singular|archbishop} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this}, ἐξεπλάγη{ἐκπλήσσω|verb-aorist-passive-indicative-third-person-singular|be amazed} διὰ{διά|preposition|through, on account of} τὸ{ὁ|article-accusative-neuter-singular|the} σκάνδαλον{σκάνδαλον|noun-accusative-neuter-singular|offense, stumbling block} τοῦ{ὁ|article-genitive-masculine-singular|the} γέροντος{γέρων|noun-genitive-masculine-singular|elder}, καὶ{καί|conjunction|and, also, even} ἠθέλησε{θέλω|verb-aorist-active-indicative-third-person-singular|wish, will} νὰ{νά|particle|to, that (with the subjunctive)} διορίσῃ{διορίζω|verb-aorist-active-subjunctive-third-person-singular|appoint, fix} γυναῖκα{γυνή|noun-accusative-feminine-singular|woman, wife} ἐπίτηδες{ἐπίτηδες|adverb|on purpose} διὰ{διά|preposition|through, on account of} νὰ{νά|particle|to, that (with the subjunctive)} χρίῃ{χρίω|verb-present-active-subjunctive-third-person-singular|anoint} καὶ{καί|conjunction|and, also, even} νὰ{νά|particle|to, that (with the subjunctive)} βαπτίζῃ{βαπτίζω|verb-present-active-subjunctive-third-person-singular|baptize} τὰς{ὁ|article-accusative-feminine-plural|the} γυναῖκας{γυνή|noun-accusative-feminine-plural|woman}.",
+     "english": "And the archbishop, having heard this, was amazed at the elder’s offense, and wanted to appoint a woman for the purpose, to anoint and to baptize the women.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "012",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "ἀλλ’{ἀλλά|conjunction|but} ὅμως{ὅμως|adverb|nevertheless} δὲν{δέν|adverb|not} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} τοῦτο{οὗτος|pronoun-nominative-neuter-singular|this} δυνατὸν{δυνατός|adjective-nominative-neuter-singular|possible}, διὰ{διά|preposition|through, on account of} τὶ{τίς|pronoun-accusative-neuter-singular|what (διὰ τί, because)} ὁ{ὁ|article-nominative-masculine-singular|the} τόπος{τόπος|noun-nominative-masculine-singular|place} ἔρημος{ἔρημος|adjective-nominative-masculine-singular|desert, deserted} ὢν{εἰμί|participle-present-active-nominative-masculine-singular|be}, ἢ{ἤ|conjunction|or} καὶ{καί|conjunction|and, also, even} δι’{διά|preposition|through, on account of} ἄλλας{ἄλλος|adjective-accusative-feminine-plural|other} περιστάσεις{περίστασις|noun-accusative-feminine-plural|circumstance}, δὲν{δέν|adverb|not} ἐσυγχώρει{συγχωρέω|verb-imperfect-active-indicative-third-person-singular|permit} νὰ{νά|particle|to, that (with the subjunctive)} γένῃ{γίνομαι|verb-aorist-middle-subjunctive-third-person-singular|become} ἕνα{εἷς|adjective-nominative-neuter-singular|one, a} τοιοῦτον{τοιοῦτος|pronoun-nominative-neuter-singular|such}.",
+     "english": "But yet this was not possible, because the place, being desert, or also because of other circumstances, did not allow such a thing to be done.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "013",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὁ{ὁ|article-nominative-masculine-singular|the} δὲ{δέ|particle|and, but} γέρων{γέρων|noun-nominative-masculine-singular|elder} λαβὼν{λαμβάνω|participle-aorist-active-nominative-masculine-singular|take, receive} τὸ{ὁ|article-accusative-neuter-singular|the} μηλωτάριόν{μηλωτάριον|noun-accusative-neuter-singular|little sheepskin} του{αὐτός|pronoun-genitive-masculine-singular|his, him}, ἤτοι{ἤτοι|conjunction|that is} τὸν{ὁ|article-accusative-masculine-singular|the} ἐκ{ἐκ|preposition|out of, from} δέρματος{δέρμα|noun-genitive-neuter-singular|skin} κατεσκευασμένον{κατασκευάζω|participle-perfect-passive-accusative-masculine-singular|make, construct} τορβᾶν{τορβᾶς|noun-accusative-masculine-singular|bag} του{αὐτός|pronoun-genitive-masculine-singular|his, him}, ὅς{ὅς|pronoun-nominative-masculine-singular|who (with τις)} τις{τις|pronoun-nominative-masculine-singular|someone (with ὅς: who)} κοινῶς{κοινῶς|adverb|in common} λέγεται{λέγω|verb-present-middle-passive-indicative-third-person-singular|say, call} ταργατζίκα{ταργατζίκα|noun-nominative-feminine-singular|leather bag}, ἀνεχώρησεν{ἀναχωρέω|verb-aorist-active-indicative-third-person-singular|depart, withdraw}, εἰπὼν{λέγω|participle-aorist-active-nominative-masculine-singular|say}, εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} ἑξῆς{ἑξῆς|adverb|next; εἰς τὸ ἑξῆς: from then on} δὲν{δέν|adverb|not} μένω{μένω|verb-present-active-indicative-first-person-singular|stay, remain} εἰς{εἰς|preposition|into, to, in} τὸν{ὁ|article-accusative-masculine-singular|the} τόπον{τόπος|noun-accusative-masculine-singular|place} τοῦτον{οὗτος|pronoun-accusative-masculine-singular|this}.",
+     "english": "And the elder, having taken his sheepskin, that is, his bag made of skin, which is commonly called targatzika, departed, saying, \"From now on I do not stay in this place.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "μηλωτάριον, \"little sheepskin\", is explained as a leather bag.",
+     "notes": []
+    },
+    {
+     "number": "014",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Τότε{τότε|adverb|then} ὑπήντησεν{ὑπαντάω|verb-aorist-active-indicative-third-person-singular|meet} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} ὁ{ὁ|article-nominative-masculine-singular|the} τίμιος{τίμιος|adjective-nominative-masculine-singular|honored, precious} Πρόδρομος{πρόδρομος|noun-nominative-masculine-singular|forerunner} ἔξωθεν{ἔξωθεν|adverb|on the outside} τοῦ{ὁ|article-genitive-neuter-singular|the} Κοινοβίου{κοινόβιον|noun-genitive-neuter-singular|community of monks living a common life}, καὶ{καί|conjunction|and, also, even} λέγει{λέγω|verb-present-active-indicative-third-person-singular|say} εἰς{εἰς|preposition|into, to, in} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} μὲ{μέ|preposition|with} πραεῖαν{πραΰς|adjective-accusative-feminine-singular|gentle} φωνήν{φωνή|noun-accusative-feminine-singular|voice}. Γύρισαι{γυρίζω|verb-aorist-middle-imperative-second-person-singular|turn, return} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} Μοναστήριόν{μοναστήριον|noun-accusative-neuter-singular|monastery} σου{ἐσύ|pronoun-genitive-masculine-singular|your}, καὶ{καί|conjunction|and, also, even} ἐγὼ{ἐγώ|pronoun-nominative-masculine-singular|I} σὲ{σύ|pronoun-accusative-masculine-singular|you} ἐλαφρόνω{ἐλαφρόνω|verb-present-active-indicative-first-person-singular|lighten, relieve} ἀπὸ{ἀπό|preposition|from, by} τὸν{ὁ|article-accusative-masculine-singular|the} πόλεμον{πόλεμος|noun-accusative-masculine-singular|war}.",
+     "english": "Then the honored Forerunner met him outside the cenobium, and says to him in a gentle voice, \"Return to your monastery, and I will relieve you of the war.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "015",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Ὁ{ὁ|article-nominative-masculine-singular|the} δὲ{δέ|particle|and, but} Ἀββᾶς{ἀββᾶς|noun-nominative-masculine-singular|Abba} Κόνων{Κόνων|noun-nominative-masculine-singular|Konon} λέγει{λέγω|verb-present-active-indicative-third-person-singular|say} αὐτῷ{αὐτός|pronoun-dative-masculine-singular|same} μὲ{μέ|preposition|with} θυμὸν{θυμός|noun-accusative-masculine-singular|anger}, πίστευσον{πιστεύω|verb-aorist-active-imperative-second-person-singular|believe} ὅτι{ὅτι|conjunction|that} δὲν{δέν|adverb|not} γυρίζω{γυρίζω|verb-present-active-indicative-first-person-singular|turn, return}, ἐπειδὴ{ἐπειδή|conjunction|since, because} πολλαῖς{πολύς|adjective-dative-feminine-plural|many} φοραῖς{φορά|noun-accusative-feminine-plural|time, occasion} ὑπεσχέθης{ὑπόσχομαι|verb-aorist-passive-indicative-second-person-singular|promise} νὰ{νά|particle|to, that (with the subjunctive)} μὲ{ἐγώ|pronoun-accusative-masculine-singular|me} ἐλαφρώσῃς{ἐλαφρόνω|verb-aorist-active-subjunctive-second-person-singular|lighten, relieve}, καὶ{καί|conjunction|and, also, even} τίποτε{τίποτε|pronoun-accusative-neuter-singular|anything, nothing} δὲν{δέν|adverb|not} ἔκαμες{κάμνω|verb-aorist-active-indicative-second-person-singular|do, make}.",
+     "english": "But Abba Konon says to him with anger, \"Believe that I do not return, since many times you promised to relieve me, and you did nothing.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "016",
+     "part": "notice",
+     "venice_1819": "2:140",
+     "greek": "Τότε{τότε|adverb|then} ἐπίασεν{πιάνω|verb-aorist-active-indicative-third-person-singular|seize} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it} ὁ{ὁ|article-nominative-masculine-singular|the} θεῖος{θεῖος|adjective-nominative-masculine-singular|divine} Πρόδρομος{πρόδρομος|noun-nominative-masculine-singular|forerunner}, καὶ{καί|conjunction|and, also, even} γυρίσας{γυρίζω|participle-aorist-active-nominative-masculine-singular|turn, return} τὰ{ὁ|article-accusative-neuter-plural|the} φορέματά{φόρεμα|noun-accusative-neuter-plural|garment} του{αὐτός|pronoun-genitive-masculine-singular|his, him}, ἐσφράγισε{σφραγίζω|verb-aorist-active-indicative-third-person-singular|seal} μὲ{μέ|preposition|with} τὸ{ὁ|article-accusative-neuter-singular|the} σημεῖον{σημεῖον|noun-accusative-neuter-singular|sign} τοῦ{ὁ|article-genitive-masculine-singular|the} τιμίου{τίμιος|adjective-genitive-masculine-singular|precious} σταυροῦ{σταυρός|noun-genitive-masculine-singular|cross} τὰ{ὁ|article-accusative-neuter-plural|the} ὑποκάτω{ὑποκάτω|adverb|underneath, under} μέρη{μέρος|noun-accusative-neuter-plural|part, place} τοῦ{ὁ|article-genitive-masculine-singular|the} ὀμφαλοῦ{ὀμφαλός|noun-genitive-masculine-singular|navel} του{αὐτός|pronoun-genitive-masculine-singular|his, him}, καὶ{καί|conjunction|and, also, even} εἶπε{λέγω|verb-aorist-active-indicative-third-person-singular|say}. Πίστευσόν{πιστεύω|verb-aorist-active-imperative-second-person-singular|believe} μοι{ἐγώ|pronoun-dative-masculine-singular|me} Ἀββᾶ{ἀββᾶς|noun-vocative-masculine-singular|Abba} Κόνων{Κόνων|noun-vocative-masculine-singular|Konon}, ἐγὼ{ἐγώ|pronoun-nominative-masculine-singular|I} ἤθελον{θέλω|verb-imperfect-active-indicative-first-person-singular|wish, will} νὰ{νά|particle|to, that (with the subjunctive)} ἔχῃς{ἔχω|verb-present-active-subjunctive-second-person-singular|have} μισθὸν{μισθός|noun-accusative-masculine-singular|wage, reward} διὰ{διά|preposition|through, on account of} τὸν{ὁ|article-accusative-masculine-singular|the} πόλεμον{πόλεμος|noun-accusative-masculine-singular|war} αὐτὸν{αὐτός|pronoun-accusative-masculine-singular|him, it}, (1) πλὴν{πλήν|conjunction|but, except} τώρα{τώρα|adverb|now} γύρισον{γυρίζω|verb-aorist-active-imperative-second-person-singular|turn, return} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} Μοναστήριόν{μοναστήριον|noun-accusative-neuter-singular|monastery} σου{ἐσύ|pronoun-genitive-masculine-singular|your} καὶ{καί|conjunction|and, also, even} πλέον{πλέον|adverb|any more} μὴ{μή|adverb|not} ἀμφιβάλῃς{ἀμφιβάλλω|verb-aorist-active-subjunctive-second-person-singular|doubt} περὶ{περί|preposition|about, concerning} τούτου{οὗτος|pronoun-genitive-masculine-singular|this}.",
+     "english": "Then the divine Forerunner took hold of him, and, having turned back his garments, sealed the parts below his navel with the sign of the precious cross, and said, \"Believe me, Abba Konon, I wanted you to have a reward for this war; (1) but now return to your monastery, and doubt no more about this.\"",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "textual",
+       "The sentence runs on to page 141, where the mark (1) stands."
+      ]
+     ]
+    },
+    {
+     "number": "017",
+     "part": "footnote",
+     "venice_1819": "2:141-left",
+     "footnote_of": "016",
+     "greek": "(1) Διὰ{διά|preposition|through, on account of} τοῦτο{οὗτος|pronoun-accusative-neuter-singular|this} ἀναγινώσκομεν{ἀναγινώσκω|verb-present-active-indicative-first-person-plural|read} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} Γεροντικὸν{γεροντικός|adjective-accusative-neuter-singular|of an old man}, ὅτι{ὅτι|conjunction|that} εἶπε{λέγω|verb-aorist-active-indicative-third-person-singular|say} Γέρων{γέρων|noun-nominative-masculine-singular|elder}, πῶς{πῶς|conjunction|that} ὅποιος{ὅποιος|pronoun-nominative-masculine-singular|whoever} ὑποφέρει{ὑποφέρω|verb-present-active-indicative-third-person-singular|endure} τὸν{ὁ|article-accusative-masculine-singular|the} πόλεμον{πόλεμος|noun-accusative-masculine-singular|war} τῆς{ὁ|article-genitive-feminine-singular|the} σαρκὸς{σάρξ|noun-genitive-feminine-singular|flesh}, καὶ{καί|conjunction|and, also, even} δὲν{δέν|adverb|not} συγκατατίθεται{συγκατατίθεμαι|verb-present-middle-indicative-third-person-singular|consent} εἰς{εἰς|preposition|into, to, in} τοὺς{ὁ|article-accusative-masculine-plural|the} πορνικοὺς{πορνικός|adjective-accusative-masculine-plural|of fornication} λογισμοὺς{λογισμός|noun-accusative-masculine-plural|thought}, αὐτὸς{αὐτός|pronoun-nominative-masculine-singular|he, himself; with the article: same} Στέφανον{στέφανος|noun-accusative-masculine-singular|crown} Μαρτυρίου{μαρτύριον|noun-genitive-neuter-singular|martyrdom} ἔχει{ἔχω|verb-present-active-indicative-third-person-singular|have (with νά: will)} νὰ{νά|particle|to, that (with the subjunctive)} λάβῃ{λαμβάνω|verb-aorist-active-subjunctive-third-person-singular|receive} παρὰ{παρά|preposition|beside, in; by, from} Θεοῦ{θεός|noun-genitive-masculine-singular|God}.",
+     "english": "(1) For this reason we read in the Gerontikon that an elder said that whoever endures the war of the flesh, and does not consent to the thoughts of fornication, will receive from God a crown of martyrdom.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "ὅτι and πῶς both mean \"that\". The Gerontikon is the book of sayings of the elders.",
+     "notes": [
+      [
+       "source",
+       "The Gerontikon was not opened."
+      ]
+     ]
+    },
+    {
+     "number": "018",
+     "part": "notice",
+     "venice_1819": "2:141",
+     "greek": "Ὅθεν{ὅθεν|adverb|whence, therefore} ὁ{ὁ|article-nominative-masculine-singular|the} γέρων{γέρων|noun-nominative-masculine-singular|elder} ἐγύρισεν{γυρίζω|verb-aorist-active-indicative-third-person-singular|turn, return; turn back} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} Κοινόβιον{κοινόβιον|noun-accusative-neuter-singular|community of monks living a common life}, καὶ{καί|conjunction|and, also, even} τὴν{ὁ|article-accusative-feminine-singular|the} αὐρινὴν{αὐρινός|adjective-accusative-feminine-singular|of tomorrow} ἡμέραν{ἡμέρα|noun-accusative-feminine-singular|day} ἔχρισε{χρίω|verb-aorist-active-indicative-third-person-singular|anoint} καὶ{καί|conjunction|and, also, even} ἐβάπτισε{βαπτίζω|verb-aorist-active-indicative-third-person-singular|baptize} τὴν{ὁ|article-accusative-feminine-singular|the} Πέρσισσαν{Πέρσισσα|noun-accusative-feminine-singular|Persian woman} κόρην{κόρη|noun-accusative-feminine-singular|girl}, χωρὶς{χωρίς|preposition|without} νὰ{νά|particle|to, that (with the subjunctive)} στοχασθῇ{στοχάζομαι|verb-aorist-passive-subjunctive-third-person-singular|think, consider} ὅλως{ὅλως|adverb|at all} ὅτι{ὅτι|conjunction|that} ἦτον{εἰμί|verb-imperfect-active-indicative-third-person-singular|be} γυνή{γυνή|noun-nominative-feminine-singular|woman, wife}.",
+     "english": "Hence the elder returned to the cenobium, and on the next day he anointed and baptized the Persian girl, without considering at all that she was a woman.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    },
+    {
+     "number": "019",
+     "part": "notice",
+     "venice_1819": "2:141",
+     "greek": "Ἔζησε{ζάω|verb-aorist-active-indicative-third-person-singular|live} δὲ{δέ|particle|and, but} μετὰ{μετά|preposition|after; with} ταῦτα{οὗτος|pronoun-accusative-neuter-plural|these} ὁ{ὁ|article-nominative-masculine-singular|the} Ὅσιος{ὅσιος|adjective-nominative-masculine-singular|holy, venerable} ἄλλους{ἄλλος|adjective-accusative-masculine-plural|other} εἴκοσι{εἴκοσι|numeral|twenty} χρόνους{χρόνος|noun-accusative-masculine-plural|time, year}, καὶ{καί|conjunction|and, also, even} φθάσας{φθάνω|participle-aorist-active-nominative-masculine-singular|arrive, reach} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} ἄκρον{ἄκρον|noun-accusative-neuter-singular|height, summit} τῆς{ὁ|article-genitive-feminine-singular|the} ἀπαθείας{ἀπάθεια|noun-genitive-feminine-singular|freedom from the passions}, ὥστε{ὥστε|conjunction|so that} ὁποῦ{ὁποῦ|conjunction|that (with ὥστε)} ἐνομίζετο{νομίζω|verb-imperfect-passive-indicative-third-person-singular|think} ὅτι{ὅτι|conjunction|that} ἔγινεν{γίνομαι|verb-aorist-active-indicative-third-person-singular|become} ὑπὲρ{ὑπέρ|preposition|beyond} ἄνθρωπον{ἄνθρωπος|noun-accusative-masculine-singular|human being}, ἐν{ἐν|preposition|in} εἰρήνῃ{εἰρήνη|noun-dative-feminine-singular|peace} ἐκοιμήθη{κοιμάω|verb-aorist-passive-indicative-third-person-singular|fall asleep}.",
+     "english": "And after these things the venerable man lived another twenty years, and, having reached the height of freedom from the passions, so that he was thought to have become more than a man, fell asleep in peace.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": []
+    }
+   ]
+  },
+  {
+   "identifier": "commemoration-07",
+   "title": "7. Philothea of Athens",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "heading",
+     "venice_1819": "2:141",
+     "margin": "Φιλοθέα{Φιλοθέα|noun-nominative-feminine-singular|Philothea}.",
+     "greek": "Μνήμη{μνήμη|noun-nominative-feminine-singular|memory, commemoration} τῆς{ὁ|article-genitive-feminine-singular|the} Ὁσίας{ὅσιος|adjective-genitive-feminine-singular|holy, venerable} μητρὸς{μήτηρ|noun-genitive-feminine-singular|mother} ἡμῶν{ἐγώ|pronoun-genitive-masculine-plural|our} Φιλοθέας{Φιλοθέα|noun-genitive-feminine-singular|Philothea} τῆς{ὁ|article-genitive-feminine-singular|the} ἐξ{ἐκ|preposition|out of, from} Ἀθηνῶν{Ἀθῆναι|noun-genitive-feminine-plural|Athens}. (2)",
+     "english": "Commemoration of our venerable mother Philothea, the one from Athens. (2)",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A heading.",
+     "notes": [
+      [
+       "historical",
+       "Philothea Benizelou of Athens died in 1589. She is too late for Delehaye."
+      ]
+     ]
+    },
+    {
+     "number": "002",
+     "part": "footnote",
+     "venice_1819": "2:141-right",
+     "footnote_of": "001",
+     "greek": "(2) Ὅρα{ὁράω|verb-present-active-imperative-second-person-singular|see} αὐτῆς{αὐτός|pronoun-genitive-feminine-singular|her} τὸν{ὁ|article-accusative-masculine-singular|the} Βίον{βίος|noun-accusative-masculine-singular|life} εἰς{εἰς|preposition|into, to, in} τὸ{ὁ|article-accusative-neuter-singular|the} νέον{νέος|adjective-accusative-neuter-singular|new} Λειμονάριον{Λειμωνάριον|noun-accusative-neuter-singular|Leimonarion}.",
+     "english": "(2) See her Life in the New Leimonarion.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "A plain sentence.",
+     "notes": [
+      [
+       "source",
+       "The book was not opened."
+      ],
+      [
+       "textual",
+       "Λειμονάριον is so printed, for Λειμωνάριον."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "identifier": "closing",
+   "title": "Closing prayer",
+   "sentences": [
+    {
+     "number": "001",
+     "part": "prayer",
+     "venice_1819": "2:141",
+     "greek": "Ταῖς{ὁ|article-dative-feminine-plural|the} τῶν{ὁ|article-genitive-masculine-plural|the} σῶν{σός|adjective-genitive-masculine-plural|your} Ἁγίων{ἅγιος|adjective-genitive-masculine-plural|holy, saint} Πρεσβείαις{πρεσβεία|noun-dative-feminine-plural|intercession} Χριστὲ{Χριστός|noun-vocative-masculine-singular|Christ} ὁ{ὁ|article-nominative-masculine-singular|the} Θεὸς{θεός|noun-nominative-masculine-singular|God} ἐλέησον{ἐλεέω|verb-aorist-active-imperative-second-person-singular|have mercy on} ἡμᾶς{ἐγώ|pronoun-accusative-masculine-plural|us}.",
+     "english": "By the intercessions of your saints, Christ God, have mercy on us.",
+     "status": "drafted",
+     "confidence": "secure",
+     "reasoning": "The closing prayer of each day.",
+     "notes": []
+    }
+   ]
+  }
+ ]
+}
