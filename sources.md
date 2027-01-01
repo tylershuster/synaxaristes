@@ -21,7 +21,7 @@ Three volumes, printed by Panos Theodosiou of Ioannina.
   - Volume 3 ends with an index of all the saints with their days (pages 316-352), a list of subscribers (353-366) and a list of misprints in volumes 1 and 2 (367).
   - Volume 1, pages 437-440, after 31 December, hold troparia by Nikodemos for the conception of the Theotokos by Anna, for 9 December, and a prayer by him in the person of Modestos of Jerusalem for sick animals, for 16 December. They are the supplement to December. Pages 441-452 are an index of subjects.
   - Volume 2, pages 94-96, between 31 January and 1 February, hold hymns for the apostle Timothy, lacking in his service, for 22 January. They are the supplement to January.
-  - Volume 2, pages 168-172, between 29 February and 1 March, hold a canon of supplication to the hieromartyr Charalampes against the plague. They are not transcribed yet.
+  - Volume 2, pages 168-172, between 29 February and 1 March, hold a canon of supplication to the hieromartyr Charalampes against the plague. They are the supplement to February.
   - Volume 2, pages 318-324, after 30 April, hold hymns and a prayer for the hieromartyr Antipas. They are not transcribed yet. Pages 325-332 are an index of subjects.
   - Volume 3, pages 219-224, between 31 July and 1 August, hold hymns: a canon on the seven ecumenical councils, for 16 July, and a supplement to the service of the prophet Elijah, for 20 July. They are not transcribed yet.
   - Volume 3, pages 151-156, between 30 June and 1 July, hold hymns: troparia for Cyril of Alexandria, for 9 June, and four stichera by Nikodemos for Peter and Paul, for 29 June. They are not transcribed yet.
@@ -220,6 +220,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **27 February** is printed pages 484-486 of volume 1, compared in the same way.
 - **28 February** is printed pages 486-488 of volume 1, compared in the same way.
 - **29 February** is printed pages 479-480 of volume 1, compared in the same way. It adds a closing couplet for the month and a note, signed S. E., on a printed service of Cassian.
+- **The supplement to February** is printed pages 490-493 of volume 1, compared in the same way.
 - **1 March** is printed pages 3-6 of volume 2, compared in the same way.
 - **2 March** is printed pages 6-8 of volume 2, compared in the same way.
 - **3 March** is printed pages 8-10 of volume 2, compared in the same way.
