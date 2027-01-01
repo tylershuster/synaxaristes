@@ -19,6 +19,7 @@ Three volumes, printed by Panos Theodosiou of Ioannina.
     - Volume 2: 9, 31, 36, 43, 86, 153, 169-171, 175, 203, 215, 216, 219-222, 227, 229, 265, 282, 317, 318.
     - Volume 3: 93-95, 125, 161, 218, 219, 235-237, 263, 295, 302, 317-319, 321, 326, 329, 330, 335, 342, 350, 353-355.
   - Volume 3 ends with an index of all the saints with their days (pages 316-352), a list of subscribers (353-366) and a list of misprints in volumes 1 and 2 (367).
+  - Volume 1, pages 437-440, after 31 December, hold troparia by Nikodemos for the conception of the Theotokos by Anna, for 9 December, and a prayer by him in the person of Modestos of Jerusalem for sick animals, for 16 December. They are the supplement to December. Pages 441-452 are an index of subjects.
   - Volume 2, pages 94-96, between 31 January and 1 February, hold hymns for the apostle Timothy, lacking in his service, for 22 January. They are not transcribed yet.
   - Volume 2, pages 168-172, between 29 February and 1 March, hold a canon of supplication to the hieromartyr Charalampes against the plague. They are not transcribed yet.
   - Volume 2, pages 318-324, after 30 April, hold hymns and a prayer for the hieromartyr Antipas. They are not transcribed yet. Pages 325-332 are an index of subjects.
@@ -157,6 +158,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **29 December** is printed pages 348-350, compared in the same way.
 - **30 December** is printed pages 350-353, compared in the same way.
 - **31 December** is printed pages 353-356, compared in the same way.
+- **The supplement to December** is printed pages 494-496 of volume 1, compared in the same way.
 - **1 January** is printed pages 357-359 of volume 1, compared in the same way.
 - **2 January** is printed pages 359-361 of volume 1, compared in the same way.
 - **3 January** is printed pages 361-362 of volume 1, compared in the same way.

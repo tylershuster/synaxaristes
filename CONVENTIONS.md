@@ -16,11 +16,12 @@ The rules of this repository. The model is `CONVENTIONS.md` of `Writings-of-the-
 
 - The months follow the edition: September first, then October, and so to August. Work also goes backward from 31 August.
 - One day is one file. PROPOSED path: `nikodemos-the-hagiorite/synaxaristes/MONTH/day-DD.html`.
+- PROPOSED: the hymns and prayers that the edition prints after a month, outside any day, are one file, `MONTH/supplement.html`. Each text is a unit, `text-NN`, and the identifier is `nikodemos-synaxaristes-MONTH-supplement-text-NN-sentence-SSS`. In `status.tsv` its row has no day, and the column of commemorations counts the texts.
 - Identifier: `nikodemos-synaxaristes-MONTH-day-DD-commemoration-NN-sentence-SSS`.
 - Matter before the first commemoration is the unit `opening`, and matter after the last is the unit `closing`. Both take the place of `commemoration-NN`. A day has an `opening` only when it has such matter; every day has a `closing`.
 - A commemoration begins at each heading that names a saint, a feast or an event.
 - Within a commemoration the sentences are numbered in reading order. The sentences of a footnote stand directly after the sentence that calls it and carry `data-footnote-of` with its identifier.
-- `data-part` is `heading`, `verses`, `notice`, `footnote` or `prayer`.
+- `data-part` is `heading`, `verses`, `notice`, `footnote` or `prayer`, and `hymn` in a supplement.
 - `data-venice-1819="VOLUME:PAGE"` gives the page where the sentence begins. A footnote adds `-left` or `-right`, since only the footnotes are set in columns.
 - A set of verses is one sentence. Its lines are divided by `br`, in the Greek and in the English alike.
 - A saint's name in the outer margin stands before the sentence it is set beside, in `p.margin`.

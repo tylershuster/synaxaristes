@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the HTML file of one day from its machine-draft JSON file.
+"""Build the HTML file of one day, or of the supplement to a month, from its machine-draft JSON file.
 
 Run from the repository root:
     python3 tools/build_day.py machine-drafts/NAME.json [--force]
@@ -9,7 +9,8 @@ wholly a machine draft. It refuses to overwrite a day in which any sentence has 
 "revised" or "final", unless --force is given, because that would discard a person's work.
 
 Adapted from tools/build_chapter.py of Writings-of-the-Greek-Fathers. The draft holds units (the opening,
-the commemorations, the closing), each with its sentences.
+the commemorations, the closing), each with its sentences. The draft of a supplement has "supplement": true in
+place of "day", and its units are the texts printed after the month.
 
 Token syntax inside the "greek" and "margin" fields:
     form{lemma|parse|gloss}   an annotated word; a known word is built with its lemma only
@@ -124,8 +125,12 @@ def build_day(draft):
     return "\n".join(lines + ["</main>", "</body>", "</html>", ""])
 
 
+def file_name(draft):
+    return "supplement" if draft.get("supplement") else f'day-{draft["day"]:02d}'
+
+
 def day_identifier(draft):
-    return f'{draft["identifier_prefix"]}-{draft["month"]}-day-{draft["day"]:02d}'
+    return f'{draft["identifier_prefix"]}-{draft["month"]}-{file_name(draft)}'
 
 
 def main():
@@ -135,7 +140,7 @@ def main():
         raise SystemExit(__doc__)
     with open(arguments[0], encoding="utf-8") as source:
         draft = json.load(source)
-    day_path = f'{draft["directory"]}/{draft["month"]}/day-{draft["day"]:02d}.html'
+    day_path = f'{draft["directory"]}/{draft["month"]}/{file_name(draft)}.html'
     if os.path.exists(day_path) and not force:
         with open(day_path, encoding="utf-8") as day:
             existing = day.read()

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check every day file against CONVENTIONS.md. Exit status 1 on any failure.
+"""Check every day file, and every supplement to a month, against CONVENTIONS.md. Exit status 1 on any failure.
 
 Adapted from tools/check_chapters.py of Writings-of-the-Greek-Fathers. It checks the markup, the
 identifiers, the reference to the Venice printing, that a footnote names the sentence that calls it, the
@@ -38,7 +38,7 @@ NUMBERS = {"singular", "dual", "plural"}
 STANDALONE_TAGS = {"preposition", "conjunction", "adverb", "particle", "interjection", "numeral"}
 DECLINED = {"noun", "adjective", "pronoun", "article"}
 VOID_ELEMENTS = {"meta", "link", "input", "br", "img"}
-PARTS = {"heading", "verses", "notice", "footnote", "prayer"}
+PARTS = {"heading", "verses", "notice", "footnote", "prayer", "hymn"}
 STATUS_ORDER = ["transcribed", "segmented", "annotated", "drafted", "checked", "revised", "final"]
 # Forms of the vernacular that the vocabulary of the other repository has no tag for.
 INDECLINABLE = {"participle-present-active-indeclinable", "pronoun-indeclinable", "adjective-indeclinable"}
@@ -155,16 +155,20 @@ def check_day(day_path):
     if balance_checker.open_elements:
         problems.append(f"unclosed elements: {balance_checker.open_elements}")
 
-    author, work, month, day = re.search(r"([^/]+)/([^/]+)/([a-z]+)/day-(\d\d)\.html$", day_path).groups()
-    day_identifier = f"{author.split('-')[0]}-{work}-{month}-day-{day}"
+    author, work, month, day = re.search(r"([^/]+)/([^/]+)/([a-z]+)/(day-\d\d|supplement)\.html$", day_path).groups()
+    day_identifier = f"{author.split('-')[0]}-{work}-{month}-{day}"
     units = re.findall(r'<article id="([^"]*)">(.*?)</article>', day_text, re.S)
     commemorations = [identifier for identifier, _ in units if "-commemoration-" in identifier]
     expected = [f"{day_identifier}-commemoration-{number:02d}" for number in range(1, len(commemorations) + 1)]
     found_units = [identifier for identifier, _ in units]
-    if found_units[:1] == [f"{day_identifier}-opening"]:
-        found_units = found_units[1:]
-    if not expected or found_units != [*expected, f"{day_identifier}-closing"]:
-        problems.append("the units are not the opening if there is one, the commemorations in order, and the closing")
+    if day == "supplement":
+        if not units or found_units != [f"{day_identifier}-text-{number:02d}" for number in range(1, len(units) + 1)]:
+            problems.append("the units are not the texts in order")
+    else:
+        if found_units[:1] == [f"{day_identifier}-opening"]:
+            found_units = found_units[1:]
+        if not expected or found_units != [*expected, f"{day_identifier}-closing"]:
+            problems.append("the units are not the opening if there is one, the commemorations in order, and the closing")
 
     statuses = []
     for unit_identifier, unit_text in units:
@@ -219,7 +223,7 @@ def check_day(day_path):
 
 
 def main():
-    day_paths = sorted(glob.glob("*/*/*/day-[0-9][0-9].html"))
+    day_paths = sorted(glob.glob("*/*/*/day-[0-9][0-9].html") + glob.glob("*/*/*/supplement.html"))
     failure_count = warning_count = 0
     for day_path in day_paths:
         problems, warnings = check_day(day_path)
@@ -230,7 +234,7 @@ def main():
         failure_count += len(problems)
         warning_count += len(warnings)
     unchecked = "" if morphology.available() else "; word forms not checked, as references/ lacks the downloads"
-    print(f"{len(day_paths)} day files checked, {failure_count} problems, {warning_count} warnings{unchecked}")
+    print(f"{len(day_paths)} files checked, {failure_count} problems, {warning_count} warnings{unchecked}")
     sys.exit(1 if failure_count else 0)
 
 
