@@ -18,6 +18,7 @@ Three volumes, printed by Panos Theodosiou of Ioannina.
     - Volume 1: 2, 4, 17, 39, 55, 69, 98, 100, 121, 122, 125-128, 131, 136, 222, 231, 270, 307, 308, 347, 428, 433.
     - Volume 2: 9, 31, 36, 43, 86, 153, 169-171, 175, 203, 215, 216, 219-222, 227, 229, 265, 282, 317, 318.
     - Volume 3: 93-95, 125, 161, 218, 219, 235-237, 263, 295, 302, 317-319, 321, 326, 329, 330, 335, 342, 350, 353-355.
+  - Volume 3 has after 31 August, on pages 303-304, two doxastika by Nikodemos for the image of the Lord not made by hands, for 16 August, and a common prayer of confession to the Lord and to all the saints. They are the supplement to August. Pages 305-315 are an index of subjects.
   - Volume 3 ends with an index of all the saints with their days (pages 316-352), a list of subscribers (353-366) and a list of misprints in volumes 1 and 2 (367).
   - Volume 1, pages 437-440, after 31 December, hold troparia by Nikodemos for the conception of the Theotokos by Anna, for 9 December, and a prayer by him in the person of Modestos of Jerusalem for sick animals, for 16 December. They are the supplement to December. Pages 441-452 are an index of subjects.
   - Volume 2, pages 94-96, between 31 January and 1 February, hold hymns for the apostle Timothy, lacking in his service, for 22 January. They are the supplement to January.
@@ -408,6 +409,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **29 August** is printed pages 347-349 of volume 2, compared in the same way.
 - **30 August** is printed pages 349-351 of volume 2, compared in the same way.
 - **31 August** is printed pages 351-354 of volume 2, compared in the same way. Two or three lines at the foot of page 353 and the head of 354 are lost in the machine-read text.
+- **The supplement to August** is printed pages 367-369 of volume 2, compared in the same way.
 
 ## Zakynthos 1868
 
