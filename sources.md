@@ -22,7 +22,7 @@ Three volumes, printed by Panos Theodosiou of Ioannina.
   - Volume 1, pages 437-440, after 31 December, hold troparia by Nikodemos for the conception of the Theotokos by Anna, for 9 December, and a prayer by him in the person of Modestos of Jerusalem for sick animals, for 16 December. They are the supplement to December. Pages 441-452 are an index of subjects.
   - Volume 2, pages 94-96, between 31 January and 1 February, hold hymns for the apostle Timothy, lacking in his service, for 22 January. They are the supplement to January.
   - Volume 2, pages 168-172, between 29 February and 1 March, hold a canon of supplication to the hieromartyr Charalampes against the plague. They are the supplement to February.
-  - Volume 2, pages 318-324, after 30 April, hold hymns and a prayer for the hieromartyr Antipas. They are not transcribed yet. Pages 325-332 are an index of subjects.
+  - Volume 2, pages 318-324, after 30 April, hold hymns completing the service of the hieromartyr Antipas, for 11 April, and a prayer to the martyr Tryphon, for 1 February. They are the supplement to April. Pages 325-332 are an index of subjects.
   - Volume 3, pages 219-224, between 31 July and 1 August, hold hymns: a canon on the seven ecumenical councils, for 16 July, and a supplement to the service of the prophet Elijah, for 20 July. They are not transcribed yet.
   - Volume 3, pages 151-156, between 30 June and 1 July, hold hymns: troparia for Cyril of Alexandria, for 9 June, and four stichera by Nikodemos for Peter and Paul, for 29 June. They are not transcribed yet.
   - The library asks for a reCAPTCHA before it gives a whole volume. The three volumes were downloaded by hand on 2026-12-30, and their sizes are those the record gives. The single pages used for the pilot came earlier from its page viewer; page 1 is the same image in both.
@@ -282,6 +282,7 @@ Edited by Ch. Nikolaides Philadelpheus, two volumes, κζʹ + 1 + 508 and 431 + 
 - **28 April** is printed pages 113-115 of volume 2, compared in the same way.
 - **29 April** is printed pages 115-116 of volume 2, compared in the same way.
 - **30 April** is printed pages 116-118 of volume 2, compared in the same way.
+- **The supplement to April** is printed pages 355-359 of volume 2, compared in the same way.
 - **1 May** is printed pages 119-122 of volume 2, compared in the same way.
 - **2 May** is printed pages 122-126 of volume 2, compared in the same way.
 - **3 May** is printed pages 126-128 of volume 2, compared in the same way.
